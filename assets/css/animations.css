@@ -1,0 +1,2971 @@
+/* 
+  animations.css - مكتبة ضخمة تحتوي على أكثر من 100 حركة أنيميشن 
+  خفيفة واحترافية لموقع تعليمي عن التغيرات المناخية والتكنولوجيا.
+
+  - جميع الحركات تسير بتسريع (ease-in-out) وتعمل في المتصفحات الحديثة.
+  - تم تقسيم الحركات إلى أقسام مثل: Fade, Slide, Zoom, Rotate, Bounce وغيرها.
+  - استخدم اسم الـ class مباشرة في العنصر المطلوب في الـ HTML.
+  - على سبيل المثال: <div class="fade-in-up">...</div>
+*/
+
+/* =========================================================================
+   1) قسم الحركات Fade (اختفاء/ظهور تدريجي)
+   ========================================================================= */
+/* تضم 10 حركات مختلفة: fade-in-up, fade-in-down, ... إلخ */
+
+/* fade-in-up - ظهور تدريجي من الأسفل إلى الأعلى */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.fade-in-up {
+  animation: fadeInUp 0.8s ease-in-out forwards;
+}
+
+/* fade-in-down - ظهور تدريجي من الأعلى إلى الأسفل */
+@keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.fade-in-down {
+  animation: fadeInDown 0.8s ease-in-out forwards;
+}
+
+/* fade-in-left - ظهور تدريجي من اليسار إلى اليمين */
+@keyframes fadeInLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.fade-in-left {
+  animation: fadeInLeft 0.8s ease-in-out forwards;
+}
+
+/* fade-in-right - ظهور تدريجي من اليمين إلى اليسار */
+@keyframes fadeInRight {
+  0% {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.fade-in-right {
+  animation: fadeInRight 0.8s ease-in-out forwards;
+}
+
+/* fade-in-center - ظهور تدريجي من المنتصف (تكبير خفيف) */
+@keyframes fadeInCenter {
+  0% {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.fade-in-center {
+  animation: fadeInCenter 0.8s ease-in-out forwards;
+}
+
+/* fade-out-up - اختفاء تدريجي للأعلى */
+@keyframes fadeOutUp {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+}
+.fade-out-up {
+  animation: fadeOutUp 0.8s ease-in-out forwards;
+}
+
+/* fade-out-down - اختفاء تدريجي للأسفل */
+@keyframes fadeOutDown {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+}
+.fade-out-down {
+  animation: fadeOutDown 0.8s ease-in-out forwards;
+}
+
+/* fade-out-left - اختفاء تدريجي لليسار */
+@keyframes fadeOutLeft {
+  0% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+}
+.fade-out-left {
+  animation: fadeOutLeft 0.8s ease-in-out forwards;
+}
+
+/* fade-out-right - اختفاء تدريجي لليمين */
+@keyframes fadeOutRight {
+  0% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+}
+.fade-out-right {
+  animation: fadeOutRight 0.8s ease-in-out forwards;
+}
+
+/* fade-out-center - اختفاء مع تصغير خفيف للعنصر */
+@keyframes fadeOutCenter {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+}
+.fade-out-center {
+  animation: fadeOutCenter 0.8s ease-in-out forwards;
+}
+
+
+/* =========================================================================
+   2) قسم الحركات Slide (انزلاق)
+   ========================================================================= */
+/* 10 حركات: slide-in-up, slide-in-down, ... وأشباهها */
+
+/* slide-in-up */
+@keyframes slideInUp {
+  0% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+.slide-in-up {
+  animation: slideInUp 0.8s ease-in-out forwards;
+}
+
+/* slide-in-down */
+@keyframes slideInDown {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+.slide-in-down {
+  animation: slideInDown 0.8s ease-in-out forwards;
+}
+
+/* slide-in-left */
+@keyframes slideInLeft {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+.slide-in-left {
+  animation: slideInLeft 0.8s ease-in-out forwards;
+}
+
+/* slide-in-right */
+@keyframes slideInRight {
+  0% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+.slide-in-right {
+  animation: slideInRight 0.8s ease-in-out forwards;
+}
+
+/* slide-in-center (تكبير بسيط) */
+@keyframes slideInCenter {
+  0% {
+    transform: scale(0.8) translateY(20px);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+}
+.slide-in-center {
+  animation: slideInCenter 0.8s ease-in-out forwards;
+}
+
+/* slide-out-up */
+@keyframes slideOutUp {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+}
+.slide-out-up {
+  animation: slideOutUp 0.8s ease-in-out forwards;
+}
+
+/* slide-out-down */
+@keyframes slideOutDown {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+}
+.slide-out-down {
+  animation: slideOutDown 0.8s ease-in-out forwards;
+}
+
+/* slide-out-left */
+@keyframes slideOutLeft {
+  0% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+}
+.slide-out-left {
+  animation: slideOutLeft 0.8s ease-in-out forwards;
+}
+
+/* slide-out-right */
+@keyframes slideOutRight {
+  0% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+.slide-out-right {
+  animation: slideOutRight 0.8s ease-in-out forwards;
+}
+
+/* slide-out-center */
+@keyframes slideOutCenter {
+  0% {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.8) translateY(20px);
+    opacity: 0;
+  }
+}
+.slide-out-center {
+  animation: slideOutCenter 0.8s ease-in-out forwards;
+}
+
+
+/* =========================================================================
+   3) قسم الحركات Zoom (تكبير/تصغير)
+   ========================================================================= */
+/* 10 حركات: zoom-in, zoom-in-up, zoom-in-down, ... إلخ */
+
+/* zoom-in */
+@keyframes zoomIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.zoom-in {
+  animation: zoomIn 0.6s ease-in-out forwards;
+}
+
+/* zoom-in-up */
+@keyframes zoomInUp {
+  0% {
+    opacity: 0;
+    transform: scale(0.8) translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+.zoom-in-up {
+  animation: zoomInUp 0.7s ease-in-out forwards;
+}
+
+/* zoom-in-down */
+@keyframes zoomInDown {
+  0% {
+    opacity: 0;
+    transform: scale(0.8) translateY(-30px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+.zoom-in-down {
+  animation: zoomInDown 0.7s ease-in-out forwards;
+}
+
+/* zoom-in-left */
+@keyframes zoomInLeft {
+  0% {
+    opacity: 0;
+    transform: scale(0.8) translateX(-30px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateX(0);
+  }
+}
+.zoom-in-left {
+  animation: zoomInLeft 0.7s ease-in-out forwards;
+}
+
+/* zoom-in-right */
+@keyframes zoomInRight {
+  0% {
+    opacity: 0;
+    transform: scale(0.8) translateX(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateX(0);
+  }
+}
+.zoom-in-right {
+  animation: zoomInRight 0.7s ease-in-out forwards;
+}
+
+/* zoom-out */
+@keyframes zoomOut {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+}
+.zoom-out {
+  animation: zoomOut 0.6s ease-in-out forwards;
+}
+
+/* zoom-out-up */
+@keyframes zoomOutUp {
+  0% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.8) translateY(-30px);
+  }
+}
+.zoom-out-up {
+  animation: zoomOutUp 0.7s ease-in-out forwards;
+}
+
+/* zoom-out-down */
+@keyframes zoomOutDown {
+  0% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.8) translateY(30px);
+  }
+}
+.zoom-out-down {
+  animation: zoomOutDown 0.7s ease-in-out forwards;
+}
+
+/* zoom-out-left */
+@keyframes zoomOutLeft {
+  0% {
+    opacity: 1;
+    transform: scale(1) translateX(0);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.8) translateX(-30px);
+  }
+}
+.zoom-out-left {
+  animation: zoomOutLeft 0.7s ease-in-out forwards;
+}
+
+/* zoom-out-right */
+@keyframes zoomOutRight {
+  0% {
+    opacity: 1;
+    transform: scale(1) translateX(0);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.8) translateX(30px);
+  }
+}
+.zoom-out-right {
+  animation: zoomOutRight 0.7s ease-in-out forwards;
+}
+
+
+/* =========================================================================
+   4) قسم الحركات Rotate (دوران)
+   ========================================================================= */
+/* 10 حركات: rotate-in, rotate-in-up-left, ... إلخ */
+
+/* rotate-in */
+@keyframes rotateIn {
+  0% {
+    opacity: 0;
+    transform: rotate(-45deg) scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(0) scale(1);
+  }
+}
+.rotate-in {
+  animation: rotateIn 0.8s ease-in-out forwards;
+}
+
+/* rotate-in-up-left */
+@keyframes rotateInUpLeft {
+  0% {
+    opacity: 0;
+    transform: rotate(-90deg) translateX(-50px);
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(0deg) translateX(0);
+  }
+}
+.rotate-in-up-left {
+  animation: rotateInUpLeft 0.8s ease-in-out forwards;
+}
+
+/* rotate-in-up-right */
+@keyframes rotateInUpRight {
+  0% {
+    opacity: 0;
+    transform: rotate(90deg) translateX(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(0deg) translateX(0);
+  }
+}
+.rotate-in-up-right {
+  animation: rotateInUpRight 0.8s ease-in-out forwards;
+}
+
+/* rotate-in-down-left */
+@keyframes rotateInDownLeft {
+  0% {
+    opacity: 0;
+    transform: rotate(45deg) translateY(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(0) translateY(0);
+  }
+}
+.rotate-in-down-left {
+  animation: rotateInDownLeft 0.8s ease-in-out forwards;
+}
+
+/* rotate-in-down-right */
+@keyframes rotateInDownRight {
+  0% {
+    opacity: 0;
+    transform: rotate(-45deg) translateY(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(0) translateY(0);
+  }
+}
+.rotate-in-down-right {
+  animation: rotateInDownRight 0.8s ease-in-out forwards;
+}
+
+/* rotate-out - دوران للخارج */
+@keyframes rotateOut {
+  0% {
+    opacity: 1;
+    transform: rotate(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: rotate(45deg) scale(0.8);
+  }
+}
+.rotate-out {
+  animation: rotateOut 0.8s ease-in-out forwards;
+}
+
+/* rotate-out-up-left */
+@keyframes rotateOutUpLeft {
+  0% {
+    opacity: 1;
+    transform: rotate(0deg) translateX(0);
+  }
+  100% {
+    opacity: 0;
+    transform: rotate(-90deg) translateX(-50px);
+  }
+}
+.rotate-out-up-left {
+  animation: rotateOutUpLeft 0.8s ease-in-out forwards;
+}
+
+/* rotate-out-up-right */
+@keyframes rotateOutUpRight {
+  0% {
+    opacity: 1;
+    transform: rotate(0deg) translateX(0);
+  }
+  100% {
+    opacity: 0;
+    transform: rotate(90deg) translateX(50px);
+  }
+}
+.rotate-out-up-right {
+  animation: rotateOutUpRight 0.8s ease-in-out forwards;
+}
+
+/* rotate-out-down-left */
+@keyframes rotateOutDownLeft {
+  0% {
+    opacity: 1;
+    transform: rotate(0) translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: rotate(45deg) translateY(50px);
+  }
+}
+.rotate-out-down-left {
+  animation: rotateOutDownLeft 0.8s ease-in-out forwards;
+}
+
+/* rotate-out-down-right */
+@keyframes rotateOutDownRight {
+  0% {
+    opacity: 1;
+    transform: rotate(0) translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: rotate(-45deg) translateY(50px);
+  }
+}
+.rotate-out-down-right {
+  animation: rotateOutDownRight 0.8s ease-in-out forwards;
+}
+
+
+/* =========================================================================
+   5) قسم الحركات Bounce (وثب/ارتداد)
+   ========================================================================= */
+/* 10 حركات: bounce-in, bounce-in-down, ... إلخ */
+
+/* bounce-in - ارتداد عند الدخول */
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  80% {
+    transform: scale(0.95);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.bounce-in {
+  animation: bounceIn 0.8s ease-in-out forwards;
+}
+
+/* bounce-in-down */
+@keyframes bounceInDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-100%) scale(0.7);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(10%) scale(1.05);
+  }
+  80% {
+    transform: translateY(-5%) scale(0.95);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+.bounce-in-down {
+  animation: bounceInDown 1s ease-in-out forwards;
+}
+
+/* bounce-in-up */
+@keyframes bounceInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(100%) scale(0.7);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(-10%) scale(1.05);
+  }
+  80% {
+    transform: translateY(5%) scale(0.95);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+.bounce-in-up {
+  animation: bounceInUp 1s ease-in-out forwards;
+}
+
+/* bounce-in-left */
+@keyframes bounceInLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-100%) scale(0.7);
+  }
+  60% {
+    opacity: 1;
+    transform: translateX(10%) scale(1.05);
+  }
+  80% {
+    transform: translateX(-5%) scale(0.95);
+  }
+  100% {
+    transform: translateX(0) scale(1);
+  }
+}
+.bounce-in-left {
+  animation: bounceInLeft 1s ease-in-out forwards;
+}
+
+/* bounce-in-right */
+@keyframes bounceInRight {
+  0% {
+    opacity: 0;
+    transform: translateX(100%) scale(0.7);
+  }
+  60% {
+    opacity: 1;
+    transform: translateX(-10%) scale(1.05);
+  }
+  80% {
+    transform: translateX(5%) scale(0.95);
+  }
+  100% {
+    transform: translateX(0) scale(1);
+  }
+}
+.bounce-in-right {
+  animation: bounceInRight 1s ease-in-out forwards;
+}
+.bounce-in-right2:hover {
+  animation: bounceInRight 1s ease-in-out forwards;
+}
+
+
+/* bounce-out */
+@keyframes bounceOut {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  20% {
+    transform: scale(1.05);
+  }
+  50% {
+    opacity: 0.7;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+}
+.bounce-out {
+  animation: bounceOut 0.8s ease-in-out forwards;
+}
+
+/* bounce-out-up */
+@keyframes bounceOutUp {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  25% {
+    transform: translateY(-10px) scale(1.05);
+  }
+  50% {
+    opacity: 0.7;
+    transform: translateY(20px) scale(0.95);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-200%) scale(0.7);
+  }
+}
+.bounce-out-up {
+  animation: bounceOutUp 1s ease-in-out forwards;
+}
+
+/* bounce-out-down */
+@keyframes bounceOutDown {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  25% {
+    transform: translateY(10px) scale(1.05);
+  }
+  50% {
+    opacity: 0.7;
+    transform: translateY(-20px) scale(0.95);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(200%) scale(0.7);
+  }
+}
+.bounce-out-down {
+  animation: bounceOutDown 1s ease-in-out forwards;
+}
+
+/* bounce-out-left */
+@keyframes bounceOutLeft {
+  0% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+  25% {
+    transform: translateX(-10px) scale(1.05);
+  }
+  50% {
+    opacity: 0.7;
+    transform: translateX(20px) scale(0.95);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(-200%) scale(0.7);
+  }
+}
+.bounce-out-left {
+  animation: bounceOutLeft 1s ease-in-out forwards;
+}
+
+/* bounce-out-right */
+@keyframes bounceOutRight {
+  0% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+  25% {
+    transform: translateX(10px) scale(1.05);
+  }
+  50% {
+    opacity: 0.7;
+    transform: translateX(-20px) scale(0.95);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(200%) scale(0.7);
+  }
+}
+.bounce-out-right {
+  animation: bounceOutRight 1s ease-in-out forwards;
+}
+
+
+/* =========================================================================
+   6) قسم الحركات Flip
+   ========================================================================= */
+/* 10 حركات: flip-in-x, flip-in-y, flip-out-x, flip-out-y, ... إلخ */
+
+/* flip-in-x */
+@keyframes flipInX {
+  0% {
+    opacity: 0;
+    transform: perspective(400px) rotateX(90deg);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(400px) rotateX(0deg);
+  }
+}
+.flip-in-x {
+  animation: flipInX 0.8s ease-in-out forwards;
+}
+
+/* flip-in-y */
+@keyframes flipInY {
+  0% {
+    opacity: 0;
+    transform: perspective(400px) rotateY(90deg);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(400px) rotateY(0deg);
+  }
+}
+.flip-in-y {
+  animation: flipInY 0.8s ease-in-out forwards;
+}
+
+/* flip-out-x */
+@keyframes flipOutX {
+  0% {
+    opacity: 1;
+    transform: perspective(400px) rotateX(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: perspective(400px) rotateX(90deg);
+  }
+}
+.flip-out-x {
+  animation: flipOutX 0.8s ease-in-out forwards;
+}
+
+/* flip-out-y */
+@keyframes flipOutY {
+  0% {
+    opacity: 1;
+    transform: perspective(400px) rotateY(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: perspective(400px) rotateY(90deg);
+  }
+}
+.flip-out-y {
+  animation: flipOutY 0.8s ease-in-out forwards;
+}
+
+/* flip-in-diagonal-1 */
+@keyframes flipInDiagonal1 {
+  0% {
+    opacity: 0;
+    transform: perspective(400px) rotateX(60deg) rotateY(30deg);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(400px) rotateX(0) rotateY(0);
+  }
+}
+.flip-in-diagonal-1 {
+  animation: flipInDiagonal1 0.8s ease-in-out forwards;
+}
+
+/* flip-in-diagonal-2 */
+@keyframes flipInDiagonal2 {
+  0% {
+    opacity: 0;
+    transform: perspective(400px) rotateX(-60deg) rotateY(-30deg);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(400px) rotateX(0) rotateY(0);
+  }
+}
+.flip-in-diagonal-2 {
+  animation: flipInDiagonal2 0.8s ease-in-out forwards;
+}
+
+/* flip-out-diagonal-1 */
+@keyframes flipOutDiagonal1 {
+  0% {
+    opacity: 1;
+    transform: perspective(400px) rotateX(0) rotateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: perspective(400px) rotateX(60deg) rotateY(30deg);
+  }
+}
+.flip-out-diagonal-1 {
+  animation: flipOutDiagonal1 0.8s ease-in-out forwards;
+}
+
+/* flip-out-diagonal-2 */
+@keyframes flipOutDiagonal2 {
+  0% {
+    opacity: 1;
+    transform: perspective(400px) rotateX(0) rotateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: perspective(400px) rotateX(-60deg) rotateY(-30deg);
+  }
+}
+.flip-out-diagonal-2 {
+  animation: flipOutDiagonal2 0.8s ease-in-out forwards;
+}
+
+/* flip-cards - مثال يوضح قلب العنصر حول المحور Y */
+@keyframes flipCards {
+  0% {
+    transform: perspective(400px) rotateY(0);
+  }
+  50% {
+    transform: perspective(400px) rotateY(90deg);
+  }
+  100% {
+    transform: perspective(400px) rotateY(180deg);
+  }
+}
+.flip-cards {
+  animation: flipCards 1s ease-in-out forwards;
+}
+
+/* flip-cards-reverse */
+@keyframes flipCardsReverse {
+  0% {
+    transform: perspective(400px) rotateY(180deg);
+  }
+  50% {
+    transform: perspective(400px) rotateY(90deg);
+  }
+  100% {
+    transform: perspective(400px) rotateY(0);
+  }
+}
+.flip-cards-reverse {
+  animation: flipCardsReverse 1s ease-in-out forwards;
+}
+
+
+/* =========================================================================
+   7) قسم الحركات Roll (تدحرج)
+   ========================================================================= */
+/* 10 حركات: roll-in-left, roll-in-right, ... إلخ */
+
+/* roll-in-left */
+@keyframes rollInLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-100%) rotate(-120deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) rotate(0deg);
+  }
+}
+.roll-in-left {
+  animation: rollInLeft 0.8s ease-in-out forwards;
+}
+
+/* roll-in-right */
+@keyframes rollInRight {
+  0% {
+    opacity: 0;
+    transform: translateX(100%) rotate(120deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) rotate(0deg);
+  }
+}
+.roll-in-right {
+  animation: rollInRight 0.8s ease-in-out forwards;
+}
+
+/* roll-in-top */
+@keyframes rollInTop {
+  0% {
+    opacity: 0;
+    transform: translateY(-100%) rotate(-120deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) rotate(0);
+  }
+}
+.roll-in-top {
+  animation: rollInTop 0.8s ease-in-out forwards;
+}
+
+/* roll-in-bottom */
+@keyframes rollInBottom {
+  0% {
+    opacity: 0;
+    transform: translateY(100%) rotate(120deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) rotate(0);
+  }
+}
+.roll-in-bottom {
+  animation: rollInBottom 0.8s ease-in-out forwards;
+}
+
+/* roll-out-left */
+@keyframes rollOutLeft {
+  0% {
+    opacity: 1;
+    transform: translateX(0) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(-100%) rotate(-120deg);
+  }
+}
+.roll-out-left {
+  animation: rollOutLeft 0.8s ease-in-out forwards;
+}
+
+/* roll-out-right */
+@keyframes rollOutRight {
+  0% {
+    opacity: 1;
+    transform: translateX(0) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(100%) rotate(120deg);
+  }
+}
+.roll-out-right {
+  animation: rollOutRight 0.8s ease-in-out forwards;
+}
+
+/* roll-out-top */
+@keyframes rollOutTop {
+  0% {
+    opacity: 1;
+    transform: translateY(0) rotate(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-100%) rotate(-120deg);
+  }
+}
+.roll-out-top {
+  animation: rollOutTop 0.8s ease-in-out forwards;
+}
+
+/* roll-out-bottom */
+@keyframes rollOutBottom {
+  0% {
+    opacity: 1;
+    transform: translateY(0) rotate(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(100%) rotate(120deg);
+  }
+}
+.roll-out-bottom {
+  animation: rollOutBottom 0.8s ease-in-out forwards;
+}
+
+/* roll-in-center */
+@keyframes rollInCenter {
+  0% {
+    opacity: 0;
+    transform: scale(0.6) rotate(-90deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0);
+  }
+}
+.roll-in-center {
+  animation: rollInCenter 0.8s ease-in-out forwards;
+}
+
+/* roll-out-center */
+@keyframes rollOutCenter {
+  0% {
+    opacity: 1;
+    transform: scale(1) rotate(0);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.6) rotate(90deg);
+  }
+}
+.roll-out-center {
+  animation: rollOutCenter 0.8s ease-in-out forwards;
+}
+
+
+/* =========================================================================
+   8) قسم الحركات Scale (تمدد/انكماش)
+   ========================================================================= */
+/* 10 حركات: scale-up, scale-down, ... */
+
+/* scale-up */
+@keyframes scaleUp {
+  0% {
+    transform: scale(0.8);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.scale-up {
+  animation: scaleUp 0.8s ease-in-out forwards;
+}
+.scale-up2 :hover {
+  animation: scaleUp 0.8s ease-in-out forwards;
+}
+
+/* scale-down */
+@keyframes scaleDown {
+  0% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.scale-down {
+  animation: scaleDown 0.8s ease-in-out forwards;
+}
+
+/* scale-up-center (مع إظهار تدريجي للشاففية) */
+@keyframes scaleUpCenter {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.scale-up-center {
+  animation: scaleUpCenter 0.8s ease-in-out forwards;
+}
+
+/* scale-down-center */
+@keyframes scaleDownCenter {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+}
+.scale-down-center {
+  animation: scaleDownCenter 0.8s ease-in-out forwards;
+}
+
+/* scale-up-horizontal */
+@keyframes scaleUpHorizontal {
+  0% {
+    transform: scaleX(0.5);
+    opacity: 0;
+  }
+  100% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+.scale-up-horizontal {
+  animation: scaleUpHorizontal 0.8s ease-in-out forwards;
+}
+
+/* scale-up-vertical */
+@keyframes scaleUpVertical {
+  0% {
+    transform: scaleY(0.5);
+    opacity: 0;
+  }
+  100% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+.scale-up-vertical {
+  animation: scaleUpVertical 0.8s ease-in-out forwards;
+}
+
+/* scale-down-horizontal */
+@keyframes scaleDownHorizontal {
+  0% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scaleX(0.5);
+  }
+}
+.scale-down-horizontal {
+  animation: scaleDownHorizontal 0.8s ease-in-out forwards;
+}
+
+/* scale-down-vertical */
+@keyframes scaleDownVertical {
+  0% {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scaleY(0.5);
+  }
+}
+.scale-down-vertical {
+  animation: scaleDownVertical 0.8s ease-in-out forwards;
+}
+
+/* scale-bounce-in */
+@keyframes scaleBounceIn {
+  0% {
+    transform: scale(0.7);
+    opacity: 0;
+  }
+  80% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.scale-bounce-in {
+  animation: scaleBounceIn 0.8s ease-in-out forwards;
+}
+.scale-bounce-in2 :hover {
+  animation: scaleBounceIn 0.8s ease-in-out forwards;
+}
+
+/* scale-bounce-out */
+@keyframes scaleBounceOut {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  20% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(0.7);
+    opacity: 0;
+  }
+}
+.scale-bounce-out {
+  animation: scaleBounceOut 0.8s ease-in-out forwards;
+}
+
+
+/* =========================================================================
+   9) قسم الحركات Perspective / 3D
+   ========================================================================= */
+/* 10 حركات ثلاثية الأبعاد باستخدام perspective */
+
+/* perspective-in */
+@keyframes perspectiveIn {
+  0% {
+    opacity: 0;
+    transform: perspective(800px) rotateX(-45deg);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(800px) rotateX(0deg);
+  }
+}
+.perspective-in {
+  animation: perspectiveIn 0.9s ease-in-out forwards;
+}
+
+/* perspective-out */
+@keyframes perspectiveOut {
+  0% {
+    opacity: 1;
+    transform: perspective(800px) rotateX(0);
+  }
+  100% {
+    opacity: 0;
+    transform: perspective(800px) rotateX(45deg);
+  }
+}
+.perspective-out {
+  animation: perspectiveOut 0.9s ease-in-out forwards;
+}
+
+/* perspective-left */
+@keyframes perspectiveLeft {
+  0% {
+    opacity: 0;
+    transform: perspective(800px) rotateY(-90deg);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(800px) rotateY(0deg);
+  }
+}
+.perspective-left {
+  animation: perspectiveLeft 0.9s ease-in-out forwards;
+}
+
+/* perspective-right */
+@keyframes perspectiveRight {
+  0% {
+    opacity: 0;
+    transform: perspective(800px) rotateY(90deg);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(800px) rotateY(0deg);
+  }
+}
+.perspective-right {
+  animation: perspectiveRight 0.9s ease-in-out forwards;
+}
+
+/* perspective-up */
+@keyframes perspectiveUp {
+  0% {
+    opacity: 0;
+    transform: perspective(800px) rotateX(60deg);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(800px) rotateX(0deg);
+  }
+}
+.perspective-up {
+  animation: perspectiveUp 0.8s ease-in-out forwards;
+}
+
+/* perspective-down */
+@keyframes perspectiveDown {
+  0% {
+    opacity: 0;
+    transform: perspective(800px) rotateX(-60deg);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(800px) rotateX(0deg);
+  }
+}
+.perspective-down {
+  animation: perspectiveDown 0.8s ease-in-out forwards;
+}
+
+/* perspective-rotate-in */
+@keyframes perspectiveRotateIn {
+  0% {
+    opacity: 0;
+    transform: perspective(600px) rotateY(-180deg);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(600px) rotateY(0deg);
+  }
+}
+.perspective-rotate-in {
+  animation: perspectiveRotateIn 1s ease-in-out forwards;
+}
+
+/* perspective-rotate-out */
+@keyframes perspectiveRotateOut {
+  0% {
+    opacity: 1;
+    transform: perspective(600px) rotateY(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: perspective(600px) rotateY(180deg);
+  }
+}
+.perspective-rotate-out {
+  animation: perspectiveRotateOut 1s ease-in-out forwards;
+}
+
+/* perspective-flip-in */
+@keyframes perspectiveFlipIn {
+  0% {
+    opacity: 0;
+    transform: perspective(600px) rotateX(-180deg);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(600px) rotateX(0deg);
+  }
+}
+.perspective-flip-in {
+  animation: perspectiveFlipIn 1s ease-in-out forwards;
+}
+
+/* perspective-flip-out */
+@keyframes perspectiveFlipOut {
+  0% {
+    opacity: 1;
+    transform: perspective(600px) rotateX(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: perspective(600px) rotateX(180deg);
+  }
+}
+.perspective-flip-out {
+  animation: perspectiveFlipOut 1s ease-in-out forwards;
+}
+
+
+/* =========================================================================
+   10) قسم الحركات إضافية (Pulse, Shake, Swing, وغيرها)
+   ========================================================================= */
+/* 10 حركات ختامية لتصل بنا إلى أكثر من 100 حركة */
+
+/* 1) Pulse - نبض متكرر */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.pulse {
+  animation: pulse 1s ease-in-out infinite;
+}
+
+/* 2) Shake - اهتزاز خفيف */
+@keyframes shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-5px);
+  }
+  75% {
+    transform: translateX(5px);
+  }
+}
+.shake {
+  animation: shake 0.5s ease-in-out infinite;
+}
+
+/* 3) Swing */
+@keyframes swing {
+  20% {
+    transform: rotate(15deg);
+  }
+  40% {
+    transform: rotate(-10deg);
+  }
+  60% {
+    transform: rotate(5deg);
+  }
+  80% {
+    transform: rotate(-5deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+.swing {
+  transform-origin: top center;
+  animation: swing 1s ease-in-out infinite;
+}
+
+/* 4) Jello */
+@keyframes jello {
+  0% {
+    transform: scale(1, 1);
+  }
+  30% {
+    transform: scale(1.15, 0.85);
+  }
+  40% {
+    transform: scale(0.95, 1.05);
+  }
+  50% {
+    transform: scale(1.05, 0.95);
+  }
+  65% {
+    transform: scale(1.05, 0.95);
+  }
+  75% {
+    transform: scale(0.95, 1.05);
+  }
+  100% {
+    transform: scale(1, 1);
+  }
+}
+.jello {
+  animation: jello 1.2s ease-in-out infinite;
+}
+.jello2 :hover {
+  animation-play-state: paused;
+}
+
+
+/* 5) RubberBand */
+@keyframes rubberBand {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.05, 0.95);
+  }
+  55% {
+    transform: scale(0.95, 1.05);
+  }
+  65% {
+    transform: scale(1.05, 0.95);
+  }
+  75% {
+    transform: scale(0.95, 1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* 6) Wobble */
+@keyframes wobble {
+  0% {
+    transform: translateX(0%);
+  }
+  15% {
+    transform: translateX(-5%) rotate(-5deg);
+  }
+  30% {
+    transform: translateX(5%) rotate(3deg);
+  }
+  45% {
+    transform: translateX(-3%) rotate(-3deg);
+  }
+  60% {
+    transform: translateX(2%) rotate(2deg);
+  }
+  75% {
+    transform: translateX(-1%) rotate(-1deg);
+  }
+  100% {
+    transform: translateX(0%) rotate(0deg);
+  }
+}
+.wobble {
+  animation: wobble 13s ease-in-out infinite;
+}
+.wobble2 {
+  animation: wobble 13s ease-in-out infinite;
+  animation-delay: 1.5s;
+}
+.wobble3 :hover {
+  animation-play-state: paused;
+
+}
+
+/* 7) HeartBeat */
+@keyframes heartbeat {
+  0% {
+    transform: scale(1);
+  }
+  14% {
+    transform: scale(1.09);
+  }
+  28% {
+    transform: scale(1);
+  }
+  42% {
+    transform: scale(1.01);
+  }
+  70% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.heartbeat {
+  animation: heartbeat 1.3s ease-in-out infinite;
+}
+.heartbeat2 {
+  animation: heartbeat 1.3s ease-in-out infinite;
+  animation-delay:3s
+}
+.heartbeat7 {
+  animation-play-state: paused;
+
+}
+
+/* 8) Flash */
+@keyframes flash {
+  0%, 50%, 100% {
+    opacity: 2;
+  }
+  25%, 75% {
+    opacity: -1;
+  }
+}
+.flash {
+  animation: flash 11s ease-in-out infinite;
+}
+
+/* 9) Blink */
+@keyframes blink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+.blink {
+  animation: blink 1s step-start infinite;
+}
+
+/* 10) Ping - نبضة مرة واحدة تتلاشى */
+@keyframes ping {
+  75%, 100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+.ping {
+  position: relative;
+}
+.ping::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0; top: 0;
+  border-radius: 50%;
+  background-color: currentColor;
+  opacity: 0.5;
+  animation: ping 1s ease-in-out infinite;
+}
+/*  
+  ================================
+  |  100 CSS Animations Library  |
+  ================================
+
+  الفئات (Categories):
+
+    1) Pulse          (16 أنواع)  
+    2) Shake          (7 أنواع)
+    3) Swing          (7 أنواع)
+    4) Jello          (7 أنواع)
+    5) rubber-band    (7 أنواع)
+    6) rubber-band2   (7 أنواع)
+    7) wobble         (7 أنواع)
+    8) wobble2        (7 أنواع)
+    9) wobble3        (7 أنواع)
+    10) heartbeat     (7 أنواع)
+    11) flash         (7 أنواع)
+    12) blink         (7 أنواع)
+    13) ping          (7 أنواع)
+
+  المجموع = 100 حركة
+
+  - مدة الحركة: 1s (إلا إن ذُكر غير ذلك)
+  - التكرار: infinite
+  - التسهيل (timing): ease-in-out
+  - يمكنك إيقاف الحركة باستعمال: animation-play-state: paused;
+*/
+
+/* ----------------------------------
+   1) Pulse (16 أنواع)
+---------------------------------- */
+
+/* pulse1 */
+@keyframes pulse1-frames {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+.pulse1 {
+  animation: pulse1-frames 1s ease-in-out infinite;
+}
+
+/* pulse2 */
+@keyframes pulse2-frames {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+}
+.pulse2 {
+  animation: pulse2-frames 1s ease-in-out infinite;
+}
+
+/* pulse3 */
+@keyframes pulse3-frames {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+.pulse3 {
+  animation: pulse3-frames 1s ease-in-out infinite;
+}
+
+/* pulse4 */
+@keyframes pulse4-frames {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+}
+.pulse4 {
+  animation: pulse4-frames 1s ease-in-out infinite;
+}
+
+/* pulse5 */
+@keyframes pulse5-frames {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.07); }
+}
+.pulse5 {
+  animation: pulse5-frames 1s ease-in-out infinite;
+}
+
+/* pulse6 */
+@keyframes pulse6-frames {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+}
+.pulse6 {
+  animation: pulse6-frames 1s ease-in-out infinite;
+}
+
+/* pulse7 */
+@keyframes pulse7-frames {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.09); }
+}
+.pulse7 {
+  animation: pulse7-frames 1s ease-in-out infinite;
+}
+
+/* pulse8 */
+@keyframes pulse8-frames {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.12); }
+}
+.pulse8 {
+  animation: pulse8-frames 1s ease-in-out infinite;
+}
+
+/* pulse9 - إضافة دوران بسيط */
+@keyframes pulse9-frames {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(5deg); }
+}
+.pulse9 {
+  animation: pulse9-frames 1s ease-in-out infinite;
+}
+
+/* pulse10 - دوران بسيط بالاتجاه المعاكس */
+@keyframes pulse10-frames {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(-5deg); }
+}
+.pulse10 {
+  animation: pulse10-frames 1s ease-in-out infinite;
+}
+
+/* pulse11 - تمدد في المحورين */
+@keyframes pulse11-frames {
+  0%, 100% { transform: scale(1,1); }
+  50% { transform: scale(1.05,0.95); }
+}
+.pulse11 {
+  animation: pulse11-frames 1s ease-in-out infinite;
+}
+
+/* pulse12 - تمدد أقوى في المحورين */
+@keyframes pulse12-frames {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2,0.8); }
+}
+.pulse12 {
+  animation: pulse12-frames 1s ease-in-out infinite;
+}
+
+/* pulse13 */
+@keyframes pulse13-frames {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+.pulse13 {
+  animation: pulse13-frames 1s ease-in-out infinite;
+}
+
+/* pulse14 */
+@keyframes pulse14-frames {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(0.9); }
+}
+.pulse14 {
+  animation: pulse14-frames 1s ease-in-out infinite;
+}
+
+/* pulse15 */
+@keyframes pulse15-frames {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  50% { transform: scale(1.15) rotate(2deg); }
+}
+.pulse15 {
+  animation: pulse15-frames 1s ease-in-out infinite;
+}
+
+/* pulse16 */
+@keyframes pulse16-frames {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  50% { transform: scale(0.95) rotate(-2deg); }
+}
+.pulse16 {
+  animation: pulse16-frames 1s ease-in-out infinite;
+}
+
+/* ----------------------------------
+   2) Shake (7 أنواع)
+---------------------------------- */
+
+/* shake1 */
+@keyframes shake1-frames {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+.shake1 {
+  animation: shake1-frames 0.7s ease-in-out infinite;
+}
+
+/* shake2 */
+@keyframes shake2-frames {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-8px); }
+  40% { transform: translateX(8px); }
+  60% { transform: translateX(-8px); }
+  80% { transform: translateX(8px); }
+}
+.shake2 {
+  animation: shake2-frames 0.8s ease-in-out infinite;
+}
+
+/* shake3 */
+@keyframes shake3-frames {
+  0%, 100% { transform: rotate(0deg); }
+  20% { transform: rotate(3deg); }
+  40% { transform: rotate(-3deg); }
+  60% { transform: rotate(2deg); }
+  80% { transform: rotate(-2deg); }
+}
+.shake3 {
+  animation: shake3-frames 0.7s ease-in-out infinite;
+}
+
+/* shake4 */
+@keyframes shake4-frames {
+  0%, 100% { transform: translate(0,0); }
+  25% { transform: translate(-3px, -3px) rotate(-3deg); }
+  75% { transform: translate(3px, 3px) rotate(3deg); }
+}
+.shake4 {
+  animation: shake4-frames 0.7s ease-in-out infinite;
+}
+
+/* shake5 */
+@keyframes shake5-frames {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(-3px); }
+}
+.shake5 {
+  animation: shake5-frames 0.4s ease-in-out infinite;
+}
+
+/* shake6 */
+@keyframes shake6-frames {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(8px); }
+  75% { transform: translateX(-8px); }
+}
+.shake6 {
+  animation: shake6-frames 0.6s ease-in-out infinite;
+}
+
+/* shake7 */
+@keyframes shake7-frames {
+  0%, 100% { transform: translateX(0); }
+  20%, 40%, 60%, 80% { transform: translateX(4px); }
+  30%, 50%, 70%, 90% { transform: translateX(-4px); }
+}
+.shake7 {
+  animation: shake7-frames 0.6s ease-in-out infinite;
+}
+
+/* ----------------------------------
+   3) Swing (7 أنواع)
+---------------------------------- */
+
+/* swing1 */
+@keyframes swing1-frames {
+  20% { transform: rotate(15deg); }
+  40% { transform: rotate(-10deg); }
+  60% { transform: rotate(5deg); }
+  80% { transform: rotate(-5deg); }
+  100% { transform: rotate(0deg); }
+}
+.swing1 {
+  transform-origin: top center;
+  animation: swing1-frames 1s ease-in-out infinite;
+}
+
+/* swing2 */
+@keyframes swing2-frames {
+  0% { transform: rotate(0deg); }
+  50% { transform: rotate(10deg); }
+  100% { transform: rotate(0deg); }
+}
+.swing2 {
+  transform-origin: top center;
+  animation: swing2-frames 1s ease-in-out infinite;
+}
+
+/* swing3 */
+@keyframes swing3-frames {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(-10deg); }
+  50% { transform: rotate(10deg); }
+  75% { transform: rotate(-5deg); }
+  100% { transform: rotate(0deg); }
+}
+.swing3 {
+  transform-origin: top center;
+  animation: swing3-frames 1.2s ease-in-out infinite;
+}
+
+/* swing4 */
+@keyframes swing4-frames {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(20deg); }
+}
+.swing4 {
+  transform-origin: left center;
+  animation: swing4-frames 1s ease-in-out infinite;
+}
+
+/* swing5 */
+@keyframes swing5-frames {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(-20deg); }
+}
+.swing5 {
+  transform-origin: right center;
+  animation: swing5-frames 1s ease-in-out infinite;
+}
+
+/* swing6 */
+@keyframes swing6-frames {
+  25% { transform: rotate(15deg); }
+  50% { transform: rotate(-15deg); }
+  75% { transform: rotate(10deg); }
+}
+.swing6 {
+  transform-origin: bottom center;
+  animation: swing6-frames 1.2s ease-in-out infinite;
+}
+
+/* swing7 */
+@keyframes swing7-frames {
+  0%, 100% { transform: rotate(0deg); }
+  10% { transform: rotate(5deg); }
+  30% { transform: rotate(-5deg); }
+  70% { transform: rotate(3deg); }
+  90% { transform: rotate(-3deg); }
+}
+.swing7 {
+  transform-origin: top center;
+  animation: swing7-frames 1.1s ease-in-out infinite;
+}
+
+/* ----------------------------------
+   4) Jello (7 أنواع)
+---------------------------------- */
+
+/* jello1 */
+@keyframes jello1-frames {
+  0%, 100% { transform: scale(1,1); }
+  30% { transform: scale(1.1,0.9); }
+  40% { transform: scale(0.95,1.05); }
+  50% { transform: scale(1.05,0.95); }
+}
+.jello1 {
+  animation: jello1-frames 1s ease-in-out infinite;
+}
+
+/* jello2 */
+@keyframes jello2-frames {
+  0%, 100% { transform: scale(1); }
+  25% { transform: skewX(5deg); }
+  50% { transform: skewX(-5deg); }
+  75% { transform: skewX(3deg); }
+}
+.jello2 {
+  animation: jello2-frames 1s ease-in-out infinite;
+}
+
+/* jello3 */
+@keyframes jello3-frames {
+  0%, 100% { transform: scale(1); }
+  20% { transform: skewY(5deg); }
+  40% { transform: skewY(-5deg); }
+  60% { transform: skewY(4deg); }
+  80% { transform: skewY(-4deg); }
+}
+.jello3 {
+  animation: jello3-frames 1s ease-in-out infinite;
+}
+
+/* jello4 */
+@keyframes jello4-frames {
+  0%, 100% { transform: scale(1); }
+  25% { transform: scale(1.05, 0.95) rotate(1deg); }
+  50% { transform: scale(0.95, 1.05) rotate(-1deg); }
+}
+.jello4 {
+  animation: jello4-frames 1s ease-in-out infinite;
+}
+
+/* jello5 */
+@keyframes jello5-frames {
+  0%, 100% { transform: scale(1); }
+  30% { transform: scale(1.08, 0.92); }
+  50% { transform: scale(0.92, 1.08); }
+}
+.jello5 {
+  animation: jello5-frames 1.2s ease-in-out infinite;
+}
+
+/* jello6 */
+@keyframes jello6-frames {
+  0%, 100% { transform: scale(1); }
+  20%, 60% { transform: rotate(1deg); }
+  40%, 80% { transform: rotate(-1deg); }
+}
+.jello6 {
+  animation: jello6-frames 1.1s ease-in-out infinite;
+}
+
+/* jello7 */
+@keyframes jello7-frames {
+  0%, 100% { transform: scale(1); }
+  25% { transform: scale(1.1, 0.9); }
+  75% { transform: scale(0.9, 1.1); }
+}
+.jello7 {
+  animation: jello7-frames 1.2s ease-in-out infinite;
+}
+
+/* ----------------------------------
+   5) rubber-band (7 أنواع)
+---------------------------------- */
+
+/* rubber-band1 */
+@keyframes rubberband1-frames {
+  0%, 100% { transform: scale(1); }
+  30% { transform: scaleX(1.25); }
+  40% { transform: scaleX(0.75); }
+  50% { transform: scaleX(1.15); }
+  65% { transform: scaleX(0.95); }
+}
+.rubber-band1 {
+  animation: rubberband1-frames 1s ease-in-out infinite;
+}
+
+/* rubber-band2 */
+@keyframes rubberband2-frames {
+  0%, 100% { transform: scale(1); }
+  40% { transform: scaleY(1.25); }
+  50% { transform: scaleY(0.75); }
+  60% { transform: scaleY(1.15); }
+  80% { transform: scaleY(0.95); }
+}
+.rubber-band2 {
+  animation: rubberband2-frames 1s ease-in-out infinite;
+}
+
+/* rubber-band3 */
+@keyframes rubberband3-frames {
+  0%, 100% { transform: scale(1); }
+  30% { transform: scale(1.05,0.95); }
+  50% { transform: scale(0.95,1.05); }
+}
+.rubber-band3 {
+  animation: rubberband3-frames 1s ease-in-out infinite;
+}
+
+/* rubber-band4 */
+@keyframes rubberband4-frames {
+  0%, 100% { transform: scale(1); }
+  40% { transform: scale(1.3); }
+  60% { transform: scale(0.8); }
+}
+.rubber-band4 {
+  animation: rubberband4-frames 1.1s ease-in-out infinite;
+}
+
+/* rubber-band5 */
+@keyframes rubberband5-frames {
+  0%, 100% { transform: scale(1); }
+  35% { transform: scale(1.2, 0.8); }
+  55% { transform: scale(0.8, 1.2); }
+}
+.rubber-band5 {
+  animation: rubberband5-frames 1s ease-in-out infinite;
+}
+
+/* rubber-band6 */
+@keyframes rubberband6-frames {
+  0%, 100% { transform: scale(1); }
+  30% { transform: scale(1.15) skewX(5deg); }
+  50% { transform: scale(0.85) skewX(-5deg); }
+}
+.rubber-band6 {
+  animation: rubberband6-frames 1s ease-in-out infinite;
+}
+
+/* rubber-band7 */
+@keyframes rubberband7-frames {
+  0%, 100% { transform: scale(1); }
+  25% { transform: scaleX(1.3); }
+  75% { transform: scaleX(0.7); }
+}
+.rubber-band7 {
+  animation: rubberband7-frames 1.2s ease-in-out infinite;
+}
+
+/* ----------------------------------
+   6) rubber-band2 (7 أنواع)
+   (تنويعات مشابهة مع تأخير طفيف)
+---------------------------------- */
+
+/* rubber-band2-1 */
+@keyframes rb2_1-frames {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scaleX(1.2); }
+}
+.rubber-band2-1 {
+  animation: rb2_1-frames 1s ease-in-out infinite;
+  animation-delay: 0.1s;
+}
+
+/* rubber-band2-2 */
+@keyframes rb2_2-frames {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scaleY(1.2); }
+}
+.rubber-band2-2 {
+  animation: rb2_2-frames 3s ease-in-out infinite;
+  animation-delay: 0.2s;
+}
+
+/* rubber-band2-3 */
+@keyframes rb2_3-frames {
+  0%, 100% { transform: scale(1); }
+  40% { transform: scale(1.25, 0.9); }
+  60% { transform: scale(0.9, 1.1); }
+}
+.rubber-band2-3 {
+  animation: rb2_3-frames 1.1s ease-in-out infinite;
+  animation-delay: 0.1s;
+}
+
+/* rubber-band2-4 */
+@keyframes rb2_4-frames {
+  0%, 100% { transform: scale(1); }
+  30% { transform: scale(1.15) rotate(2deg); }
+  50% { transform: scale(0.95) rotate(-2deg); }
+}
+.rubber-band2-4 {
+  animation: rb2_4-frames 1.2s ease-in-out infinite;
+  animation-delay: 0.2s;
+}
+
+/* rubber-band2-5 */
+@keyframes rb2_5-frames {
+  0%, 100% { transform: scale(1); }
+  20% { transform: scale(1.25); }
+  80% { transform: scale(0.8); }
+}
+.rubber-band2-5 {
+  animation: rb2_5-frames 1s ease-in-out infinite;
+  animation-delay: 0.1s;
+}
+
+/* rubber-band2-6 */
+@keyframes rb2_6-frames {
+  0%, 100% { transform: scale(1); }
+  25% { transform: scaleX(1.3); }
+  75% { transform: scaleX(0.8); }
+}
+.rubber-band2-6 {
+  animation: rb2_6-frames 1s ease-in-out infinite;
+  animation-delay: 0.1s;
+}
+
+/* rubber-band2-7 */
+@keyframes rb2_7-frames {
+  0%, 100% { transform: scale(1); }
+  35% { transform: scale(1.1, 0.9); }
+  65% { transform: scale(0.9, 1.1); }
+}
+.rubber-band2-7 {
+  animation: rb2_7-frames 1s ease-in-out infinite;
+  animation-delay: 0.2s;
+}
+
+/* ----------------------------------
+   7) wobble (7 أنواع)
+---------------------------------- */
+
+/* wobble1 */
+@keyframes wobble1-frames {
+  0%, 100% { transform: translateX(0); }
+  15% { transform: translateX(-5%); }
+  30% { transform: translateX(4%); }
+  45% { transform: translateX(-3%); }
+  60% { transform: translateX(2%); }
+}
+.wobble1 {
+  animation: wobble1-frames 1s ease-in-out infinite;
+}
+
+/* wobble2 */
+@keyframes wobble2-frames {
+  0%, 100% { transform: rotate(0); }
+  25% { transform: rotate(2deg); }
+  50% { transform: rotate(-2deg); }
+}
+.wobble2 {
+  animation: wobble2-frames 1s ease-in-out infinite;
+}
+
+/* wobble3 */
+@keyframes wobble3-frames {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+}
+.wobble3 {
+  animation: wobble3-frames 1s ease-in-out infinite;
+}
+
+/* wobble4 */
+@keyframes wobble4-frames {
+  0%, 100% { transform: translateX(0) rotate(0); }
+  20% { transform: translateX(-3%) rotate(-2deg); }
+  40% { transform: translateX(3%) rotate(2deg); }
+}
+.wobble4 {
+  animation: wobble4-frames 1s ease-in-out infinite;
+}
+
+/* wobble5 */
+@keyframes wobble5-frames {
+  0%, 100% { transform: translateY(0); }
+  25% { transform: translateY(-6px); }
+  75% { transform: translateY(6px); }
+}
+.wobble5 {
+  animation: wobble5-frames 1s ease-in-out infinite;
+}
+
+/* wobble6 */
+@keyframes wobble6-frames {
+  0%, 100% { transform: skewX(0); }
+  50% { transform: skewX(3deg); }
+}
+.wobble6 {
+  animation: wobble6-frames 1s ease-in-out infinite;
+}
+
+/* wobble7 */
+@keyframes wobble7-frames {
+  0%, 100% { transform: skewY(0); }
+  50% { transform: skewY(-3deg); }
+}
+.wobble7 {
+  animation: wobble7-frames 1s ease-in-out infinite;
+}
+
+/* ----------------------------------
+   8) wobble2 (7 أنواع)
+   (تنويعات أخرى)
+---------------------------------- */
+
+/* wobble2-1 */
+@keyframes wobble2_1-frames {
+  0%, 100% { transform: rotate(0); }
+  50% { transform: rotate(1deg) translateX(3px); }
+}
+.wobble2-1 {
+  animation: wobble2_1-frames 1s ease-in-out infinite;
+}
+
+/* wobble2-2 */
+@keyframes wobble2_2-frames {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-4%); }
+  75% { transform: translateX(4%); }
+}
+.wobble2-2 {
+  animation: wobble2_2-frames 1s ease-in-out infinite;
+}
+
+/* wobble2-3 */
+@keyframes wobble2_3-frames {
+  0%, 100% { transform: rotate(0); }
+  33% { transform: rotate(3deg); }
+  66% { transform: rotate(-3deg); }
+}
+.wobble2-3 {
+  animation: wobble2_3-frames 0.8s ease-in-out infinite;
+}
+
+/* wobble2-4 */
+@keyframes wobble2_4-frames {
+  0%, 100% { transform: perspective(400px) rotateX(0); }
+  50% { transform: perspective(400px) rotateX(10deg); }
+}
+.wobble2-4 {
+  animation: wobble2_4-frames 1s ease-in-out infinite;
+}
+
+/* wobble2-5 */
+@keyframes wobble2_5-frames {
+  0%, 100% { transform: perspective(400px) rotateY(0); }
+  50% { transform: perspective(400px) rotateY(-10deg); }
+}
+.wobble2-5 {
+  animation: wobble2_5-frames 1s ease-in-out infinite;
+}
+
+/* wobble2-6 */
+@keyframes wobble2_6-frames {
+  0%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-8px); }
+  60% { transform: translateY(8px); }
+}
+.wobble2-6 {
+  animation: wobble2_6-frames 0.9s ease-in-out infinite;
+}
+
+/* wobble2-7 */
+@keyframes wobble2_7-frames {
+  0%, 100% { transform: rotate(0); }
+  20% { transform: rotate(3deg); }
+  40% { transform: rotate(-3deg); }
+  80% { transform: rotate(2deg); }
+}
+.wobble2-7 {
+  animation: wobble2_7-frames 1s ease-in-out infinite;
+}
+
+/* ----------------------------------
+   9) wobble3 (7 أنواع)
+   (ما بين الاهتزاز والإيقاف عند اللمس مثلاً)
+---------------------------------- */
+/* ملاحظة: لا يوجد تعامل فعلي مع hover/لمس هنا،
+   لكن سننوّع الحركات للإيحاء بهذا السلوك */
+
+/* wobble3-1 */
+@keyframes wobble3_1-frames {
+  0%, 100% { transform: translate(0,0); }
+  50% { transform: translate(-3px, 3px); }
+}
+.wobble3-1 {
+  animation: wobble3_1-frames 0.7s ease-in-out infinite;
+}
+
+/* wobble3-2 */
+@keyframes wobble3_2-frames {
+  0%, 100% { transform: skewX(0) skewY(0); }
+  50% { transform: skewX(2deg) skewY(-2deg); }
+}
+.wobble3-2 {
+  animation: wobble3_2-frames 0.8s ease-in-out infinite;
+}
+
+/* wobble3-3 */
+@keyframes wobble3_3-frames {
+  0%, 100% { transform: rotate(0); }
+  20% { transform: rotate(1deg); }
+  80% { transform: rotate(-1deg); }
+}
+.wobble3-3 {
+  animation: wobble3_3-frames 1s ease-in-out infinite;
+}
+
+/* wobble3-4 */
+@keyframes wobble3_4-frames {
+  0%, 100% { transform: scale(1); }
+  25% { transform: scale(1.02); }
+  75% { transform: scale(0.98); }
+}
+.wobble3-4 {
+  animation: wobble3_4-frames 1s ease-in-out infinite;
+}
+
+/* wobble3-5 */
+@keyframes wobble3_5-frames {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+.wobble3-5 {
+  animation: wobble3_5-frames 0.6s ease-in-out infinite;
+}
+
+/* wobble3-6 */
+@keyframes wobble3_6-frames {
+  0%, 100% { transform: rotate(0); }
+  40% { transform: rotate(2deg); }
+  60% { transform: rotate(-2deg); }
+}
+.wobble3-6 {
+  animation: wobble3_6-frames 0.8s ease-in-out infinite;
+}
+
+/* wobble3-7 */
+@keyframes wobble3_7-frames {
+  0%, 100% { transform: scale(1); }
+  30% { transform: scale(1.05); }
+  70% { transform: scale(0.97); }
+}
+.wobble3-7 {
+  animation: wobble3_7-frames 0.9s ease-in-out infinite;
+}
+
+/* ----------------------------------
+   10) heartbeat (7 أنواع)
+---------------------------------- */
+
+/* heartbeat1 */
+@keyframes heartbeat1-frames {
+  0%, 100% { transform: scale(1); }
+  14% { transform: scale(1.3); }
+  28% { transform: scale(1); }
+  42% { transform: scale(1.3); }
+  70% { transform: scale(1); }
+}
+.heartbeat1 {
+  animation: heartbeat1-frames 1.3s ease-in-out infinite;
+}
+
+/* heartbeat2 */
+@keyframes heartbeat2-frames {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+.heartbeat2 {
+  animation: heartbeat2-frames 1s ease-in-out infinite;
+}
+
+/* heartbeat3 */
+@keyframes heartbeat3-frames {
+  0%, 40%, 100% { transform: scale(1); }
+  20% { transform: scale(1.25); }
+}
+.heartbeat3 {
+  animation: heartbeat3-frames 1.2s ease-in-out infinite;
+}
+
+/* heartbeat4 */
+@keyframes heartbeat4-frames {
+  0%, 100% { transform: scale(1); }
+  10%, 30%, 50%, 70% { transform: scale(1.15); }
+}
+.heartbeat4 {
+  animation: heartbeat4-frames 1.5s ease-in-out infinite;
+}
+
+/* heartbeat5 */
+@keyframes heartbeat5-frames {
+  0%, 100% { transform: scale(1); }
+  25% { transform: scale(1.3); }
+  75% { transform: scale(0.9); }
+}
+.heartbeat5 {
+  animation: heartbeat5-frames 1.4s ease-in-out infinite;
+}
+
+/* heartbeat6 */
+@keyframes heartbeat6-frames {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.3); }
+}
+.heartbeat6 {
+  animation: heartbeat6-frames 1.1s ease-in-out infinite;
+}
+
+/* heartbeat7 */
+@keyframes heartbeat7-frames {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.2); }
+  80% { transform: scale(0.95); }
+  100% { transform: scale(1); }
+}
+.heartbeat7 {
+  animation: heartbeat7-frames 1.4s ease-in-out infinite;
+}
+
+/* ----------------------------------
+   11) flash (7 أنواع)
+---------------------------------- */
+
+/* flash1 */
+@keyframes flash1-frames {
+  0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0; }
+}
+.flash1 {
+  animation: flash1-frames 1s ease-in-out infinite;
+}
+
+/* flash2 */
+@keyframes flash2-frames {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+.flash2 {
+  animation: flash2-frames 1s ease-in-out infinite;
+}
+
+/* flash3 */
+@keyframes flash3-frames {
+  0%, 45%, 90%, 100% { opacity: 1; }
+  15%, 75% { opacity: 0; }
+}
+.flash3 {
+  animation: flash3-frames 1.2s ease-in-out infinite;
+}
+
+/* flash4 */
+@keyframes flash4-frames {
+  0% { opacity: 1; }
+  25% { opacity: 0.5; }
+  50% { opacity: 1; }
+  75% { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+.flash4 {
+  animation: flash4-frames 0.8s ease-in-out infinite;
+}
+
+/* flash5 */
+@keyframes flash5-frames {
+  0%, 100% { opacity: 1; }
+  10%, 90% { opacity: 0; }
+}
+.flash5 {
+  animation: flash5-frames 1s ease-in-out infinite;
+}
+
+/* flash6 */
+@keyframes flash6-frames {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+.flash6 {
+  animation: flash6-frames 1.5s ease-in-out infinite;
+}
+
+/* flash7 */
+@keyframes flash7-frames {
+  0%, 100% { opacity: 1; }
+  30%, 60% { opacity: 0; }
+}
+.flash7 {
+  animation: flash7-frames 1.2s ease-in-out infinite;
+}
+
+/* ----------------------------------
+   12) blink (7 أنواع)
+---------------------------------- */
+
+/* blink1 */
+@keyframes blink1-frames {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+.blink1 {
+  animation: blink1-frames 1s step-start infinite;
+}
+
+/* blink2 */
+@keyframes blink2-frames {
+  0%, 60% { opacity: 1; }
+  61%, 100% { opacity: 0; }
+}
+.blink2 {
+  animation: blink2-frames 1s step-start infinite;
+}
+
+/* blink3 */
+@keyframes blink3-frames {
+  0%, 80% { opacity: 1; }
+  81%, 100% { opacity: 0; }
+}
+.blink3 {
+  animation: blink3-frames 0.8s step-start infinite;
+}
+
+/* blink4 */
+@keyframes blink4-frames {
+  0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0; }
+}
+.blink4 {
+  animation: blink4-frames 0.8s step-start infinite;
+}
+
+/* blink5 */
+@keyframes blink5-frames {
+  0%, 100% { opacity: 1; }
+  45%, 55% { opacity: 0; }
+}
+.blink5 {
+  animation: blink5-frames 1s step-start infinite;
+}
+
+/* blink6 */
+@keyframes blink6-frames {
+  0%, 40%, 80%, 100% { opacity: 1; }
+  10%, 30%, 50%, 70%, 90% { opacity: 0; }
+}
+.blink6 {
+  animation: blink6-frames 0.9s step-start infinite;
+}
+
+/* blink7 */
+@keyframes blink7-frames {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+.blink7 {
+  animation: blink7-frames 1.2s step-start infinite;
+}
+
+/* ----------------------------------
+   13) ping (7 أنواع)
+---------------------------------- */
+
+/* ping1 */
+@keyframes ping1-frames {
+  75%, 100% { transform: scale(2); opacity: 0; }
+}
+.ping1 {
+  position: relative;
+}
+.ping1::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0; top: 0;
+  border-radius: 50%;
+  background-color: currentColor;
+  opacity: 0.5;
+  animation: ping1-frames 1s ease-in-out infinite;
+}
+
+/* ping2 */
+@keyframes ping2-frames {
+  50% { transform: scale(1.5); opacity: 0.3; }
+  100% { transform: scale(2); opacity: 0; }
+}
+.ping2 {
+  position: relative;
+}
+.ping2::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0; top: 0;
+  border-radius: 50%;
+  background-color: currentColor;
+  opacity: 0.4;
+  animation: ping2-frames 1.2s ease-in-out infinite;
+}
+
+/* ping3 */
+@keyframes ping3-frames {
+  0% { transform: scale(0.8); opacity: 0.5; }
+  100% { transform: scale(2.2); opacity: 0; }
+}
+.ping3 {
+  position: relative;
+}
+.ping3::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: currentColor;
+  animation: ping3-frames 1s ease-in-out infinite;
+}
+
+/* ping4 */
+@keyframes ping4-frames {
+  0% { transform: scale(0.6); opacity: 0.7; }
+  50% { transform: scale(1.2); opacity: 0.3; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+.ping4 {
+  position: relative;
+}
+.ping4::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: currentColor;
+  animation: ping4-frames 1.4s ease-in-out infinite;
+}
+
+/* ping5 */
+@keyframes ping5-frames {
+  0% { transform: scale(0.8); opacity: 0.5; }
+  25% { transform: scale(1); opacity: 0.4; }
+  50% { transform: scale(1.4); opacity: 0.2; }
+  100% { transform: scale(2); opacity: 0; }
+}
+.ping5 {
+  position: relative;
+}
+.ping5::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: currentColor;
+  animation: ping5-frames 1.2s ease-in-out infinite;
+}
+.rubber-band {
+  animation: rubberBand 3s ease-in-out infinite;
+}
+.rubber-band2 {
+  animation: rubberBand 3s ease-in-out infinite;
+  animation-delay: 1s;
+}
+
+
+
+
+/* =========================================================================
+   ملاحظات ختامية:
+   - تستخدم كل هذه الحركات transition-timing-function: ease-in-out
+   - زمن الحركة بين 0.5s إلى 1s تقريباً (عدا بعض التأثيرات الخاصة)
+   - للاستخدام: أضف كلاس الحركة للعنصر، مثلاً: <div class="fade-in-up"></div>
+   - يمكنك الدمج مع style.css بكل سهولة
+   - أصبح لدينا أكثر من 100 حركة في هذا الملف
+========================================================================= */
+/* ===== قسم Fade (ظهور/اختفاء تدريجي) ===== */
+/* fade-in-up       → ظهور تدريجي من الأسفل للأعلى */
+/* fade-in-down     → ظهور تدريجي من الأعلى للأسفل */
+/* fade-in-left     → ظهور تدريجي من اليسار لليمين */
+/* fade-in-right    → ظهور تدريجي من اليمين لليسار */
+/* fade-in-center   → ظهور تدريجي مع تكبير خفيف من المنتصف */
+/* fade-out-up      → اختفاء تدريجي للأعلى */
+/* fade-out-down    → اختفاء تدريجي للأسفل */
+/* fade-out-left    → اختفاء تدريجي لليسار */
+/* fade-out-right   → اختفاء تدريجي لليمين */
+/* fade-out-center  → اختفاء تدريجي مع تصغير خفيف */
+
+/* ===== قسم Slide (انزلاق) ===== */
+/* slide-in-up      → انزلاق لأعلى مع ظهور */
+/* slide-in-down    → انزلاق لأسفل مع ظهور */
+/* slide-in-left    → انزلاق من اليسار */
+/* slide-in-right   → انزلاق من اليمين */
+/* slide-in-center  → انزلاق للوسط مع تكبير */
+/* slide-out-up     → انزلاق للأعلى عند الاختفاء */
+/* slide-out-down   → انزلاق لأسفل عند الاختفاء */
+/* slide-out-left   → انزلاق لليسار عند الاختفاء */
+/* slide-out-right  → انزلاق لليمين عند الاختفاء */
+/* slide-out-center → انزلاق للوسط مع تصغير */
+
+/* ===== قسم Zoom (تكبير/تصغير) ===== */
+/* zoom-in          → تكبير بسيط مع ظهور */
+/* zoom-in-up       → تكبير مع صعود */
+/* zoom-in-down     → تكبير مع نزول */
+/* zoom-in-left     → تكبير مع دخول من اليسار */
+/* zoom-in-right    → تكبير مع دخول من اليمين */
+/* zoom-out         → تصغير بسيط مع اختفاء */
+/* zoom-out-up      → تصغير مع صعود */
+/* zoom-out-down    → تصغير مع نزول */
+/* zoom-out-left    → تصغير مع خروج لليسار */
+/* zoom-out-right   → تصغير مع خروج لليمين */
+
+/* ===== قسم Rotate (دوران) ===== */
+/* rotate-in            → دوران للداخل */
+/* rotate-in-up-left     → دوران لأعلى من اليسار */
+/* rotate-in-up-right    → دوران لأعلى من اليمين */
+/* rotate-in-down-left   → دوران لأسفل من اليسار */
+/* rotate-in-down-right  → دوران لأسفل من اليمين */
+/* rotate-out            → دوران للخارج */
+/* rotate-out-up-left    → دوران للخارج لأعلى يسار */
+/* rotate-out-up-right   → دوران للخارج لأعلى يمين */
+/* rotate-out-down-left  → دوران للخارج لأسفل يسار */
+/* rotate-out-down-right → دوران للخارج لأسفل يمين */
+
+/* ===== قسم Bounce (ارتداد) ===== */
+/* bounce-in         → ارتداد عند الدخول */
+/* bounce-in-down    → ارتداد من أعلى */
+/* bounce-in-up      → ارتداد من أسفل */
+/* bounce-in-left    → ارتداد من اليسار */
+/* bounce-in-right   → ارتداد من اليمين */
+/* bounce-in-right2   → عند اللمس ارتداد من اليمين */
+/* bounce-out        → ارتداد للخارج */
+/* bounce-out-up     → ارتداد للخارج لأعلى */
+/* bounce-out-down   → ارتداد للخارج لأسفل */
+/* bounce-out-left   → ارتداد للخارج لليسار */
+/* bounce-out-right  → ارتداد للخارج لليمين */
+
+/* ===== قسم Flip (قلب ثلاثي الأبعاد) ===== */
+/* flip-in-x           → قلب للداخل حول المحور X */
+/* flip-in-y           → قلب للداخل حول المحور Y */
+/* flip-out-x          → قلب للخارج حول المحور X */
+/* flip-out-y          → قلب للخارج حول المحور Y */
+/* flip-in-diagonal-1  → قلب للداخل بشكل قطري */
+/* flip-in-diagonal-2  → قلب للداخل بشكل قطري آخر */
+/* flip-out-diagonal-1 → قلب للخارج بشكل قطري */
+/* flip-out-diagonal-2 → قلب للخارج بشكل قطري آخر */
+/* flip-cards          → قلب بطاقات (Card Flip) */
+/* flip-cards-reverse  → قلب بطاقات بالعكس */
+
+/* ===== قسم Roll (تدحرج) ===== */
+/* roll-in-left    → تدحرج من اليسار */
+/* roll-in-right   → تدحرج من اليمين */
+/* roll-in-top     → تدحرج من الأعلى */
+/* roll-in-bottom  → تدحرج من الأسفل */
+/* roll-out-left   → تدحرج للخارج يسار */
+/* roll-out-right  → تدحرج للخارج يمين */
+/* roll-out-top    → تدحرج للخارج أعلى */
+/* roll-out-bottom → تدحرج للخارج أسفل */
+/* roll-in-center  → تدحرج للداخل مع تكبير */
+/* roll-out-center → تدحرج للخارج مع تصغير */
+
+/* ===== قسم Scale (تمدد/انكماش) ===== */
+/* scale-up              → تكبير تدريجي */
+/* scale-up2              →  عند اللمس تكبير تدريجي */
+/* scale-down            → تصغير تدريجي */
+/* scale-up-center       → تكبير من الوسط */
+/* scale-down-center     → تصغير للوسط */
+/* scale-up-horizontal   → تمدد أفقي */
+/* scale-up-vertical     → تمدد عمودي */
+/* scale-down-horizontal → انكماش أفقي */
+/* scale-down-vertical   → انكماش عمودي */
+/* scale-bounce-in       → تكبير مع ارتداد */
+/* scale-bounce-out      → تصغير مع ارتداد */
+
+/* ===== قسم Perspective (منظور ثلاثي الأبعاد) ===== */
+/* perspective-in         → دخول مع منظور أمامي */
+/* perspective-out        → خروج مع منظور أمامي */
+/* perspective-left       → دخول من منظور يسار */
+/* perspective-right      → دخول من منظور يمين */
+/* perspective-up         → دخول من منظور علوي */
+/* perspective-down       → دخول من منظور سفلي */
+/* perspective-rotate-in  → دوران داخلي بمنظور */
+/* perspective-rotate-out → دوران خارجي بمنظور */
+/* perspective-flip-in    → قلب داخلي بمنظور */
+/* perspective-flip-out   → قلب خارجي بمنظور */
+
+/* ===== قسم الحركات الإضافية (Special Effects) ===== */
+/* pulse       → نبض متكرر */
+/* shake       → اهتزاز جانبي */
+/* swing       → تأرجح مثل البندول */
+/* jello       → اهتزاز جيلاتيني */
+/* rubber-band → مرونة مطاطية */
+/* rubber-band2 → تاخر عن التاني مرونة مطاطية */
+/* wobble      → اهتزاز عشوائي */
+/* wobble2      → تاخير الاهتزاز عن الاول اهتزاز عشوائي */
+/* wobble3      → اقاف الاهتزاز عند اللمث اهتزاز عشوائي */
+/* heartbeat   → نبض قلب */
+/* flash       → وميض متكرر */
+/* blink       → وميض/اختفاء سريع */
+/* ping        → نبضة دائرية متلاشة */
+/*animation-play-state: paused;*/

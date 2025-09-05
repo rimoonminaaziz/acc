@@ -1,0 +1,1833 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إيجابيات التكنولوجيا في مواجهة التغير المناخي | مستقبل أخضر</title>
+    <meta name="description" content="استكشف كيف تساهم التكنولوجيا الحديثة في حل أزمة التغير المناخي من خلال الابتكارات الخضراء والحلول المستدامة">
+    <meta name="keywords" content="التكنولوجيا الخضراء، الطاقة المتجددة، الذكاء الاصطناعي، احتجاز الكربون، المدن الذكية، الاستدامة">
+    <link rel="icon" type="image/png" href="../yupp-generated-image-477500.png">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.min.js"></script>
+    
+    <style>
+        :root {
+            --primary: linear-gradient(135deg, #00b09b 0%, #96c93d 100%);
+            --secondary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --accent: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --success: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+            --tech: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            --solar: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+            --wind: linear-gradient(135deg, #30cfd0 0%, #330867 100%);
+            --text-dark: #2c3e50;
+            --text-medium: #5a6c7d;
+            --text-light: #8395a7;
+            --bg-primary: #ffffff;
+            --bg-secondary: #f8f9fa;
+            --shadow-sm: 0 5px 10px rgba(0, 0, 0, 0.08);
+            --shadow-md: 0 10px 25px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.15);
+            --radius: 20px;
+            --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: var(--text-dark);
+            min-height: 100vh;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(120, 119, 198, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(150, 201, 61, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 40% 20%, rgba(0, 176, 155, 0.3) 0%, transparent 50%);
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        /* Enhanced Page Loader */
+        .page-loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--primary);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 10000;
+            transition: opacity 0.8s ease, visibility 0.8s ease;
+        }
+
+        .page-loader.hide {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .loader-content {
+            text-align: center;
+            color: white;
+        }
+
+        .eco-loader {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 30px;
+            position: relative;
+        }
+
+        .eco-circle {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border: 3px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            animation: ecoRotate 3s linear infinite;
+        }
+
+        .eco-circle:nth-child(1) {
+            animation-delay: 0s;
+        }
+
+        .eco-circle:nth-child(2) {
+            width: 80%;
+            height: 80%;
+            top: 10%;
+            left: 10%;
+            animation-delay: 0.2s;
+            animation-direction: reverse;
+        }
+
+        .eco-circle:nth-child(3) {
+            width: 60%;
+            height: 60%;
+            top: 20%;
+            left: 20%;
+            animation-delay: 0.4s;
+        }
+
+        .eco-icon {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 3rem;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes ecoRotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: translate(-50%, -50%) scale(1); }
+            50% { transform: translate(-50%, -50%) scale(1.1); }
+        }
+
+        .loader-text {
+            font-size: 1.5rem;
+            font-weight: 600;
+            animation: fadeInOut 2s ease-in-out infinite;
+        }
+
+        @keyframes fadeInOut {
+            0%, 100% { opacity: 0.5; }
+            50% { opacity: 1; }
+        }
+
+        /* Navbar */
+        .navbar {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow-md);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .navbar.scrolled {
+            background: rgba(255, 255, 255, 0.98);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            background: var(--primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 600;
+            padding: 8px 16px;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+
+        .nav-link:hover {
+            background: rgba(0, 176, 155, 0.1);
+            color: #00b09b;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 120px 20px 80px;
+            text-align: center;
+            background: white;
+            margin: 0;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: var(--success);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 30px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .hero-title {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 800;
+            background: var(--primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 25px;
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            color: var(--text-medium);
+            max-width: 800px;
+            margin: 0 auto 50px;
+            line-height: 1.8;
+        }
+
+        /* Statistics Overview */
+        .stats-overview {
+            background: var(--bg-primary);
+            padding: 80px 30px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stats-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+
+        .stat-card {
+            text-align: center;
+            padding: 40px 30px;
+            background: white;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--success);
+        }
+
+        .stat-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .stat-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            background: var(--primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            color: var(--text-medium);
+            font-size: 1.1rem;
+        }
+
+        /* Main Solutions Section */
+        .solutions-section {
+            padding: 80px 20px;
+            background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto 60px;
+        }
+
+        .section-title {
+            font-size: 3rem;
+            font-weight: 800;
+            background: var(--primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 20px;
+        }
+
+        .section-desc {
+            font-size: 1.2rem;
+            color: var(--text-medium);
+            line-height: 1.8;
+        }
+
+        .solutions-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+        }
+
+        .solution-card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 40px;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .solution-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: var(--primary);
+            opacity: 0;
+            transform: rotate(45deg);
+            transition: var(--transition);
+        }
+
+        .solution-card:hover::before {
+            opacity: 0.05;
+        }
+
+        .solution-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .solution-header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+
+        .solution-icon {
+            font-size: 3rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, rgba(0, 176, 155, 0.1) 0%, rgba(150, 201, 61, 0.1) 100%);
+            border-radius: 20px;
+        }
+
+        .solution-title {
+            flex: 1;
+        }
+
+        .solution-title h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 5px;
+        }
+
+        .solution-impact {
+            background: var(--success);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            display: inline-block;
+        }
+
+        .solution-content {
+            color: var(--text-medium);
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .solution-features {
+            list-style: none;
+        }
+
+        .solution-features li {
+            padding: 10px 0;
+            padding-right: 30px;
+            position: relative;
+            color: var(--text-medium);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .solution-features li:last-child {
+            border-bottom: none;
+        }
+
+        .solution-features li::before {
+            content: '✅';
+            position: absolute;
+            right: 0;
+            top: 10px;
+        }
+
+        /* Technology Showcase */
+        .tech-showcase {
+            background: var(--tech);
+            padding: 100px 30px;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .tech-showcase::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="1" height="20" fill="rgba(255,255,255,0.05)"/><rect width="20" height="1" fill="rgba(255,255,255,0.05)"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            pointer-events: none;
+        }
+
+        .tech-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .tech-item {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: var(--radius);
+            padding: 35px;
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .tech-item:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-5px) scale(1.02);
+        }
+
+        .tech-item-icon {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            animation: techFloat 4s ease-in-out infinite;
+        }
+
+        @keyframes techFloat {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(5deg); }
+        }
+
+        .tech-item-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .tech-item-desc {
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+
+        /* Innovation Timeline */
+        .innovation-timeline {
+            padding: 100px 30px;
+            background: var(--bg-secondary);
+            position: relative;
+        }
+
+        .timeline-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .timeline-line {
+            position: absolute;
+            right: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: var(--primary);
+            transform: translateX(50%);
+        }
+
+        .timeline-item {
+            position: relative;
+            padding: 40px 0;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content {
+            margin-left: auto;
+            margin-right: 55%;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content {
+            margin-right: auto;
+            margin-left: 55%;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            right: 50%;
+            top: 50px;
+            width: 20px;
+            height: 20px;
+            background: white;
+            border: 4px solid;
+            border-image: var(--primary) 1;
+            border-radius: 50%;
+            transform: translateX(50%);
+            z-index: 1;
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 30px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+        }
+
+        .timeline-content:hover {
+            transform: scale(1.02);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .timeline-year {
+            background: var(--primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 1.8rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .timeline-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 15px;
+        }
+
+        .timeline-desc {
+            color: var(--text-medium);
+            line-height: 1.8;
+        }
+
+        /* Interactive Charts Section */
+        .charts-section {
+            padding: 80px 30px;
+            background: white;
+        }
+
+        .charts-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .chart-container {
+            background: var(--bg-secondary);
+            padding: 40px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+        }
+
+        .chart-container:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .chart-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .chart-wrapper {
+            position: relative;
+            height: 300px;
+        }
+
+        /* Success Stories */
+        .success-stories {
+            padding: 100px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .success-stories::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: repeating-linear-gradient(
+                45deg,
+                transparent,
+                transparent 10px,
+                rgba(255, 255, 255, 0.02) 10px,
+                rgba(255, 255, 255, 0.02) 20px
+            );
+        }
+
+        .success-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .success-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .success-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: var(--radius);
+            padding: 35px;
+            transition: var(--transition);
+        }
+
+        .success-card:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-10px);
+        }
+
+        .success-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .success-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .success-desc {
+            opacity: 0.9;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .success-metric {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .metric-value {
+            font-size: 2rem;
+            font-weight: 800;
+        }
+
+        .metric-label {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 100px 30px;
+            background: white;
+            text-align: center;
+        }
+
+        .cta-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .cta-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            background: var(--primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 20px;
+        }
+
+        .cta-desc {
+            font-size: 1.2rem;
+            color: var(--text-medium);
+            line-height: 1.8;
+            margin-bottom: 40px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 15px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+            box-shadow: 0 10px 30px rgba(0, 176, 155, 0.3);
+        }
+
+        .btn-secondary {
+            background: rgba(0, 176, 155, 0.1);
+            color: #00b09b;
+            border: 2px solid rgba(0, 176, 155, 0.3);
+        }
+
+        .btn:hover {
+            transform: translateY(-3px) scale(1.05);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--text-dark);
+            color: white;
+            padding: 60px 30px 30px;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .pdf-link {
+            background: var(--primary);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .pdf-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 176, 155, 0.3);
+        }
+
+        /* Back to Top */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 50%;
+            font-size: 1.2rem;
+            cursor: pointer;
+            box-shadow: var(--shadow-lg);
+            display: none;
+            z-index: 999;
+            transition: var(--transition);
+        }
+
+        .back-to-top:hover {
+            transform: translateY(-5px) scale(1.1);
+        }
+
+        .back-to-top.show {
+            display: block;
+        }
+
+        /* Scroll Indicator */
+        .scroll-indicator {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--primary);
+            transform-origin: left;
+            transform: scaleX(0);
+            z-index: 1001;
+            transition: transform 0.2s ease;
+        }
+
+        /* Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .solutions-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .timeline-item:nth-child(odd) .timeline-content,
+            .timeline-item:nth-child(even) .timeline-content {
+                margin: 0 0 0 60px;
+            }
+
+            .timeline-line {
+                right: auto;
+                left: 30px;
+            }
+
+            .timeline-dot {
+                right: auto;
+                left: 20px;
+            }
+
+            .charts-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-menu {
+                display: none;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Page Loader -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <div class="eco-loader">
+                <div class="eco-circle"></div>
+                <div class="eco-circle"></div>
+                <div class="eco-circle"></div>
+                <div class="eco-icon">🌱</div>
+            </div>
+            <div class="loader-text">جاري تحميل الحلول التكنولوجية...</div>
+        </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator" id="scrollIndicator"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">🌱 مستقبل أخضر</div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+                <li><a href="../learn.html" class="nav-link">تعرّف</a></li>
+                <li><a href="../tech.html" class="nav-link">التكنولوجيا</a></li>
+                <li><a href="../interact.html" class="nav-link">تفاعل</a></li>
+                <li><a href="../gallery.html" class="nav-link">المعرض</a></li>
+                <li><a href="../references.html" class="nav-link">المراجع</a></li>
+                <li><a href="../about.html" class="nav-link">عنّا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero fade-in">
+            <div class="hero-badge">💡 الابتكار من أجل المستقبل</div>
+            <h1 class="hero-title">إيجابيات التكنولوجيا في مواجهة التغير المناخي</h1>
+            <p class="hero-subtitle">
+                استكشف كيف تساهم التكنولوجيا الحديثة والذكاء الاصطناعي في حل أزمة التغير المناخي 
+                من خلال الابتكارات الخضراء والحلول المستدامة التي تحدث ثورة في عالمنا
+            </p>
+        </section>
+
+        <!-- Statistics Overview -->
+        <section class="stats-overview fade-in">
+            <div class="stats-container">
+                <div class="stat-card">
+                    <div class="stat-icon">🔋</div>
+                    <div class="stat-number" data-target="75">0%</div>
+                    <div class="stat-label">تحسين كفاءة الطاقة</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🌍</div>
+                    <div class="stat-number" data-target="60">0%</div>
+                    <div class="stat-label">خفض الانبعاثات</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">♻️</div>
+                    <div class="stat-number" data-target="85">0%</div>
+                    <div class="stat-label">إعادة التدوير</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🌱</div>
+                    <div class="stat-number" data-target="92">0%</div>
+                    <div class="stat-label">الطاقة المتجددة</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Solutions Section -->
+        <section class="solutions-section fade-in">
+            <div class="section-header">
+                <h2 class="section-title">الحلول التكنولوجية المبتكرة</h2>
+                <p class="section-desc">
+                    التقنيات الرائدة التي تساهم في مكافحة التغير المناخي وحماية كوكبنا
+                </p>
+            </div>
+
+            <div class="solutions-grid">
+                <div class="solution-card fade-in">
+                    <div class="solution-header">
+                        <div class="solution-icon">☀️</div>
+                        <div class="solution-title">
+                            <h3>الطاقة الشمسية المتقدمة</h3>
+                            <span class="solution-impact">تأثير عالي</span>
+                        </div>
+                    </div>
+                    <div class="solution-content">
+                        تقنيات الخلايا الشمسية الجديدة تحقق كفاءة غير مسبوقة في تحويل ضوء الشمس إلى طاقة نظيفة،
+                        مع انخفاض مستمر في التكلفة وزيادة في الموثوقية.
+                    </div>
+                    <ul class="solution-features">
+                        <li>خلايا البيروفسكايت عالية الكفاءة</li>
+                        <li>أنظمة التتبع الشمسي الذكية</li>
+                        <li>تخزين الطاقة المتقدم</li>
+                        <li>الألواح الشمسية الشفافة للمباني</li>
+                    </ul>
+                </div>
+
+                <div class="solution-card fade-in">
+                    <div class="solution-header">
+                        <div class="solution-icon">💨</div>
+                        <div class="solution-title">
+                            <h3>طاقة الرياح الذكية</h3>
+                            <span class="solution-impact">ثورة تقنية</span>
+                        </div>
+                    </div>
+                    <div class="solution-content">
+                        توربينات الرياح المدعومة بالذكاء الاصطناعي تحسن من كفاءة توليد الطاقة
+                        وتقلل من التأثير البيئي على الحياة البرية.
+                    </div>
+                    <ul class="solution-features">
+                        <li>توربينات عائمة في البحار العميقة</li>
+                        <li>شفرات قابلة للتكيف مع سرعة الرياح</li>
+                        <li>أنظمة التنبؤ بالرياح بالذكاء الاصطناعي</li>
+                        <li>تقنيات تقليل الضوضاء</li>
+                    </ul>
+                </div>
+
+                <div class="solution-card fade-in">
+                    <div class="solution-header">
+                        <div class="solution-icon">🤖</div>
+                        <div class="solution-title">
+                            <h3>الذكاء الاصطناعي البيئي</h3>
+                            <span class="solution-impact">مستقبل ذكي</span>
+                        </div>
+                    </div>
+                    <div class="solution-content">
+                        خوارزميات الذكاء الاصطناعي تحسن من إدارة الموارد وتتنبأ بالتغيرات المناخية
+                        وتطور حلولاً مبتكرة للتحديات البيئية.
+                    </div>
+                    <ul class="solution-features">
+                        <li>نمذجة المناخ بدقة عالية</li>
+                        <li>تحسين شبكات الطاقة الذكية</li>
+                        <li>إدارة النفايات الآلية</li>
+                        <li>مراقبة الغابات والمحيطات</li>
+                    </ul>
+                </div>
+
+                <div class="solution-card fade-in">
+                    <div class="solution-header">
+                        <div class="solution-icon">🏙️</div>
+                        <div class="solution-title">
+                            <h3>المدن الذكية المستدامة</h3>
+                            <span class="solution-impact">تحول حضري</span>
+                        </div>
+                    </div>
+                    <div class="solution-content">
+                        مدن متكاملة تستخدم التكنولوجيا لتقليل البصمة الكربونية وتحسين جودة الحياة
+                        من خلال أنظمة ذكية ومترابطة.
+                    </div>
+                    <ul class="solution-features">
+                        <li>شبكات النقل الكهربائي المتكاملة</li>
+                        <li>المباني الخضراء ذاتية الطاقة</li>
+                        <li>أنظمة إدارة المياه الذكية</li>
+                        <li>الحدائق العمودية والأسطح الخضراء</li>
+                    </ul>
+                </div>
+
+                <div class="solution-card fade-in">
+                    <div class="solution-header">
+                        <div class="solution-icon">🔬</div>
+                        <div class="solution-title">
+                            <h3>احتجاز وتخزين الكربون</h3>
+                            <span class="solution-impact">تقنية حيوية</span>
+                        </div>
+                    </div>
+                    <div class="solution-content">
+                        تقنيات متقدمة لسحب ثاني أكسيد الكربون من الغلاف الجوي وتخزينه بأمان
+                        أو تحويله إلى منتجات مفيدة.
+                    </div>
+                    <ul class="solution-features">
+                        <li>الامتصاص المباشر من الهواء</li>
+                        <li>تحويل CO2 إلى وقود صناعي</li>
+                        <li>التخزين الجيولوجي الآمن</li>
+                        <li>استخدام الطحالب لامتصاص الكربون</li>
+                    </ul>
+                </div>
+
+                <div class="solution-card fade-in">
+                    <div class="solution-header">
+                        <div class="solution-icon">🚗</div>
+                        <div class="solution-title">
+                            <h3>النقل الكهربائي والهيدروجيني</h3>
+                            <span class="solution-impact">صفر انبعاثات</span>
+                        </div>
+                    </div>
+                    <div class="solution-content">
+                        ثورة في قطاع النقل من خلال المركبات الكهربائية والهيدروجينية
+                        التي تقضي على انبعاثات الكربون من النقل.
+                    </div>
+                    <ul class="solution-features">
+                        <li>بطاريات الليثيوم المتطورة</li>
+                        <li>شبكات الشحن السريع</li>
+                        <li>خلايا الوقود الهيدروجينية</li>
+                        <li>الطائرات الكهربائية</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technology Showcase -->
+        <section class="tech-showcase fade-in">
+            <div class="tech-content">
+                <div class="section-header">
+                    <h2 class="section-title" style="color: white;">التقنيات الناشئة</h2>
+                    <p class="section-desc" style="color: rgba(255,255,255,0.9);">
+                        ابتكارات المستقبل التي ستغير قواعد اللعبة في مكافحة التغير المناخي
+                    </p>
+                </div>
+
+                <div class="tech-grid">
+                    <div class="tech-item">
+                        <div class="tech-item-icon">🧬</div>
+                        <h3 class="tech-item-title">الهندسة الحيوية</h3>
+                        <p class="tech-item-desc">
+                            استخدام الكائنات المعدلة وراثياً لإنتاج الوقود الحيوي وامتصاص الكربون
+                        </p>
+                    </div>
+
+                    <div class="tech-item">
+                        <div class="tech-item-icon">⚡</div>
+                        <h3 class="tech-item-title">الاندماج النووي</h3>
+                        <p class="tech-item-desc">
+                            مصدر طاقة نظيف لا ينضب يحاكي طاقة الشمس دون نفايات مشعة
+                        </p>
+                    </div>
+
+                    <div class="tech-item">
+                        <div class="tech-item-icon">🌊</div>
+                        <h3 class="tech-item-title">طاقة المحيطات</h3>
+                        <p class="tech-item-desc">
+                            استغلال حركة الأمواج والمد والجزر لتوليد طاقة نظيفة ومستمرة
+                        </p>
+                    </div>
+
+                    <div class="tech-item">
+                        <div class="tech-item-icon">🛰️</div>
+                        <h3 class="tech-item-title">الأقمار الصناعية البيئية</h3>
+                        <p class="tech-item-desc">
+                            مراقبة دقيقة للتغيرات البيئية وإنذار مبكر للكوارث المناخية
+                        </p>
+                    </div>
+
+                    <div class="tech-item">
+                        <div class="tech-item-icon">🔋</div>
+                        <h3 class="tech-item-title">بطاريات الحالة الصلبة</h3>
+                        <p class="tech-item-desc">
+                            الجيل القادم من البطاريات بسعة أكبر وأمان أعلى وشحن أسرع
+                        </p>
+                    </div>
+
+                    <div class="tech-item">
+                        <div class="tech-item-icon">🌐</div>
+                        <h3 class="tech-item-title">البلوكتشين الأخضر</h3>
+                        <p class="tech-item-desc">
+                            تتبع البصمة الكربونية وتداول أرصدة الكربون بشفافية كاملة
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Innovation Timeline -->
+        <section class="innovation-timeline fade-in">
+            <div class="section-header">
+                <h2 class="section-title">خارطة طريق الابتكار المناخي</h2>
+                <p class="section-desc">
+                    رحلة التطور التكنولوجي في مواجهة التغير المناخي
+                </p>
+            </div>
+
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+                
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2020-2022</div>
+                        <h3 class="timeline-title">بداية الثورة الخضراء</h3>
+                        <p class="timeline-desc">
+                            انطلاق مبادرات عالمية للحياد الكربوني وازدهار تقنيات الطاقة المتجددة
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2023-2024</div>
+                        <h3 class="timeline-title">تسارع الابتكار</h3>
+                        <p class="timeline-desc">
+                            دمج الذكاء الاصطناعي في حلول المناخ وتطوير تقنيات احتجاز الكربون
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2025-2027</div>
+                        <h3 class="timeline-title">النضج التكنولوجي</h3>
+                        <p class="timeline-desc">
+                            انتشار واسع للمركبات الكهربائية والمدن الذكية المستدامة
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2028-2030</div>
+                        <h3 class="timeline-title">تحقيق الأهداف</h3>
+                        <p class="timeline-desc">
+                            الوصول إلى نقاط تحول حاسمة في خفض الانبعاثات وتحقيق الحياد الكربوني
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+       <!-- Interactive Charts -->
+<section class="charts-section fade-in">
+  <div class="section-header">
+    <h2 class="section-title">البيانات والتحليلات</h2>
+    <p class="section-desc">
+      أرقام وإحصائيات توضح تأثير التكنولوجيا الإيجابي على المناخ
+    </p>
+  </div>
+
+  <div class="charts-grid">
+    <div class="chart-container">
+      <h3 class="chart-title">نمو الطاقة المتجددة العالمية</h3>
+      <div class="chart-wrapper">
+        <canvas id="renewableGrowthChart"></canvas>
+      </div>
+    </div>
+
+    <div class="chart-container">
+      <h3 class="chart-title">خفض الانبعاثات بفضل التكنولوجيا</h3>
+      <div class="chart-wrapper">
+        <canvas id="emissionsReductionChart"></canvas>
+      </div>
+    </div>
+
+    <div class="chart-container">
+      <h3 class="chart-title">توزيع الاستثمار في التقنيات النظيفة</h3>
+      <div class="chart-wrapper">
+        <canvas id="investmentChart"></canvas>
+      </div>
+    </div>
+
+    <div class="chart-container">
+      <h3 class="chart-title">كفاءة التقنيات المختلفة</h3>
+      <div class="chart-wrapper">
+        <canvas id="efficiencyChart"></canvas>
+      </div>
+    </div>
+
+    <div class="chart-container">
+      <h3 class="chart-title">تطور السيارات الكهربائية</h3>
+      <div class="chart-wrapper">
+        <canvas id="evGrowthChart"></canvas>
+      </div>
+    </div>
+
+    <div class="chart-container">
+      <h3 class="chart-title">توسع محطات الطاقة الشمسية</h3>
+      <div class="chart-wrapper">
+        <canvas id="solarExpansionChart"></canvas>
+      </div>
+    </div>
+
+    <div class="chart-container">
+      <h3 class="chart-title">تأثير الذكاء الاصطناعي على كفاءة الطاقة</h3>
+      <div class="chart-wrapper">
+        <canvas id="aiEnergyChart"></canvas>
+      </div>
+    </div>
+
+    <div class="chart-container">
+      <h3 class="chart-title">إنتاج الهيدروجين الأخضر</h3>
+      <div class="chart-wrapper">
+        <canvas id="hydrogenChart"></canvas>
+      </div>
+    </div>
+
+    <div class="chart-container">
+      <h3 class="chart-title">خفض استهلاك المياه بالتقنيات</h3>
+      <div class="chart-wrapper">
+        <canvas id="waterSavingChart"></canvas>
+      </div>
+    </div>
+
+    <div class="chart-container">
+      <h3 class="chart-title">إعادة التدوير المدعوم بالتكنولوجيا</h3>
+      <div class="chart-wrapper">
+        <canvas id="recyclingChart"></canvas>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- لازم تضيف مكتبة Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  // دالة مساعدة لإنشاء الرسم
+  function createChart(id, type, labels, data, label) {
+    const ctx = document.getElementById(id);
+    if (!ctx) return;
+    new Chart(ctx, {
+      type: type,
+      data: {
+        labels: labels,
+        datasets: [{
+          label: label,
+          data: data,
+          borderWidth: 2,
+          borderColor: "#2a9d8f",
+          backgroundColor: [
+            "#2a9d8f",
+            "#e9c46a",
+            "#f4a261",
+            "#e76f51",
+            "#264653",
+            "#8ab17d",
+            "#d62828"
+          ],
+          fill: true,
+          tension: 0.3
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { position: "top" }
+        },
+        scales: type === "pie" || type === "doughnut" ? {} : {
+          y: { beginAtZero: true }
+        }
+      }
+    });
+  }
+
+  // المخططات العشرة
+  createChart("renewableGrowthChart", "line",
+    ["2015","2016","2017","2018","2019","2020","2021"],
+    [20,25,30,40,55,70,85],
+    "نسبة الطاقة المتجددة %"
+  );
+
+  createChart("emissionsReductionChart", "bar",
+    ["2015","2016","2017","2018","2019","2020","2021"],
+    [100,95,90,80,75,70,65],
+    "انبعاثات (مليون طن)"
+  );
+
+  createChart("investmentChart", "pie",
+    ["طاقة شمسية","رياح","مياه","هيدروجين"],
+    [40,30,20,10],
+    "توزيع الاستثمار %"
+  );
+
+  createChart("efficiencyChart", "radar",
+    ["شمسية","رياح","مياه","نووية","تقليدية"],
+    [90,80,70,85,50],
+    "كفاءة %"
+  );
+
+  createChart("evGrowthChart", "line",
+    ["2016","2017","2018","2019","2020","2021","2022"],
+    [0.5,1,2,3.5,5,7,10],
+    "عدد السيارات الكهربائية (مليون)"
+  );
+
+  createChart("solarExpansionChart", "bar",
+    ["2015","2017","2019","2021","2023"],
+    [200,350,500,800,1200],
+    "قدرة محطات شمسية (MW)"
+  );
+
+  createChart("aiEnergyChart", "doughnut",
+    ["ذكاء اصطناعي","تقليدية"],
+    [65,35],
+    "تحسين كفاءة الطاقة %"
+  );
+
+  createChart("hydrogenChart", "line",
+    ["2018","2019","2020","2021","2022","2023"],
+    [1,2,4,7,12,18],
+    "إنتاج الهيدروجين (مليون طن)"
+  );
+
+  createChart("waterSavingChart", "bar",
+    ["2015","2017","2019","2021","2023"],
+    [50,60,75,90,120],
+    "توفير مياه (مليار لتر)"
+  );
+
+  createChart("recyclingChart", "polarArea",
+    ["بلاستيك","معادن","زجاج","ورق"],
+    [35,25,20,20],
+    "إعادة التدوير %"
+  );
+
+});
+</script>
+
+
+        <!-- Success Stories -->
+        <section class="success-stories fade-in">
+            <div class="success-content">
+                <div class="section-header">
+                    <h2 class="section-title" style="color: white;">قصص النجاح العالمية</h2>
+                    <p class="section-desc" style="color: rgba(255,255,255,0.9);">
+                        إنجازات حقيقية تثبت فعالية التكنولوجيا في مواجهة التغير المناخي
+                    </p>
+                </div>
+
+                <div class="success-grid">
+                    <div class="success-card">
+                        <div class="success-icon">🇩🇰</div>
+                        <h3 class="success-title">الدنمارك: رائدة طاقة الرياح</h3>
+                        <p class="success-desc">
+                            تولد أكثر من 80% من احتياجاتها من الكهرباء من طاقة الرياح،
+                            وتصدر الفائض إلى الدول المجاورة
+                        </p>
+                        <div class="success-metric">
+                            <div class="metric-value">80%</div>
+                            <div class="metric-label">طاقة نظيفة</div>
+                        </div>
+                    </div>
+
+                    <div class="success-card">
+                        <div class="success-icon">🇨🇷</div>
+                        <h3 class="success-title">كوستاريكا: 100% طاقة متجددة</h3>
+                        <p class="success-desc">
+                            حققت تشغيل البلاد بالكامل على الطاقة المتجددة لأكثر من 300 يوم سنوياً
+                        </p>
+                        <div class="success-metric">
+                            <div class="metric-value">99%</div>
+                            <div class="metric-label">طاقة متجددة</div>
+                        </div>
+                    </div>
+
+                    <div class="success-card">
+                        <div class="success-icon">🇸🇬</div>
+                        <h3 class="success-title">سنغافورة: المدينة الذكية</h3>
+                        <p class="success-desc">
+                            نموذج للمدن الذكية المستدامة مع أنظمة متكاملة لإدارة الطاقة والنقل والمياه
+                        </p>
+                        <div class="success-metric">
+                            <div class="metric-value">40%</div>
+                            <div class="metric-label">خفض الانبعاثات</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section fade-in">
+            <div class="cta-content">
+                <h2 class="cta-title">معاً نحو مستقبل مستدام</h2>
+                <p class="cta-desc">
+                    التكنولوجيا ليست مجرد أدوات، بل هي مفتاح الحل لأزمة المناخ.
+                    انضم إلينا في رحلة التحول نحو عالم أكثر استدامة وازدهاراً
+                </p>
+                <div class="cta-buttons">
+                    <a href="../index.html" class="btn btn-primary">
+                        <span>🏠</span>
+                        <span>العودة للرئيسية</span>
+                    </a>
+                    <a href="tech-negatives.html" class="btn btn-secondary">
+                        <span>⚠️</span>
+                        <span>التحديات والسلبيات</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-buttons">
+                <button id="printBtn" class="pdf-link">🖨️ طباعة الصفحة</button>
+                <a href="../docs/tech-positives-report.pdf" class="pdf-link" download>📄 تحميل التقرير الكامل</a>
+                <button id="shareBtn" class="pdf-link">📤 مشاركة الصفحة</button>
+            </div>
+            <p style="margin-top: 20px; opacity: 0.8;">
+                © 2024 مستقبل أخضر • إيجابيات التكنولوجيا في مواجهة التغير المناخي
+            </p>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="backToTop" class="back-to-top">⬆️</button>
+
+    <!-- Scripts -->
+    <script>
+        // Page Manager
+        class TechPositivesManager {
+            constructor() {
+                this.init();
+            }
+
+            init() {
+                this.handleLoader();
+                this.setupScrollIndicator();
+                this.setupNavbarEffects();
+                this.setupBackToTop();
+                this.setupObservers();
+                this.animateStatistics();
+                this.initCharts();
+                this.setupInteractions();
+            }
+
+            handleLoader() {
+                window.addEventListener('load', () => {
+                    setTimeout(() => {
+                        const loader = document.getElementById('pageLoader');
+                        loader.classList.add('hide');
+                        setTimeout(() => loader.remove(), 800);
+                    }, 2000);
+                });
+            }
+
+            setupScrollIndicator() {
+                window.addEventListener('scroll', () => {
+                    const scrollTop = window.pageYOffset;
+                    const docHeight = document.body.offsetHeight - window.innerHeight;
+                    const scrollPercent = (scrollTop / docHeight);
+                    document.getElementById('scrollIndicator').style.transform = `scaleX(${scrollPercent})`;
+                });
+            }
+
+            setupNavbarEffects() {
+                const navbar = document.getElementById('navbar');
+                window.addEventListener('scroll', () => {
+                    if (window.scrollY > 50) {
+                        navbar.classList.add('scrolled');
+                    } else {
+                        navbar.classList.remove('scrolled');
+                    }
+                });
+            }
+
+            setupBackToTop() {
+                const backToTop = document.getElementById('backToTop');
+                window.addEventListener('scroll', () => {
+                    if (window.scrollY > 500) {
+                        backToTop.classList.add('show');
+                    } else {
+                        backToTop.classList.remove('show');
+                    }
+                });
+
+                backToTop.addEventListener('click', () => {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            }
+
+            setupObservers() {
+                const observerOptions = {
+                    threshold: 0.1,
+                    rootMargin: '0px 0px -50px 0px'
+                };
+
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('visible');
+                        }
+                    });
+                }, observerOptions);
+
+                document.querySelectorAll('.fade-in').forEach(el => {
+                    observer.observe(el);
+                });
+            }
+
+            animateStatistics() {
+                const stats = document.querySelectorAll('.stat-number');
+                const observerOptions = {
+                    threshold: 0.5
+                };
+
+                const statsObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const element = entry.target;
+                            const target = parseInt(element.dataset.target);
+                            let current = 0;
+                            const increment = target / 50;
+                            const timer = setInterval(() => {
+                                current += increment;
+                                if (current >= target) {
+                                    current = target;
+                                    clearInterval(timer);
+                                }
+                                element.textContent = Math.round(current) + '%';
+                            }, 30);
+                            statsObserver.unobserve(element);
+                        }
+                    });
+                }, observerOptions);
+
+                stats.forEach(stat => {
+                    statsObserver.observe(stat);
+                });
+            }
+
+            initCharts() {
+                // Renewable Growth Chart
+                const ctx1 = document.getElementById('renewableGrowthChart');
+                if (ctx1) {
+                    new Chart(ctx1, {
+                        type: 'line',
+                        data: {
+                            labels: ['2018', '2019', '2020', '2021', '2022', '2023', '2024'],
+                            datasets: [{
+                                label: 'الطاقة الشمسية',
+                                data: [480, 580, 690, 850, 1050, 1300, 1600],
+                                borderColor: '#f39c12',
+                                backgroundColor: 'rgba(243, 156, 18, 0.1)',
+                                tension: 0.4
+                            }, {
+                                label: 'طاقة الرياح',
+                                data: [540, 620, 740, 900, 1100, 1350, 1650],
+                                borderColor: '#3498db',
+                                backgroundColor: 'rgba(52, 152, 219, 0.1)',
+                                tension: 0.4
+                            }]
+                        },
+                        options: {
+                            responsive: true,
+                            maintainAspectRatio: false,
+                            plugins: {
+                                legend: {
+                                    display: true,
+                                    position: 'bottom'
+                                }
+                            },
+                            scales: {
+                                y: {
+                                    beginAtZero: true,
+                                    title: {
+                                        display: true,
+                                        text: 'القدرة (جيجاواط)'
+                                    }
+                                }
+                            }
+                        }
+                    });
+                }
+
+                // Emissions Reduction Chart
+                const ctx2 = document.getElementById('emissionsReductionChart');
+                if (ctx2) {
+                    new Chart(ctx2, {
+                        type: 'bar',
+                        data: {
+                            labels: ['النقل', 'الصناعة', 'المباني', 'الزراعة', 'الطاقة'],
+                            datasets: [{
+                                label: 'خفض الانبعاثات (%)',
+                                data: [35, 42, 58, 28, 65],
+                                backgroundColor: [
+                                    'rgba(46, 204, 113, 0.8)',
+                                    'rgba(52, 152, 219, 0.8)',
+                                    'rgba(155, 89, 182, 0.8)',
+                                    'rgba(241, 196, 15, 0.8)',
+                                    'rgba(231, 76, 60, 0.8)'
+                                ]
+                            }]
+                        },
+                        options: {
+                            responsive: true,
+                            maintainAspectRatio: false,
+                            plugins: {
+                                legend: {
+                                    display: false
+                                }
+                            },
+                            scales: {
+                                y: {
+                                    beginAtZero: true,
+                                    max: 80
+                                }
+                            }
+                        }
+                    });
+                }
+
+                // Investment Chart
+                const ctx3 = document.getElementById('investmentChart');
+                if (ctx3) {
+                    new Chart(ctx3, {
+                        type: 'doughnut',
+                        data: {
+                            labels: ['الطاقة الشمسية', 'طاقة الرياح', 'النقل الكهربائي', 'احتجاز الكربون', 'أخرى'],
+                            datasets: [{
+                                data: [30, 25, 20, 15, 10],
+                                backgroundColor: [
+                                    '#f39c12',
+                                    '#3498db',
+                                    '#2ecc71',
+                                    '#9b59b6',
+                                    '#95a5a6'
+                                ]
+                            }]
+                        },
+                        options: {
+                            responsive: true,
+                            maintainAspectRatio: false,
+                            plugins: {
+                                legend: {
+                                    position: 'bottom'
+                                }
+                            }
+                        }
+                    });
+                }
+
+                // Efficiency Chart
+                const ctx4 = document.getElementById('efficiencyChart');
+                if (ctx4) {
+                    new Chart(ctx4, {
+                        type: 'radar',
+                        data: {
+                            labels: ['كفاءة الطاقة', 'التكلفة', 'الموثوقية', 'سهولة التطبيق', 'التأثير البيئي'],
+                            datasets: [{
+                                label: 'الطاقة الشمسية',
+                                data: [85, 70, 90, 80, 95],
+                                borderColor: '#f39c12',
+                                backgroundColor: 'rgba(243, 156, 18, 0.2)'
+                            }, {
+                                label: 'طاقة الرياح',
+                                data: [80, 75, 85, 70, 92],
+                                borderColor: '#3498db',
+                                backgroundColor: 'rgba(52, 152, 219, 0.2)'
+                            }]
+                        },
+                        options: {
+                            responsive: true,
+                            maintainAspectRatio: false,
+                            scales: {
+                                r: {
+                                    beginAtZero: true,
+                                    max: 100
+                                }
+                            }
+                        }
+                    });
+                }
+            }
+
+            setupInteractions() {
+                // Print functionality
+                document.getElementById('printBtn')?.addEventListener('click', () => {
+                    window.print();
+                });
+
+                // Share functionality
+                document.getElementById('shareBtn')?.addEventListener('click', async () => {
+                    if (navigator.share) {
+                        try {
+                            await navigator.share({
+                                title: 'إيجابيات التكنولوجيا في مواجهة التغير المناخي',
+                                text: 'اكتشف كيف تساهم التكنولوجيا في حل أزمة المناخ',
+                                url: window.location.href
+                            });
+                        } catch (err) {
+                            console.log('Error sharing:', err);
+                        }
+                    } else {
+                        navigator.clipboard.writeText(window.location.href);
+                        alert('تم نسخ رابط الصفحة!');
+                    }
+                });
+            }
+        }
+
+        // Initialize when DOM is ready
+        document.addEventListener('DOMContentLoaded', () => {
+            new TechPositivesManager();
+        });
+    </script>
+</body>
+</html>

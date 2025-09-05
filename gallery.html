@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض الوسائط</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="navbar">
+        <nav class="nav-container">
+            <div class="nav-brand">
+                <h3>مستقبل أخضر</h3>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                <li><a href="learn.html" class="nav-link">تعرّف</a></li>
+                <li><a href="tech.html" class="nav-link">التكنولوجيا</a></li>
+                <li><a href="interact.html" class="nav-link">تفاعل</a></li>
+                <li><a href="gallery.html" class="nav-link active">المعرض</a></li>
+                <li><a href="references.html" class="nav-link">المراجع</a></li>
+                <li><a href="about.html" class="nav-link">عنّا</a></li>
+                <li><a href="help.html" class="nav-link">مساعدة</a></li>
+                <li><a href="exit.html" class="nav-link">إنهاء</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main class="gallery-page">
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>معرض الصور والفيديو</h1>
+                <p class="intro-text">
+                    الصور والفيديوهات هي أدوات قوية تساعد على تخيل الحلول البيئية بشكل واقعي. استكشف هذا المعرض لترى كيف يمكن للتكنولوجيا أن ترسم ملامح مستقبلنا الأخضر، وكيف تساهم الابتكارات في حماية كوكبنا.
+                </p>
+            </div>
+        </section>
+
+        <!-- Image Gallery Section -->
+        <section class="image-gallery-section">
+            <div class="container">
+                <h2>معرض الصور</h2>
+                <div class="image-grid">
+                    <figure class="gallery-item fade-in">
+                        <img src="assets/img/hero.jpg" alt="طاقة نظيفة لمستقبل أخضر">
+                        <figcaption>طاقة نظيفة لمستقبل أخضر</figcaption>
+                    </figure>
+                    <figure class="gallery-item fade-in">
+                        <img src="assets/img/solar.jpg" alt="ألواح شمسية لتوليد الكهرباء">
+                        <figcaption>ألواح شمسية</figcaption>
+                    </figure>
+                    <figure class="gallery-item fade-in">
+                        <img src="assets/img/wind.jpg" alt="توربينات رياح في حقل">
+                        <figcaption>توربينات رياح</figcaption>
+                    </figure>
+                    <figure class="gallery-item fade-in">
+                        <img src="assets/img/carbon-capture.jpg" alt="نظام احتجاز الكربون في مصنع">
+                        <figcaption>نظام احتجاز الكربون</figcaption>
+                    </figure>
+                    <figure class="gallery-item fade-in">
+                        <img src="assets/img/smart-agri.jpg" alt="طائرة درون تراقب المحاصيل الزراعية">
+                        <figcaption>زراعة ذكية</figcaption>
+                    </figure>
+                    <figure class="gallery-item fade-in">
+                        <img src="assets/img/smart-city.jpg" alt="منظر جوي لمدينة ذكية ومستدامة">
+                        <figcaption>مدينة ذكية</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox container (hidden by default) -->
+        <div id="lightbox" class="lightbox-overlay" style="display: none;">
+            <span class="close-btn">&times;</span>
+            <img class="lightbox-content" id="lightbox-img">
+        </div>
+
+        <!-- Video Section -->
+        <section class="video-section">
+            <div class="container">
+                <h2>شاهد التكنولوجيا في العمل</h2>
+                <div class="video-container">
+                    <video controls>
+                        <source src="assets/video/climate.mp4" type="video/mp4">
+                        متصفحك لا يدعم عرض الفيديو.
+                    </video>
+                </div>
+                <p class="video-caption">
+                    لقطات توضح كيف تساعد الطاقة المتجددة والتقنيات الخضراء في بناء مستقبل مستدام وأكثر أمانًا للجميع.
+                </p>
+            </div>
+        </section>
+
+        <!-- Reflection Section -->
+        <section class="reflection-section">
+            <div class="container">
+                <div class="reflection-card">
+                    <div class="motivational-icon">🌍</div>
+                    <h3>تأمل الصورة</h3>
+                    <p id="reflection-quote">جارٍ تحميل جملة تحفيزية...</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>© مدرسة … – مشروع التغير المناخي والتكنولوجيا</p>
+                <div class="footer-links">
+                    <a href="index.html" class="back-button">العودة للرئيسية</a>
+                    <a href="docs/user-manual.pdf" class="pdf-link" download>تحميل دليل المستخدم (PDF)</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/gallery.js"></script>
+</body>
+</html>

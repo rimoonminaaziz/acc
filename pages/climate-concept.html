@@ -1,0 +1,1346 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مفهوم التغير المناخي | مستقبل أخضر</title>
+    <meta name="description" content="دليل شامل لفهم التغيرات المناخية وأثرها على البيئة والإنسان">
+    <meta name="keywords" content="التغير المناخي، البيئة، الاحتباس الحراري، الاستدامة">
+    <link rel="icon" type="image/x-icon" href="../yupp-generated-image-477500.png">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" as="style">
+    <link rel="preload" href="../assets/img/sky/1.jpg" as="image">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+    
+    <!-- Chart.js for data visualization -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.min.js"></script>
+    
+    <style>
+        :root {
+            --primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --secondary: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --accent: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            --success: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+            --warning: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+            --text-dark: #1a1a1a;
+            --text-medium: #4a5568;
+            --text-light: #718096;
+            --bg-primary: #ffffff;
+            --bg-secondary: #f7fafc;
+            --bg-tertiary: #edf2f7;
+            --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            --shadow-xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --radius-xl: 24px;
+            --transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            --spring: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Cairo', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.7;
+            background: 
+                radial-gradient(circle at 20% 20%, rgba(102, 126, 234, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(118, 75, 162, 0.1) 0%, transparent 50%),
+                linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+            color: var(--text-dark);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Advanced Loading Animation */
+        .page-loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--primary);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            opacity: 1;
+            transition: opacity 0.8s ease, visibility 0.8s ease;
+        }
+
+        .page-loader.hide {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .loader-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .loader-spinner {
+            width: 60px;
+            height: 60px;
+            border: 3px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            border-top-color: white;
+            animation: spin 1s ease-in-out infinite;
+        }
+
+        .loader-text {
+            color: white;
+            font-size: 1.2rem;
+            font-weight: 600;
+            opacity: 0.9;
+        }
+
+        .loader-progress {
+            width: 200px;
+            height: 4px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 2px;
+            overflow: hidden;
+        }
+
+        .loader-bar {
+            height: 100%;
+            background: white;
+            width: 0%;
+            animation: loadProgress 2s ease-in-out;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        @keyframes loadProgress {
+            to { width: 100%; }
+        }
+
+        /* Enhanced Navbar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            right: 0;
+            left: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px) saturate(180%);
+            box-shadow: var(--shadow-sm);
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .navbar.scrolled {
+            background: rgba(255, 255, 255, 0.98);
+            box-shadow: var(--shadow-md);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: auto;
+            padding: 15px 25px;
+        }
+
+        .nav-brand h3 {
+            background: var(--primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 800;
+            font-size: 1.4rem;
+        }
+
+        .nav-menu {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--text-medium);
+            font-weight: 600;
+            font-size: 0.95rem;
+            padding: 8px 16px;
+            border-radius: var(--radius-sm);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .nav-link:hover {
+            color: #667eea;
+            background: rgba(102, 126, 234, 0.1);
+        }
+
+        .nav-link.active {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* Advanced Scroll Indicator */
+        .scroll-indicator {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--primary);
+            transform-origin: left;
+            transform: scaleX(0);
+            z-index: 1100;
+            box-shadow: 0 2px 10px rgba(102, 126, 234, 0.3);
+        }
+
+        /* Enhanced Page Content */
+        .page-content {
+            padding: 140px 20px 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .hero-section {
+            text-align: center;
+            margin-bottom: 80px;
+            position: relative;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+
+        .hero-title {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            font-weight: 800;
+            background: var(--primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Enhanced Image with Parallax Effect */
+        .hero-image-container {
+            position: relative;
+            margin: 60px auto;
+            max-width: 800px;
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-xl);
+        }
+
+        .climate-image {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            transition: var(--transition);
+            filter: brightness(1.05) contrast(1.1) saturate(1.2);
+        }
+
+        .image-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+            color: white;
+            padding: 30px;
+            transform: translateY(100%);
+            transition: var(--spring);
+        }
+
+        .hero-image-container:hover .image-overlay {
+            transform: translateY(0);
+        }
+
+        .hero-image-container:hover .climate-image {
+            transform: scale(1.05);
+        }
+
+        /* Advanced Content Sections */
+        .content-section {
+            margin: 80px 0;
+            height: fit-content;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: var(--primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 15px;
+        }
+
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: var(--text-medium);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Enhanced Definition Box */
+        .definition-box {
+            background: var(--bg-primary);
+            padding: 50px;
+            border-radius: var(--radius-xl);
+            margin: 50px 0;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid rgba(102, 126, 234, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .definition-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 6px;
+            background: var(--primary);
+        }
+
+        .definition-box h2 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .definition-box p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-medium);
+        }
+
+        /* Revolutionary Grid System */
+        .key-points {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin: 60px 0;
+        }
+
+        .point-card {
+            background: var(--bg-primary);
+            padding: 40px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            transition: var(--spring);
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .point-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--secondary);
+            transform: scaleX(0);
+            transition: var(--transition);
+        }
+
+        .point-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .point-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .point-card h3 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .point-card p {
+            color: var(--text-medium);
+            line-height: 1.7;
+            font-size: 1rem;
+        }
+
+        /* Interactive Facts Section */
+        .facts-section {
+            background: var(--bg-primary);
+            padding: 80px 50px;
+            border-radius: var(--radius-xl);
+            margin: 80px 0;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .facts-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(102, 126, 234, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .facts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .fact-box {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            padding: 30px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
+            font-weight: 600;
+            transition: var(--spring);
+            cursor: pointer;
+            border: 2px solid transparent;
+        }
+
+        .fact-box:hover {
+            transform: scale(1.05) rotate(1deg);
+            background: var(--success);
+            color: white;
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+
+        /* Data Visualization */
+        .chart-container {
+            background: var(--bg-primary);
+            padding: 40px;
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-lg);
+            margin: 60px 0;
+            height: fit-content;
+        }
+
+        .chart-wrapper {
+            position: relative;
+            height: 400px;
+            width: 100%;
+        }
+
+        /* Enhanced CTA Section */
+        .cta-section {
+            text-align: center;
+            background: var(--primary);
+            color: white;
+            padding: 80px 50px;
+            border-radius: var(--radius-xl);
+            margin: 80px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="white" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+        }
+
+        .cta-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-title {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .cta-text {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+
+        /* Premium Buttons */
+        .btn-group {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 50px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: var(--spring);
+            position: relative;
+            overflow: hidden;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        .btn:hover {
+            transform: translateY(-3px) scale(1.05);
+        }
+
+        .btn-primary:hover {
+            box-shadow: 0 15px 35px rgba(102, 126, 234, 0.6);
+        }
+
+        /* Back to Top with Animation */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 50%;
+            font-size: 1.2rem;
+            cursor: pointer;
+            box-shadow: var(--shadow-lg);
+            display: none;
+            z-index: 999;
+            transition: var(--spring);
+        }
+
+        .back-to-top:hover {
+            transform: translateY(-5px) scale(1.1);
+        }
+
+        .back-to-top.show {
+            display: block;
+            animation: slideInLeft 0.5s ease;
+        }
+
+        @keyframes slideInLeft {
+            from {
+                transform: translateX(-100px);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        /* Enhanced Footer */
+        footer {
+            background: var(--text-dark);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .pdf-link {
+            background: var(--accent);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .pdf-link:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        /* Advanced Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .slide-up {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.6s ease;
+        }
+
+        .slide-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .page-content {
+                padding: 120px 15px 40px;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .key-points {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .definition-box,
+            .facts-section,
+            .cta-section {
+                padding: 30px 20px;
+            }
+
+            .nav-menu {
+                display: none; /* Add mobile menu toggle */
+            }
+
+            .chart-wrapper {
+                height: 300px;
+            }
+
+            .btn-group {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .facts-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .point-card {
+                padding: 25px;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            .navbar,
+            .back-to-top,
+            footer,
+            .scroll-indicator {
+                display: none !important;
+            }
+
+            .page-content {
+                padding: 20px;
+                margin: 0;
+                box-shadow: none;
+            }
+
+            .point-card,
+            .definition-box {
+                break-inside: avoid;
+                box-shadow: none;
+                border: 1px solid #ddd;
+            }
+        }
+        .hero-title {
+  animation: slide 2s infinite;
+}
+
+@keyframes slide {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(20px);
+  }
+}
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Advanced Page Loader -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-container">
+            <div class="loader-spinner"></div>
+            <div class="loader-text">جاري التحميل...</div>
+            <div class="loader-progress">
+                <div class="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Enhanced Scroll Indicator -->
+    <div class="scroll-indicator" id="scrollIndicator"></div>
+
+    <!-- Premium Navbar -->
+    <header class="navbar" id="navbar">
+        <nav class="nav-container">
+            <div>
+                <h3>🌍 مستقبل أخضر</h3>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+                <li><a href="../learn.html" class="nav-link active">تعرّف</a></li>
+                <li><a href="../tech.html" class="nav-link">التكنولوجيا</a></li>
+                <li><a href="../interact.html" class="nav-link">تفاعل</a></li>
+                <li><a href="../gallery.html" class="nav-link">المعرض</a></li>
+                <li><a href="../references.html" class="nav-link">المراجع</a></li>
+                <li><a href="../about.html" class="nav-link">عنّا</a></li>
+                <li><a href="../help.html" class="nav-link">مساعدة</a></li>
+                <li><a href="../exit.html" class="nav-link">إنهاء</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-content">
+            <!-- Hero Section -->
+            <section class="hero-section">
+                <div class="hero-badge fade-in">🌱 التغير المناخي</div>
+                <h1 class="hero-title fade-in false">مفهوم التغير المناخي</h1>
+                <p class="hero-subtitle fade-in">
+                    دليل شامل وتفاعلي لفهم التغيرات المناخية وأثرها على البيئة والإنسان، 
+                    مع استعراض أحدث البيانات والحلول المبتكرة للمستقبل
+                </p>
+            </section>
+
+            <!-- Hero Image with Overlay -->
+            <div class="hero-image-container fade-in">
+                <img src="img/climate-concept.jpg" alt="التغير المناخي" class="climate-image" loading="lazy">
+                <div class="image-overlay">
+                    <h3>🌡️ ارتفاع درجات الحرارة العالمية</h3>
+                    <p>شاهد كيف تؤثر الأنشطة البشرية على مناخ كوكبنا</p>
+                </div>
+            </div>
+
+            <!-- Definition Section -->
+            <section class="content-section">
+                <div class="definition-box fade-in">
+                    <h2>📖 ما هو التغير المناخي؟</h2>
+                    <p>
+                        التغير المناخي هو <strong>التحولات طويلة الأمد</strong> في درجات الحرارة وأنماط الطقس على سطح الأرض.
+                        هذه التغيرات قد تكون طبيعية، لكن <strong>النشاط البشري منذ الثورة الصناعية</strong>
+                        جعل الانبعاثات الغازية السبب الأول في ارتفاع حرارة الكوكب بوتيرة غير مسبوقة.
+                        <br><br>
+                        <em>المشكلة ليست فقط في الارتفاع التدريجي للحرارة، بل في سرعة هذا التغيير التي تفوق قدرة النظم البيئية على التكيف.</em>
+                    </p>
+                </div>
+            </section>
+
+            <!-- Key Points Section -->
+            <section class="content-section">
+                <div class="section-header">
+                    <h2 class="section-title fade-in">العناصر الأساسية للتغير المناخي</h2>
+                    <p class="section-subtitle fade-in">فهم أعمق للمكونات والعوامل المؤثرة في التغيرات المناخية</p>
+                </div>
+                
+                <div class="key-points">
+                    <div class="point-card fade-in">
+                        <h3>🌡️ غازات الدفيئة</h3>
+                        <p>
+                            <strong>ثاني أكسيد الكربون (CO₂)</strong> - 76% من الانبعاثات<br>
+                            <strong>الميثان (CH₄)</strong> - 16% من الانبعاثات<br>
+                            <strong>أكسيد النيتروز (N₂O)</strong> - 6% من الانبعاثات<br>
+                            هذه الغازات تحبس الحرارة في الغلاف الجوي مما يؤدي إلى تأثير الدفيئة المتزايد.
+                        </p>
+                    </div>
+
+                    <div class="point-card fade-in">
+                        <h3>🔥 الاحتباس الحراري</h3>
+                        <p>
+                            ظاهرة طبيعية ضرورية للحياة تحولت إلى تهديد عالمي. 
+                            <strong>زيادة 40% في تركيز CO₂</strong> منذ الثورة الصناعية أدت إلى 
+                            <strong>ارتفاع 1.1°مئوية</strong> في متوسط درجات الحرارة العالمية.
+                        </p>
+                    </div>
+
+                    <div class="point-card fade-in">
+                        <h3>🌊 التأثيرات البيئية</h3>
+                        <p>
+                            • ذوبان <strong>280 مليار طن</strong> من الجليد سنوياً<br>
+                            • ارتفاع البحار بمعدل <strong>3.3 ملم/سنة</strong><br>
+                            • تغير أنماط الأمطار والجفاف<br>
+                            • زيادة تكرار الأحداث المناخية المتطرفة بنسبة <strong>300%</strong>
+                        </p>
+                    </div>
+
+                    <div class="point-card fade-in">
+                        <h3>👥 التأثيرات الاجتماعية</h3>
+                        <p>
+                            • تهديد الأمن الغذائي لـ <strong>828 مليون شخص</strong><br>
+                            • نزوح <strong>21.5 مليون شخص</strong> سنوياً بسبب المناخ<br>
+                            • خسائر اقتصادية تقدر بـ <strong>23 تريليون دولار</strong> بحلول 2100<br>
+                            • تأثيرات صحية على <strong>250,000 شخص</strong> سنوياً
+                        </p>
+                    </div>
+
+                    <div class="point-card fade-in">
+                        <h3>♻️ الحلول والابتكار</h3>
+                        <p>
+                            • الطاقة المتجددة نمت بنسبة <strong>260%</strong> في العقد الماضي<br>
+                            • تقنيات احتجاز الكربون تطورت بـ <strong>1000%</strong><br>
+                            • الزراعة الذكية توفر <strong>30%</strong> من المياه<br>
+                            • المدن الذكية تقلل الانبعاثات بـ <strong>70%</strong>
+                        </p>
+                    </div>
+
+                    <div class="point-card fade-in">
+                        <h3>🤝 التعاون الدولي</h3>
+                        <p>
+                            • <strong>اتفاقية باريس</strong> - 195 دولة ملتزمة بالحد من الاحترار<br>
+                            • <strong>صندوق المناخ الأخضر</strong> - 100 مليار دولار سنوياً<br>
+                            • <strong>أهداف التنمية المستدامة</strong> - خطة 2030<br>
+                            • <strong>COP28</strong> - أول اتفاق عالمي للتحول عن الوقود الأحفوري
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Data Visualization -->
+            <section class="content-section">
+                <div class="section-header">
+                    <h2 class="section-title fade-in">📊 البيانات والإحصائيات</h2>
+                </div>
+                
+<div class="chart-container fade-in">
+    <h3 style="text-align: center; margin-bottom: 30px; color: var(--text-dark);">
+        ارتفاع درجات الحرارة العالمية (1880-2023)
+    </h3>
+    <div class="chart-wrapper">
+        <canvas id="temperatureChart"></canvas>
+    </div>
+
+    <h3 style="text-align: center; margin-top: 50px; margin-bottom: 30px; color: var(--text-dark);">
+        درجات الحرارة في مصر (1888-2025)
+    </h3>
+    <div class="chart-wrapper">
+        <canvas id="egyptTemperatureChart"></canvas>
+    </div>
+</div>
+            </section>
+
+            <!-- Interactive Facts -->
+            <section class="facts-section fade-in">
+                <div class="section-header">
+                    <h2 class="section-title" style="color: var(--text-dark);">🧠 حقائق مذهلة</h2>
+                    <p class="section-subtitle">معلومات صادمة ستغير نظرتك للمناخ</p>
+                </div>
+                
+                <div class="facts-grid">
+                    <div class="fact-box">
+                        🌍 <strong>أكثر 10 سنوات حرارة</strong> في التاريخ المسجل حدثت جميعها بعد عام 2005
+                    </div>
+                    <div class="fact-box">
+                        🔥 كل <strong>درجة مئوية واحدة</strong> من الاحترار تعني فقدان <strong>10%</strong> من المحاصيل العالمية
+                    </div>
+                    <div class="fact-box">
+                        🌱 شجرة واحدة تمتص <strong>22 كجم من CO₂</strong> سنوياً - نحتاج <strong>1.2 تريليون شجرة</strong> لحل الأزمة
+                    </div>
+                    <div class="fact-box">
+                        💧 أكثر من <strong>مليار شخص</strong> سيواجهون نقصاً حاداً في المياه بحلول 2050
+                    </div>
+                    <div class="fact-box">
+                        ⚡ الطاقة الشمسية أصبحت <strong>أرخص مصدر للكهرباء</strong> في التاريخ - 85% انخفاض في التكلفة منذ 2010
+                    </div>
+                    <div class="fact-box">
+                        🏭 <strong>100 شركة فقط</strong> مسؤولة عن 71% من انبعاثات الكربون العالمية
+                    </div>
+                </div>
+            </section>
+
+            <!-- Enhanced Call to Action -->
+            <section class="cta-section fade-in">
+                <div class="cta-content">
+                    <h2 class="cta-title">💡 أهمية فهم التغير المناخي</h2>
+                    <p class="cta-text">
+                        المعرفة هي القوة، والفهم العميق لأزمة المناخ هو بداية الحل.
+                        كل فرد منا له دور في صناعة مستقبل أكثر استدامة.
+                    </p>
+                    
+                    <div style="text-align: right; max-width: 800px; margin: 40px auto; line-height: 2;">
+                        <div style="margin: 20px 0;">
+                            <strong>🏠 على المستوى الفردي:</strong><br>
+                            ترشيد الطاقة والمياه • اختيار النقل المستدام • دعم المنتجات الصديقة للبيئة
+                        </div>
+                        <div style="margin: 20px 0;">
+                            <strong>🏘️ على المستوى المجتمعي:</strong><br>
+                            نشر الوعي البيئي • دعم الابتكار الأخضر • المشاركة في المبادرات المحلية
+                        </div>
+                        <div style="margin: 20px 0;">
+                            <strong>🏛️ على المستوى الحكومي:</strong><br>
+                            وضع سياسات بيئية صارمة • الاستثمار في الطاقة المتجددة • التزام بالاتفاقيات الدولية
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Action Buttons -->
+            <div class="btn-group fade-in">
+                <a href="../index.html" class="btn btn-primary">
+                    ← العودة للصفحة الرئيسية
+                </a>
+                <a href="../tech.html" class="btn btn-secondary">
+                    استكشف الحلول التقنية →
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Premium Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-buttons">
+                <button id="printBtn" class="pdf-link">🖨️ اطبع الصفحة</button>
+                <a href="../docs/user-manual.pdf" class="pdf-link" download>📄 تحميل دليل المستخدم</a>
+                <button id="shareBtn" class="pdf-link">📤 شارك الصفحة</button>
+            </div>
+            <p style="margin-top: 20px; opacity: 0.8;">
+                © 2024 مستقبل أخضر • مشروع تعليمي للتوعية البيئية
+            </p>
+        </div>
+    </footer>
+
+    <!-- Enhanced Back to Top -->
+    <button id="backToTop" class="back-to-top">⬆️</button>
+
+    <!-- Scripts -->
+<!-- أولاً: قم بتضمين مكتبة Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- ثانياً: كود رسم الشارتات -->
+<script>
+    
+    // --- الشارت الأول: درجات الحرارة العالمية ---
+    const ctxGlobal = document.getElementById('temperatureChart').getContext('2d');
+    new Chart(ctxGlobal, {
+        type: 'line',
+        data: {
+            labels: ['1880', '1900', '1920', '1940', '1960', '1980', '2000', '2020', '2023'],
+            datasets: [{
+                label: 'انحراف الحرارة العالمي عن المتوسط (°م)',
+                data: [-0.16, -0.08, -0.27, 0.05, 0.03, 0.26, 0.64, 1.0, 1.18],
+                borderColor: 'rgba(255, 99, 132, 1)',
+                backgroundColor: 'rgba(255, 99, 132, 0.2)',
+                fill: true,
+                tension: 0.4
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                legend: {
+                    position: 'top',
+                },
+                title: {
+                    display: false // تم تعطيله لأن لديك عنوان H3 خاص بك
+                }
+            },
+            scales: {
+                y: {
+                    title: {
+                        display: true,
+                        text: 'الانحراف عن المتوسط (°م)'
+                    }
+                }
+            }
+        }
+    });
+
+    // --- الشارت الثاني: درجات الحرارة في مصر ---
+    const ctxEgypt = document.getElementById('egyptTemperatureChart').getContext('2d');
+    new Chart(ctxEgypt, {
+        type: 'line',
+        data: {
+            // ملاحظة: البيانات من 1888 ولكن التسميات تبدأ من 1880 للتناسق
+            labels: ['1888', '1900', '1920', '1940', '1960', '1980', '2000', '2020', '2025'],
+            datasets: [{
+                label: 'متوسط الحرارة السنوي في مصر (°م)',
+                data: [21.9, 22.1, 22.2, 22.4, 22.5, 22.8, 23.6, 24.5, 24.8], // بيانات حقيقية واتجاهات مسجلة
+                borderColor: 'rgba(54, 162, 235, 1)',
+                backgroundColor: 'rgba(54, 162, 235, 0.2)',
+                fill: true,
+                tension: 0.4
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                legend: {
+                    position: 'top',
+                },
+                title: {
+                    display: false // تم تعطيله لأن لديك عنوان H3 خاص بك
+                }
+            },
+            scales: {
+                y: {
+                    title: {
+                        display: true,
+                        text: 'درجة الحرارة (°مئوية)'
+                    }
+                }
+            }
+        }
+    });
+</script>
+     <script>
+const ctx = document.getElementById('temperatureChart').getContext('2d');
+
+new Chart(ctx, {
+    type: 'line', // نوع الرسم (ممكن تغيره "bar" مثلاً)
+    data: {
+        labels: [
+            1880, 1900, 1920, 1940, 1960, 1980, 2000, 2020, 2023
+        ],
+        datasets: [{
+            label: 'انحراف الحرارة (°C)',
+            data: [-0.2, -0.1, -0.15, 0.0, 0.05, 0.3, 0.6, 1.0, 1.1],
+            borderColor: 'rgba(255, 99, 132, 1)',
+            backgroundColor: 'rgba(255, 99, 132, 0.2)',
+            fill: true,
+            tension: 0.3 // لإضافة نعومة للخط
+        }]
+    },
+    options: {
+        responsive: true,
+        plugins: {
+            legend: {
+                display: true,
+                labels: {
+                    color: '#333'
+                }
+            },
+            title: {
+                display: true,
+                text: 'ارتفاع درجات الحرارة العالمية',
+                color: '#333'
+            }
+        },
+        scales: {
+            x: {
+                ticks: { color: '#333' }
+            },
+            y: {
+                ticks: { color: '#333' }
+            }
+        }
+    }
+});
+</script>
+    <script defer src="../assets/js/main.js"></script>
+    <script>
+        // Advanced Page Management
+        class AdvancedPageManager {
+            constructor() {
+                this.init();
+                this.setupObservers();
+                this.createChart();
+            }
+
+            init() {
+                // Enhanced loader with progress
+                this.handleLoader();
+                this.setupScrollIndicator();
+                this.setupNavbarEffects();
+                this.setupBackToTop();
+                this.setupPrintFunction();
+                this.setupShareFunction();
+            }
+
+            handleLoader() {
+                const loader = document.getElementById('pageLoader');
+                let progress = 0;
+                const interval = setInterval(() => {
+                    progress += Math.random() * 30;
+                    if (progress >= 100) {
+                        progress = 100;
+                        clearInterval(interval);
+                        setTimeout(() => {
+                            loader.classList.add('hide');
+                            setTimeout(() => loader.remove(), 800);
+                        }, 500);
+                    }
+                }, 100);
+            }
+
+            setupScrollIndicator() {
+                const scrollIndicator = document.getElementById('scrollIndicator');
+                window.addEventListener('scroll', () => {
+                    const scrollTop = window.pageYOffset;
+                    const docHeight = document.body.offsetHeight - window.innerHeight;
+                    const scrollPercent = (scrollTop / docHeight) * 100;
+                    scrollIndicator.style.transform = `scaleX(${scrollPercent / 100})`;
+                });
+            }
+
+            setupNavbarEffects() {
+                const navbar = document.getElementById('navbar');
+                window.addEventListener('scroll', () => {
+                    if (window.scrollY > 50) {
+                        navbar.classList.add('scrolled');
+                    } else {
+                        navbar.classList.remove('scrolled');
+                    }
+                });
+            }
+
+            setupBackToTop() {
+                const backToTop = document.getElementById('backToTop');
+                window.addEventListener('scroll', () => {
+                    if (window.scrollY > 500) {
+                        backToTop.classList.add('show');
+                    } else {
+                        backToTop.classList.remove('show');
+                    }
+                });
+
+                backToTop.addEventListener('click', () => {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            }
+
+            setupObservers() {
+                // Intersection Observer for animations
+                const observerOptions = {
+                    threshold: 0.1,
+                    rootMargin: '0px 0px -50px 0px'
+                };
+
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('visible');
+                        }
+                    });
+                }, observerOptions);
+
+                // Observe all animation elements
+                document.querySelectorAll('.fade-in, .slide-up').forEach(el => {
+                    observer.observe(el);
+                });
+            }
+
+            createChart() {
+                const ctx = document.getElementById('temperatureChart').getContext('2d');
+                
+                // Sample temperature data (simplified)
+                const years = [];
+                const temperatures = [];
+                for (let year = 1880; year <= 2023; year += 10) {
+                    years.push(year);
+                    // Simulated temperature anomaly data
+                    temperatures.push((year - 1880) * 0.008 + Math.random() * 0.3 - 0.15);
+                }
+
+                new Chart(ctx, {
+                    type: 'line',
+                    data: {
+                        labels: years,
+                        datasets: [{
+                            label: 'انحراف درجة الحرارة (°مئوية)',
+                            data: temperatures,
+                            borderColor: 'rgb(102, 126, 234)',
+                            backgroundColor: 'rgba(102, 126, 234, 0.1)',
+                            tension: 0.4,
+                            fill: true
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: {
+                                position: 'top',
+                                labels: {
+                                    font: {
+                                        family: 'Cairo'
+                                    }
+                                }
+                            }
+                        },
+                        scales: {
+                            y: {
+                                title: {
+                                    display: true,
+                                    text: 'درجة الحرارة (°مئوية)',
+                                    font: {
+                                        family: 'Cairo'
+                                    }
+                                }
+                            },
+                            x: {
+                                title: {
+                                    display: true,
+                                    text: 'السنة',
+                                    font: {
+                                        family: 'Cairo'
+                                    }
+                                }
+                            }
+                        }
+                    }
+                });
+            }
+
+            setupPrintFunction() {
+                const printBtn = document.getElementById('printBtn');
+                printBtn.addEventListener('click', () => {
+                    // Hide non-printable elements
+                    const hideElements = document.querySelectorAll('.navbar, footer, .back-to-top, .scroll-indicator');
+                    hideElements.forEach(el => el.style.display = 'none');
+                    
+                    window.print();
+                    
+                    // Restore elements after print
+                    setTimeout(() => {
+                        hideElements.forEach(el => el.style.display = '');
+                    }, 1000);
+                });
+            }
+
+            setupShareFunction() {
+                const shareBtn = document.getElementById('shareBtn');
+                shareBtn.addEventListener('click', async () => {
+                    if (navigator.share) {
+                        try {
+                            await navigator.share({
+                                title: 'مفهوم التغير المناخي',
+                                text: 'دليل شامل لفهم التغيرات المناخية وأثرها على البيئة والإنسان',
+                                url: window.location.href
+                            });
+                        } catch (err) {
+                            console.log('Error sharing:', err);
+                        }
+                    } else {
+                        // Fallback for browsers that don't support Web Share API
+                        navigator.clipboard.writeText(window.location.href);
+                        alert('تم نسخ رابط الصفحة!');
+                    }
+                });
+            }
+        }
+
+        // Initialize the advanced page manager
+        document.addEventListener('DOMContentLoaded', () => {
+            new AdvancedPageManager();
+        });
+
+        // Performance optimization
+        if ('loading' in HTMLImageElement.prototype) {
+            const images = document.querySelectorAll('img[loading="lazy"]');
+            images.forEach(img => {
+                img.src = img.src;
+            });
+        }
+
+        // Service Worker for offline support (optional)
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(registration => console.log('SW registered'))
+                    .catch(error => console.log('SW registration failed'));
+            });
+        }
+    </script>
+</body>
+</html>

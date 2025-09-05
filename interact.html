@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جرب وتفاعل</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="navbar">
+        <nav class="nav-container">
+            <div class="nav-brand">
+                <h3>مستقبل أخضر</h3>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                <li><a href="learn.html" class="nav-link">تعرّف</a></li>
+                <li><a href="tech.html" class="nav-link">التكنولوجيا</a></li>
+                <li><a href="interact.html" class="nav-link active">تفاعل</a></li>
+                <li><a href="gallery.html" class="nav-link">المعرض</a></li>
+                <li><a href="references.html" class="nav-link">المراجع</a></li>
+                <li><a href="about.html" class="nav-link">عنّا</a></li>
+                <li><a href="help.html" class="nav-link">مساعدة</a></li>
+                <li><a href="exit.html" class="nav-link">إنهاء</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main class="interact-page">
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>تعلّم باللعب والتجربة</h1>
+                <p class="intro-text">
+                    أفضل طريقة لتعلم مفاهيم جديدة هي من خلال التطبيق العملي. في هذا القسم، يمكنك اختبار معلوماتك، حل الألغاز البيئية، وحساب بصمتك الكربونية. التفاعل المباشر يساعد على ترسيخ المعرفة وجعل عملية التعلم ممتعة.
+                </p>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section class="quiz-section">
+            <div class="container">
+                <h2>اختبر معلوماتك عن التغير المناخي</h2>
+                <div id="quiz-container" class="quiz-box fade-in">
+                    <div id="quiz-question-container">
+                        <p id="question-text"></p>
+                    </div>
+                    <ul id="quiz-options-container" class="quiz-options"></ul>
+                    <div id="quiz-feedback-container"></div>
+                    <button id="next-question-btn" style="display: none;">السؤال التالي</button>
+                    <div id="quiz-result-container" style="display: none;"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Drag & Drop Game Section -->
+        <section class="dnd-game-section">
+            <div class="container">
+                <h2>لعبة المطابقة: طابق المشكلة مع الحل</h2>
+                <div id="dnd-game-container" class="dnd-grid fade-in">
+                    <div class="dnd-column" id="solutions-column">
+                        <h3>الحلول التكنولوجية</h3>
+                        <div class="drop-zone" data-match-id="1">
+                            <div class="drop-zone-placeholder">طاقة متجددة</div>
+                        </div>
+                        <div class="drop-zone" data-match-id="2">
+                            <div class="drop-zone-placeholder">عدادات ذكية</div>
+                        </div>
+                        <div class="drop-zone" data-match-id="3">
+                            <div class="drop-zone-placeholder">ري بالتنقيط</div>
+                        </div>
+                        <div class="drop-zone" data-match-id="4">
+                             <div class="drop-zone-placeholder">مواصلات كهربائية</div>
+                        </div>
+                    </div>
+                    <div class="dnd-column" id="problems-column">
+                        <h3>المشاكل البيئية</h3>
+                        <div class="draggable-item" id="problem1" draggable="true" data-match-id="1">انبعاثات عالية</div>
+                        <div class="draggable-item" id="problem2" draggable="true" data-match-id="4">ازدحام مروري</div>
+                        <div class="draggable-item" id="problem3" draggable="true" data-match-id="2">فاقد كهرباء</div>
+                        <div class="draggable-item" id="problem4" draggable="true" data-match-id="3">هدر مياه</div>
+                    </div>
+                </div>
+                <div id="dnd-feedback" class="dnd-feedback-message"></div>
+            </div>
+        </section>
+
+        <!-- Carbon Footprint Calculator Section -->
+        <section class="calculator-section">
+            <div class="container">
+                <h2>حاسبة بصمتك الكربونية (التقديرية)</h2>
+                <div class="calculator-box fade-in">
+                    <form id="carbon-calculator-form">
+                        <div class="form-group">
+                            <label for="electricity">استهلاك الكهرباء الشهري (كيلوواط/ساعة)</label>
+                            <input type="number" id="electricity" placeholder="مثال: 300" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="transport">المسافة المقطوعة بالمواصلات أسبوعيًا (كم)</label>
+                            <input type="number" id="transport" placeholder="مثال: 50" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="water">استهلاك المياه الشهري (متر³)</label>
+                            <input type="number" id="water" placeholder="مثال: 20" required>
+                        </div>
+                        <button type="submit" class="cta-button">احسب بصمتك</button>
+                    </form>
+                    <div id="calculator-result" class="calculator-result-box" style="display: none;"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>© مدرسة … – مشروع تعليمي</p>
+                <div class="footer-links">
+                    <a href="index.html" class="back-button">العودة للرئيسية</a>
+                    <a href="docs/user-manual.pdf" class="pdf-link" download>تحميل دليل المستخدم (PDF)</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/quiz.js"></script>
+    <script src="assets/js/dnd-game.js"></script>
+    <script src="assets/js/calculator.js"></script>
+</body>
+</html>

@@ -1,0 +1,1827 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فوائد التكنولوجيا البيئية | مستقبل أخضر</title>
+    <meta name="description" content="استكشف الفوائد المذهلة للتكنولوجيا البيئية والذكية في حماية البيئة وتحسين جودة الحياة والاقتصاد المستدام">
+    <meta name="keywords" content="التكنولوجيا البيئية، الطاقة المتجددة، الذكاء الاصطناعي، الاستدامة، التقنيات النظيفة">
+    <link rel="icon" type="image/x-icon" href="../yupp-generated-image-477500.png">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.min.js"></script>
+    
+    <style>
+        :root {
+            --primary: linear-gradient(135deg, #8e44ad 0%, #9b59b6 100%);
+            --secondary: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+            --accent: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            --success: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%);
+            --tech: linear-gradient(135deg, #9b59b6 0%, #8e44ad 100%);
+            --ai: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            --renewable: linear-gradient(135deg, #f1c40f 0%, #f39c12 100%);
+            --smart: linear-gradient(135deg, #1abc9c 0%, #16a085 100%);
+            --text-dark: #1a1a1a;
+            --text-medium: #4a5568;
+            --text-light: #718096;
+            --bg-primary: #ffffff;
+            --bg-secondary: #f7fafc;
+            --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            --shadow-xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            --radius-lg: 16px;
+            --radius-xl: 24px;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            line-height: 1.7;
+            background: 
+                radial-gradient(circle at 20% 20%, rgba(142, 68, 173, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(52, 152, 219, 0.1) 0%, transparent 50%),
+                linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+            color: var(--text-dark);
+            min-height: 100vh;
+        }
+
+        /* Advanced Loading Animation */
+        .page-loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--tech);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            opacity: 1;
+            transition: opacity 0.8s ease;
+        }
+
+        .page-loader.hide {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .loader-tech-hub {
+            position: relative;
+            width: 200px;
+            height: 200px;
+            margin-bottom: 30px;
+        }
+
+        .tech-core {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 80px;
+            height: 80px;
+            background: radial-gradient(circle, #fff 0%, rgba(255,255,255,0.8) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            animation: coreGlow 2s ease-in-out infinite;
+        }
+
+        @keyframes coreGlow {
+            0%, 100% { 
+                box-shadow: 0 0 20px rgba(255,255,255,0.5);
+                transform: translate(-50%, -50%) scale(1);
+            }
+            50% { 
+                box-shadow: 0 0 40px rgba(255,255,255,0.8);
+                transform: translate(-50%, -50%) scale(1.1);
+            }
+        }
+
+        .tech-orbit {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            border: 2px solid rgba(255,255,255,0.3);
+            border-radius: 50%;
+            animation: orbit 4s linear infinite;
+        }
+
+        .tech-orbit-1 {
+            width: 120px;
+            height: 120px;
+            animation-duration: 3s;
+        }
+
+        .tech-orbit-2 {
+            width: 160px;
+            height: 160px;
+            animation-duration: 5s;
+            animation-direction: reverse;
+        }
+
+        @keyframes orbit {
+            to { transform: translate(-50%, -50%) rotate(360deg); }
+        }
+
+        .tech-satellite {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 20px;
+            height: 20px;
+            background: #fff;
+            border-radius: 50%;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .tech-satellite-1 { top: -12px; }
+        .tech-satellite-2 { top: -15px; }
+
+        .tech-connections {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+
+        .tech-line {
+            position: absolute;
+            width: 2px;
+            background: rgba(255,255,255,0.4);
+            animation: dataFlow 2s ease-in-out infinite;
+        }
+
+        @keyframes dataFlow {
+            0%, 100% { opacity: 0.4; height: 20px; }
+            50% { opacity: 0.8; height: 40px; }
+        }
+
+        .loader-text {
+            color: white;
+            font-size: 1.2rem;
+            font-weight: 600;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .tech-benefits-icons {
+            display: flex;
+            gap: 20px;
+            animation: pulse 2s infinite;
+        }
+
+        .tech-benefits-icons span {
+            font-size: 2.5rem;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .tech-benefits-icons span:nth-child(1) { animation-delay: 0s; }
+        .tech-benefits-icons span:nth-child(2) { animation-delay: 0.5s; }
+        .tech-benefits-icons span:nth-child(3) { animation-delay: 1s; }
+        .tech-benefits-icons span:nth-child(4) { animation-delay: 1.5s; }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-10px) scale(1.1); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        /* Navbar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            right: 0;
+            left: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            box-shadow: var(--shadow-md);
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: auto;
+            padding: 15px 25px;
+        }
+
+        .nav-brand h3 {
+            background: var(--tech);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 800;
+            font-size: 1.4rem;
+        }
+
+        .nav-menu {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--text-medium);
+            font-weight: 600;
+            padding: 8px 16px;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+
+        .nav-link:hover {
+            color: #8e44ad;
+            background: rgba(142, 68, 173, 0.1);
+        }
+
+        /* Scroll Indicator */
+        .scroll-indicator {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--tech);
+            transform-origin: left;
+            transform: scaleX(0);
+            z-index: 1100;
+        }
+
+        /* Page Content */
+        .page-content {
+            padding: 140px 20px 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .hero-section {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: var(--tech);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 25px;
+            animation: techPulse 2s infinite;
+            box-shadow: 0 5px 15px rgba(142, 68, 173, 0.3);
+        }
+
+        @keyframes techPulse {
+            0%, 100% { 
+                transform: scale(1); 
+                box-shadow: 0 5px 15px rgba(142, 68, 173, 0.3);
+            }
+            50% { 
+                transform: scale(1.05); 
+                box-shadow: 0 10px 25px rgba(142, 68, 173, 0.5);
+            }
+        }
+
+        .hero-title {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            font-weight: 800;
+            background: var(--tech);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            
+            margin-bottom: 40px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Hero Image */
+        .hero-image-container {
+            position: relative;
+            margin: 60px auto;
+            max-width: 800px;
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-xl);
+        }
+
+        .benefits-image {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            transition: var(--transition);
+            filter: brightness(1.1) contrast(1.1) saturate(1.2);
+        }
+
+        .image-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(142, 68, 173, 0.9));
+            color: white;
+            padding: 40px;
+            transform: translateY(100%);
+            transition: var(--transition);
+        }
+
+        .hero-image-container:hover .image-overlay {
+            transform: translateY(0);
+        }
+
+        /* Tech Overview */
+        .tech-overview {
+            background: var(--tech);
+            color: white;
+            padding: 60px;
+            border-radius: var(--radius-xl);
+            margin: 80px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .tech-overview::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="tech" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.5" fill="rgba(255,255,255,0.1)"/><rect x="5" y="5" width="10" height="10" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23tech)"/></svg>');
+            animation: techPattern 30s linear infinite;
+        }
+
+        @keyframes techPattern {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(-20px, -20px); }
+        }
+
+        .tech-overview-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .tech-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .tech-stat {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 25px;
+            border-radius: var(--radius-lg);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            animation: countUp 3s ease-out;
+        }
+
+        @keyframes countUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        /* Section Styles */
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: var(--tech);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 20px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: var(--text-medium);
+            margin-bottom: 50px;
+        }
+
+        /* Benefits Categories */
+        .benefits-section {
+            margin: 80px 0;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .benefit-card {
+            background: var(--bg-primary);
+            padding: 40px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .benefit-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 6px;
+            height: 100%;
+            background: var(--tech);
+            transform: scaleY(0);
+            transition: var(--transition);
+        }
+
+        .benefit-card:hover::before {
+            transform: scaleY(1);
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .benefit-header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+
+        .benefit-icon {
+            font-size: 3.5rem;
+            animation: benefitFloat 3s ease-in-out infinite;
+        }
+
+        @keyframes benefitFloat {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-5px) rotate(2deg); }
+        }
+
+        .benefit-title {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .benefit-impact {
+            background: var(--tech);
+            color: white;
+            padding: 6px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-top: 8px;
+        }
+
+        .benefit-content {
+            line-height: 1.8;
+            color: var(--text-medium);
+            margin-bottom: 20px;
+        }
+
+        .benefit-points {
+            list-style: none;
+        }
+
+        .benefit-points li {
+            padding: 8px 0;
+            padding-right: 25px;
+            position: relative;
+            color: var(--text-medium);
+        }
+
+        .benefit-points li::before {
+            content: '🚀';
+            position: absolute;
+            right: 0;
+            top: 8px;
+        }
+
+        /* Innovation Showcase */
+        .innovation-showcase {
+            background: var(--bg-primary);
+            padding: 80px 50px;
+            border-radius: var(--radius-xl);
+            margin: 80px 0;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+        }
+
+        .innovation-showcase::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 6px;
+            background: var(--ai);
+        }
+
+        .innovation-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .innovation-card {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+            padding: 35px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            text-align: center;
+            transition: var(--transition);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .innovation-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(142,68,173,0.1), transparent);
+            transition: left 0.5s;
+        }
+
+        .innovation-card:hover::after {
+            left: 100%;
+        }
+
+        .innovation-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .innovation-visual {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            animation: innovationSpin 4s ease-in-out infinite;
+        }
+
+        @keyframes innovationSpin {
+            0%, 100% { transform: rotate(0deg) scale(1); }
+            50% { transform: rotate(180deg) scale(1.1); }
+        }
+
+        .innovation-name {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 10px;
+        }
+
+        .innovation-description {
+            color: var(--text-medium);
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        .innovation-benefit {
+            background: var(--ai);
+            color: white;
+            padding: 6px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            display: inline-block;
+        }
+
+        /* Smart Cities Section */
+        .smart-cities {
+            background: linear-gradient(135deg, #1abc9c 0%, #16a085 100%);
+            color: white;
+            padding: 80px 50px;
+            border-radius: var(--radius-xl);
+            margin: 80px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .smart-cities::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: repeating-linear-gradient(
+                45deg,
+                transparent,
+                transparent 25px,
+                rgba(255,255,255,0.05) 25px,
+                rgba(255,255,255,0.05) 50px
+            );
+            animation: cityPattern 20s linear infinite;
+        }
+
+        @keyframes cityPattern {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(50px, 50px); }
+        }
+
+        .smart-cities-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .city-card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 35px;
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: var(--transition);
+        }
+
+        .city-card:hover {
+            background: rgba(255, 255, 255, 0.25);
+            transform: translateY(-5px) scale(1.02);
+        }
+
+        .city-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .city-icon {
+            font-size: 3rem;
+        }
+
+        .city-name {
+            font-size: 1.4rem;
+            font-weight: 700;
+        }
+
+        .city-features {
+            list-style: none;
+        }
+
+        .city-features li {
+            padding: 5px 0;
+            opacity: 0.9;
+        }
+
+        .city-features li::before {
+            content: '🏢 ';
+            margin-left: 10px;
+        }
+
+        .city-savings {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 15px;
+            border-radius: var(--radius-lg);
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .savings-number {
+            font-size: 1.8rem;
+            font-weight: 800;
+        }
+
+        .savings-label {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* Economic Impact */
+        .economic-impact {
+            background: var(--renewable);
+            color: white;
+            padding: 80px 50px;
+            border-radius: var(--radius-xl);
+            margin: 80px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .economic-impact::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: repeating-linear-gradient(
+                90deg,
+                transparent,
+                transparent 15px,
+                rgba(255,255,255,0.05) 15px,
+                rgba(255,255,255,0.05) 30px
+            );
+            animation: economicWave 8s linear infinite;
+        }
+
+        @keyframes economicWave {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(30px); }
+        }
+
+        .economic-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .economic-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .economic-metric {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 30px;
+            border-radius: var(--radius-lg);
+            transition: var(--transition);
+        }
+
+        .economic-metric:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-8px) scale(1.05);
+        }
+
+        .metric-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .metric-value {
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .metric-label {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        /* Interactive Charts */
+        .charts-section {
+            margin: 80px 0;
+        }
+
+        .charts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .chart-container {
+            background: var(--bg-primary);
+            padding: 40px;
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-lg);
+            transition: var(--transition);
+        }
+
+        .chart-container:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .chart-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .chart-wrapper {
+            position: relative;
+            height: 350px;
+            width: 100%;
+        }
+
+        /* Future Vision */
+        .future-vision {
+            background: var(--secondary);
+            color: white;
+            padding: 80px 50px;
+            border-radius: var(--radius-xl);
+            margin: 80px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .future-vision::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.1) 0%, transparent 50%),
+                         radial-gradient(circle at 70% 70%, rgba(255,255,255,0.1) 0%, transparent 50%);
+            animation: futurePulse 6s ease-in-out infinite;
+        }
+
+        @keyframes futurePulse {
+            0%, 100% { opacity: 0.5; transform: scale(1); }
+            50% { opacity: 0.8; transform: scale(1.05); }
+        }
+
+        .future-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .future-timeline {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .timeline-item {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 30px;
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: var(--transition);
+        }
+
+        .timeline-item:hover {
+            background: rgba(255, 255, 255, 0.25);
+            transform: translateY(-8px) scale(1.05);
+        }
+
+        .timeline-year {
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+            color: #f1c40f;
+        }
+
+        .timeline-tech {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .timeline-description {
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+
+        /* Buttons */
+        .btn-group {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 60px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+
+            .btn-primary {
+            background: var(--tech);
+            color: white;
+            box-shadow: 0 10px 25px ;                .btn-primary {
+                    background: var(--tech);
+                    color: white;
+                    box-shadow: 0 10px 25px rgba(142, 68, 173, 0.4);
+                }}
+    
+                .btn-secondary {
+                    background: rgba(52, 152, 219, 0.1);
+                    color: #3498db;
+                    border: 2px solid rgba(52, 152, 219, 0.3);
+                }
+    
+                .btn:hover {
+                    transform: translateY(-3px) scale(1.05);
+                }
+    
+                .btn-primary:hover {
+                    box-shadow: 0 15px 35px rgba(142, 68, 173, 0.6);
+                }
+    
+                /* Footer */
+                footer {
+                    background: var(--text-dark);
+                    color: white;
+                    padding: 50px 20px;
+                    text-align: center;
+                    margin-top: 100px;
+                }
+    
+                .footer-content {
+                    max-width: 1200px;
+                    margin: 0 auto;
+                }
+    
+                .footer-buttons {
+                    display: flex;
+                    gap: 20px;
+                    justify-content: center;
+                    flex-wrap: wrap;
+                    margin-bottom: 30px;
+                }
+    
+                .pdf-link {
+                    background: var(--tech);
+                    color: white;
+                    padding: 12px 25px;
+                    border-radius: 25px;
+                    text-decoration: none;
+                    transition: var(--transition);
+                    border: none;
+                    cursor: pointer;
+                    font-weight: 600;
+                }
+    
+                .pdf-link:hover {
+                    transform: translateY(-2px);
+                    box-shadow: 0 5px 15px rgba(142, 68, 173, 0.3);
+                }
+    
+                /* Back to Top */
+                .back-to-top {
+                    position: fixed;
+                    bottom: 30px;
+                    left: 30px;
+                    background: var(--tech);
+                    color: white;
+                    border: none;
+                    padding: 15px;
+                    border-radius: 50%;
+                    font-size: 1.2rem;
+                    cursor: pointer;
+                    box-shadow: var(--shadow-lg);
+                    display: none;
+                    z-index: 999;
+                    transition: var(--transition);
+                }
+    
+                .back-to-top:hover {
+                    transform: translateY(-5px) scale(1.1);
+                }
+    
+                .back-to-top.show {
+                    display: block;
+                }
+    
+                /* Animations */
+                .fade-in {
+                    opacity: 0;
+                    transform: translateY(30px);
+                    transition: all 0.8s ease;
+                }
+    
+                .fade-in.visible {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+    
+                /* Responsive */
+                @media (max-width: 768px) {
+                    .page-content {
+                        padding: 120px 15px 40px;
+                    }
+    
+                    .benefits-grid,
+                    .charts-grid {
+                        grid-template-columns: 1fr;
+                        gap: 25px;
+                    }
+    
+                    .innovation-showcase,
+                    .success-stories,
+                    .action-plan {
+                        padding: 40px 25px;
+                    }
+    
+                    .nav-menu {
+                        display: none;
+                    }
+    
+                    .chart-wrapper {
+                        height: 300px;
+                    }
+    
+                    .btn-group {
+                        flex-direction: column;
+                        align-items: center;
+                    }
+                }
+    
+                @media (max-width: 480px) {
+                    .benefit-card,
+                    .innovation-card,
+                    .success-card {
+                        padding: 25px;
+                    }
+    
+                    .chart-container {
+                        padding: 25px;
+                    }
+    
+                    .loader-solutions {
+                        flex-direction: column;
+                        gap: 10px;
+                    }
+                }
+            </style>
+        </head>
+        <body>
+            <!-- Page Loader -->
+            <div class="page-loader" id="pageLoader">
+                <div class="loader-tech-hub">
+                    <div class="tech-core">💻</div>
+                    <div class="tech-orbit tech-orbit-1"></div>
+                    <div class="tech-orbit tech-orbit-2"></div>
+                    <div class="tech-satellite tech-satellite-1">📡</div>
+                    <div class="tech-satellite tech-satellite-2">📡</div>
+                    <div class="tech-connections">
+                        <div class="tech-line" style="top: 20%; left: 25%; height: 40px;"></div>
+                        <div class="tech-line" style="top: 60%; left: 70%; height: 30px;"></div>
+                        <div class="tech-line" style="top: 80%; left: 40%; height: 25px;"></div>
+                    </div>
+                </div>
+                <div class="loader-text">جاري تحميل فوائد التكنولوجيا البيئية...</div>
+                <div class="tech-benefits-icons">
+                    <span>⚡</span>
+                    <span>🌿</span>
+                    <span>🔋</span>
+                    <span>🚀</span>
+                </div>
+            </div>
+    
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator" id="scrollIndicator"></div>
+    
+            <!-- Navbar -->
+            <header class="navbar" id="navbar">
+                <nav class="nav-container">
+                    <div class="nav-brand">
+                        <h3>💡 مستقبل أخضر</h3>
+                    </div>
+                    <ul class="nav-menu">
+                        <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+                        <li><a href="../learn.html" class="nav-link">تعرّف</a></li>
+                        <li><a href="../tech.html" class="nav-link">التكنولوجيا</a></li>
+                        <li><a href="../interact.html" class="nav-link">تفاعل</a></li>
+                        <li><a href="../gallery.html" class="nav-link">المعرض</a></li>
+                        <li><a href="../references.html" class="nav-link">المراجع</a></li>
+                        <li><a href="../about.html" class="nav-link">عنّا</a></li>
+                        <li><a href="../help.html" class="nav-link">مساعدة</a></li>
+                        <li><a href="../exit.html" class="nav-link">إنهاء</a></li>
+                    </ul>
+                </nav>
+            </header>
+    
+            <main>
+                <div class="page-content">
+                    <!-- Hero Section -->
+                    <section class="hero-section">
+                        <div class="hero-badge fade-in">💡 الفوائد الأساسية</div>
+                        <h1 class="hero-title fade-in">فوائد التكنولوجيا البيئية</h1>
+                        <p class="hero-subtitle fade-in">
+                            استكشاف الفوائد المذهلة للتكنولوجيا البيئية والذكية في حماية البيئة وتحسين جودة الحياة والاقتصاد المستدام.
+                        </p>
+                    </section>
+    
+                    <!-- Hero Image -->
+                    <div class="hero-image-container fade-in">
+                        <img src="../assets/img/tech-benefits.jpg" alt="فوائد التكنولوجيا البيئية" class="benefits-image" loading="lazy">
+                        <div class="image-overlay">
+                            <h3>🌍 التكنولوجيا لصالح البيئة</h3>
+                            <p>اكتشف كيف تسهم التقنيات الحديثة في الحفاظ على كوكبنا وتحقيق الاستدامة.</p>
+                        </div>
+                    </div>
+    
+                    <!-- Tech Overview -->
+                    <section class="tech-overview fade-in">
+                        <div class="tech-overview-content">
+                            <h2 style="font-size: 2.5rem; font-weight: 700; margin-bottom: 15px;">
+                                📊 نظرة عامة على فوائد التكنولوجيا البيئية
+                            </h2>
+                            <p style="font-size: 1.2rem; opacity: 0.9; margin-bottom: 20px;">
+                                تلعب التكنولوجيا البيئية دورًا محوريًا في مكافحة التغير المناخي وتعزيز الحياة المستدامة.
+                            </p>
+                            <div class="tech-stats">
+                                <div class="tech-stat">
+                                    <span class="stat-number" id="stat1">0</span>
+                                    <span class="stat-label">٪ زيادة كفاءة الطاقة</span>
+                                </div>
+                                <div class="tech-stat">
+                                    <span class="stat-number" id="stat2">0</span>
+                                    <span class="stat-label">مليارات الدولارات تم توفيرها</span>
+                                </div>
+                                <div class="tech-stat">
+                                    <span class="stat-number" id="stat3">0</span>
+                                    <span class="stat-label">توليد الطاقة المتجددة (ميجاوات)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+    
+                    <!-- Benefits Section -->
+                    <section class="benefits-section fade-in">
+                        <h2 class="section-title">🌱 الفوائد الرئيسية للتكنولوجيا البيئية</h2>
+                        <p class="section-subtitle">كيف تساهم التكنولوجيا في تحسين البيئة والاقتصاد والمجتمع</p>
+                        
+                        <div class="benefits-grid">
+                            <div class="benefit-card fade-in">
+                                <div class="benefit-header">
+                                    <div class="benefit-icon">🔋</div>
+                                    <div>
+                                        <h3 class="benefit-title">كفاءة الطاقة</h3>
+                                        <span class="benefit-impact">زيادة فعالية استخدام الطاقة</span>
+                                    </div>
+                                </div>
+                                <div class="benefit-content">
+                                    <p>
+                                        تحسين كفاءة استخدام الطاقة يقلل من استهلاك الموارد الطبيعية ويخفض الانبعاثات الكربونية.
+                                    </p>
+                                </div>
+                                <ul class="benefit-points">
+                                    <li>أنظمة الإضاءة الذكية</li>
+                                    <li>الأجهزة الكهربائية الفعالة</li>
+                                    <li>إدارة الطاقة المتقدمة</li>
+                                </ul>
+                            </div>
+    
+                            <div class="benefit-card fade-in">
+                                <div class="benefit-header">
+                                    <div class="benefit-icon">🌿</div>
+                                    <div>
+                                        <h3 class="benefit-title">الحفاظ على البيئة</h3>
+                                        <span class="benefit-impact">تقليل التلوث والحفاظ على التنوع البيولوجي</span>
+                                    </div>
+                                </div>
+                                <div class="benefit-content">
+                                    <p>
+                                        التقنيات البيئية تساعد في الحد من التلوث وتحسين جودة الهواء والماء، مما يساهم في حماية النظم البيئية.
+                                    </p>
+                                </div>
+                                <ul class="benefit-points">
+                                    <li>معالجة المياه</li>
+                                    <li>تقنيات الحد من النفايات</li>
+                                    <li>الزراعة المستدامة</li>
+                                </ul>
+                            </div>
+    
+                            <div class="benefit-card fade-in">
+                                <div class="benefit-header">
+                                    <div class="benefit-icon">⚡</div>
+                                    <div>
+                                        <h3 class="benefit-title">الطاقة المتجددة</h3>
+                                        <span class="benefit-impact">مصادر طاقة نظيفة ومستدامة</span>
+                                    </div>
+                                </div>
+                                <div class="benefit-content">
+                                    <p>
+                                        الاعتماد على الطاقة الشمسية وطاقة الرياح يقلل من الاعتماد على الوقود الأحفوري ويخفض الانبعاثات.
+                                    </p>
+                                </div>
+                                <ul class="benefit-points">
+                                    <li>محطات الطاقة الشمسية</li>
+                                    <li>توربينات الرياح</li>
+                                    <li>الطاقة المائية</li>
+                                </ul>
+                            </div>
+    
+                            <div class="benefit-card fade-in">
+                                <div class="benefit-header">
+                                    <div class="benefit-icon">🚀</div>
+                                    <div>
+                                        <h3 class="benefit-title">التقنيات النظيفة</h3>
+                                        <span class="benefit-impact">ابتكارات صديقة للبيئة</span>
+                                    </div>
+                                </div>
+                                <div class="benefit-content">
+                                    <p>
+                                        التقنيات النظيفة تقدم حلولاً متطورة لمعالجة المشكلات البيئية وتقليل الأثر البيئي للأنشطة البشرية.
+                                    </p>
+                                </div>
+                                <ul class="benefit-points">
+                                    <li>نظم الطاقة المتطورة</li>
+                                    <li>التكنولوجيا الحيوية</li>
+                                    <li>المواد القابلة لإعادة التدوير</li>
+                                </ul>
+                            </div>
+    
+                            <div class="benefit-card fade-in">
+                                <div class="benefit-header">
+                                    <div class="benefit-icon">🌐</div>
+                                    <div>
+                                        <h3 class="benefit-title">الاقتصاد المستدام</h3>
+                                        <span class="benefit-impact">تحفيز النمو الاقتصادي</span>
+                                    </div>
+                                </div>
+                                <div class="benefit-content">
+                                    <p>
+                                        الاستثمارات في التكنولوجيا البيئية تخلق فرص عمل جديدة وتعزز النمو الاقتصادي مع الحفاظ على الموارد.
+                                    </p>
+                                </div>
+                                <ul class="benefit-points">
+                                    <li>مشاريع الطاقة النظيفة</li>
+                                    <li>الشركات الخضراء</li>
+                                    <li>البحوث والتطوير المستدام</li>
+                                </ul>
+                            </div>
+    
+                            <div class="benefit-card fade-in">
+                                <div class="benefit-header">
+                                    <div class="benefit-icon">🏙️</div>
+                                    <div>
+                                        <h3 class="benefit-title">المدن الذكية</h3>
+                                        <span class="benefit-impact">تحسين جودة الحياة</span>
+                                    </div>
+                                </div>
+                                <div class="benefit-content">
+                                    <p>
+                                        المدن الذكية تستخدم التكنولوجيا لتحسين الخدمات الحضرية وزيادة الكفاءة وتوفير بيئة أكثر راحة وسلامة للسكان.
+                                    </p>
+                                </div>
+                                <ul class="benefit-points">
+                                    <li>إدارة المرور الذكية</li>
+                                    <li>أنظمة الطاقة المتكاملة</li>
+                                    <li>الخدمات العامة الإلكترونية</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </section>
+    
+                    <!-- Interactive Charts -->
+                    <section class="charts-section fade-in">
+                        <h2 class="section-title">📈 بيانات تفاعلية حول فوائد التكنولوجيا البيئية</h2>
+                        <p class="section-subtitle">مخططات توضح تأثير التكنولوجيا البيئية على الاقتصاد والبيئة والمجتمع</p>
+                        
+                        <div class="charts-grid">
+                            <div class="chart-container fade-in">
+                                <h3 class="chart-title">زيادة كفاءة الطاقة عبر الزمن</h3>
+                                <div class="chart-wrapper">
+                                    <canvas id="energyChart"></canvas>
+                                </div>
+                            </div>
+    
+                            <div class="chart-container fade-in">
+                                <h3 class="chart-title">توفير التكاليف الاقتصادية</h3>
+                                <div class="chart-wrapper">
+                                    <canvas id="costChart"></canvas>
+                                </div>
+                            </div>
+    
+                            <div class="chart-container fade-in">
+                                <h3 class="chart-title">زيادة توليد الطاقة المتجددة</h3>
+                                <div class="chart-wrapper">
+                                    <canvas id="renewableChart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+    
+                    <!-- Innovation Showcase -->
+                    <section class="innovation-showcase fade-in">
+                        <h2 class="section-title">🔬 الابتكارات في التكنولوجيا البيئية</h2>
+                        <p class="section-subtitle">أحدث التقنيات المبتكرة التي تخدم البيئة والاستدامة العالمية</p>
+                        
+                        <div class="innovation-grid">
+                            <div class="innovation-card fade-in">
+                                <div class="innovation-visual">🧬</div>
+                                <h3 class="innovation-name">التكنولوجيا الحيوية البيئية</h3>
+                                <p class="innovation-description">
+                                    استخدام الكائنات الحية لتطوير حلول بيئية مبتكرة مثل إزالة الملوثات من المياه والهواء.
+                                </p>
+                                <span class="innovation-benefit">✅ تنظيف المياه</span>
+                            </div>
+    
+                            <div class="innovation-card fade-in">
+                                <div class="innovation-visual">⚙️</div>
+                                <h3 class="innovation-name">الأجهزة الذكية لإدارة الطاقة</h3>
+                                <p class="innovation-description">
+                                    أنظمة ذكية تساعد في مراقبة وتحسين استهلاك الطاقة في المنازل والمباني التجارية.
+                                </p>
+                                <span class="innovation-benefit">✅ توفير الطاقة</span>
+                            </div>
+    
+                            <div class="innovation-card fade-in">
+                                <div class="innovation-visual">💡</div>
+                                <h3 class="innovation-name">الإضاءة الذكية</h3>
+                                <p class="innovation-description">
+                                    تقنيات الإضاءة التي تعتمد على المستشعرات والتحكم الذكي لتقليل استهلاك الطاقة وتحسين الإضاءة.
+                                </p>
+                                <span class="innovation-benefit">✅ تقليل استهلاك الكهرباء</span>
+                            </div>
+    
+                            <div class="innovation-card fade-in">
+                                <div class="innovation-visual">🔋</div>
+                                <h3 class="innovation-name">بطاريات التخزين المتقدمة</h3>
+                                <p class="innovation-description">
+                                    تطوير بطاريات ذات كفاءة عالية لتخزين الطاقة المتجددة واستخدامها عند الحاجة.
+                                </p>
+                                <span class="innovation-benefit">✅ زيادة فعالية الطاقة</span>
+                            </div>
+                        </div>
+                    </section>
+    
+                    <!-- Smart Cities Section -->
+                    <section class="smart-cities fade-in">
+                        <h2 class="section-title">🏙️ المدن الذكية والنظم البيئية</h2>
+                        <p class="section-subtitle">دور التكنولوجيا الذكية في بناء مدن مستدامة وصديقة للبيئة</p>
+                        
+                        <div class="cities-grid">
+                            <div class="city-card fade-in">
+                                <div class="city-header">
+                                    <div class="city-icon">🚦</div>
+                                    <div>
+                                        <h3 class="city-name">إدارة المرور الذكية</h3>
+                                    </div>
+                                </div>
+                                <ul class="city-features">
+                                    <li>تحكم تلقائي في إشارات المرور</li>
+                                    <li>مراقبة حركة المرور في الوقت الحقيقي</li>
+                                    <li>توجيه المركبات لتقليل الازدحام</li>
+                                </ul>
+                                <div class="city-savings">
+                                    <span class="savings-number" id="savings1">0</span>
+                                    <span class="savings-label">سنويًا في تقليل الانبعاثات</span>
+                                </div>
+                            </div>
+    
+                            <div class="city-card fade-in">
+                                <div class="city-header">
+                                    <div class="city-icon">🏢</div>
+                                    <div>
+                                        <h3 class="city-name">بناءات ذكية</h3>
+                                    </div>
+                                </div>
+                                <ul class="city-features">
+                                    <li>تحكم ذكي في أنظمة التدفئة والتبريد</li>
+                                    <li>استخدام الطاقة بكفاءة</li>
+                                    <li>صيانة وتحديث تلقائية للأجهزة</li>
+                                </ul>
+                                <div class="city-savings">
+                                    <span class="savings-number" id="savings2">0</span>
+                                    <span class="savings-label">سنويًا في توفير الطاقة</span>
+                                </div>
+                            </div>
+    
+                            <div class="city-card fade-in">
+                                <div class="city-header">
+                                    <div class="city-icon">💧</div>
+                                    <div>
+                                        <h3 class="city-name">إدارة المياه الذكية</h3>
+                                    </div>
+                                </div>
+                                <ul class="city-features">
+                                    <li>مراقبة جودة المياه</li>
+                                    <li>تحكم في توزيع المياه</li>
+                                    <li>كشف التسربات بسرعة</li>
+                                </ul>
+                                <div class="city-savings">
+                                    <span class="savings-number" id="savings3">0</span>
+                                    <span class="savings-label">سنويًا في تقليل الفاقد</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+    
+                    <!-- Action Plan -->
+                    <section class="action-plan fade-in">
+                        <div class="action-content">
+                            <h2 class="section-title">📝 خطة العمل المستقبلية</h2>
+                            <p class="section-subtitle">خطوات عملية لتعزيز استخدام التكنولوجيا البيئية</p>
+                            
+                            <div class="action-steps">
+                                <div class="action-step fade-in">
+                                    <div class="step-number">1️⃣</div>
+                                    <h3 class="step-title">تطوير البحوث</h3>
+                                    <p class="step-description">
+                                        الاستثمار في البحث والتطوير لإيجاد تقنيات جديدة ومبتكرة تخدم البيئة.
+                                    </p>
+                                </div>
+    
+                                <div class="action-step fade-in">
+                                    <div class="step-number">2️⃣</div>
+                                    <h3 class="step-title">تعزيز التعليم</h3>
+                                    <p class="step-description">
+                                        دمج التعليم البيئي والتكنولوجي في المناهج الدراسية لتوعية الأجيال القادمة.
+                                    </p>
+                                </div>
+    
+                                <div class="action-step fade-in">
+                                    <div class="step-number">3️⃣</div>
+                                    <h3 class="step-title">الدعم الحكومي</h3>
+                                    <p class="step-description">
+                                        توفير الحوافز والدعم للمشاريع التكنولوجية البيئية وتنفيذ السياسات المستدامة.
+                                    </p>
+                                </div>
+    
+                                <div class="action-step fade-in">
+                                    <div class="step-number">4️⃣</div>
+                                    <h3 class="step-title">الشراكات العالمية</h3>
+                                    <p class="step-description">
+                                        التعاون مع الدول والمؤسسات العالمية لمشاركة الخبرات وتنفيذ المشاريع المشتركة.
+                                    </p>
+                                </div>
+    
+                                <div class="action-step fade-in">
+                                    <div class="step-number">5️⃣</div>
+                                    <h3 class="step-title">التطوير المستدام</h3>
+                                    <p class="step-description">
+                                        ضمان استمرار التطوير التكنولوجي مع الحفاظ على الموارد الطبيعية وتقليل الأثر البيئي.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+    
+                    <!-- Action Buttons -->
+                    <div class="btn-group fade-in">
+                        <a href="../index.html" class="btn btn-primary">
+                            ← العودة للصفحة الرئيسية
+                        </a>
+                        <a href="climate-causes.html" class="btn btn-secondary">
+                            استكشف الأسباب →
+                        </a>
+                    </div>
+                </div>
+            </main>
+    
+            <!-- Footer -->
+            <footer>
+                <div class="footer-content">
+                    <div class="footer-buttons">
+                        <button id="printBtn" class="pdf-link">🖨️ اطبع الصفحة</button>
+                        <a href="../docs/tech-benefits-report.pdf" class="pdf-link" download>📄 تقرير الفوائد المفصل</a>
+                        <button id="shareBtn" class="pdf-link">📤 شارك الصفحة</button>
+                    </div>
+                    <p style="margin-top: 20px; opacity: 0.8;">
+                        © 2024 مستقبل أخضر • تقرير فوائد التكنولوجيا البيئية
+                    </p>
+                </div>
+            </footer>
+    
+            <!-- Back to Top -->
+            <button id="backToTop" class="back-to-top">⬆️</button>
+    
+            <!-- Scripts -->
+            <script>
+                // Tech Benefits Page Manager
+                class TechBenefitsPageManager {
+                    constructor() {
+                        this.init();
+                        this.setupObservers();
+                        this.createCharts();
+                        this.animateCounters();
+                    }
+    
+                    init() {
+                        this.handleLoader();
+                        this.setupScrollIndicator();
+                        this.setupNavbarEffects();
+                        this.setupBackToTop();
+                        this.setupPrintFunction();
+                        this.setupShareFunction();
+                    }
+    
+                    handleLoader() {
+                        const loader = document.getElementById('pageLoader');
+                        setTimeout(() => {
+                            loader.classList.add('hide');
+                            setTimeout(() => loader.remove(), 800);
+                        }, 1800);
+                    }
+    
+                    setupScrollIndicator() {
+                        const scrollIndicator = document.getElementById('scrollIndicator');
+                        window.addEventListener('scroll', () => {
+                            const scrollTop = window.pageYOffset;
+                            const docHeight = document.body.offsetHeight - window.innerHeight;
+                            const scrollPercent = (scrollTop / docHeight) * 100;
+                            scrollIndicator.style.transform = `scaleX(${scrollPercent / 100})`;
+                        });
+                    }
+    
+                    setupNavbarEffects() {
+                        const navbar = document.getElementById('navbar');
+                        window.addEventListener('scroll', () => {
+                            if (window.scrollY > 50) {
+                                navbar.classList.add('scrolled');
+                            } else {
+                                navbar.classList.remove('scrolled');
+                            }
+                        });
+                    }
+    
+                    setupBackToTop() {
+                        const backToTop = document.getElementById('backToTop');
+                        window.addEventListener('scroll', () => {
+                            if (window.scrollY > 500) {
+                                backToTop.classList.add('show');
+                            } else {
+                                backToTop.classList.remove('show');
+                            }
+                        });
+    
+                        backToTop.addEventListener('click', () => {
+                            window.scrollTo({ top: 0, behavior: 'smooth' });
+                        });
+                    }
+    
+                    setupObservers() {
+                        const observerOptions = {
+                            threshold: 0.1,
+                            rootMargin: '0px 0px -50px 0px'
+                        };
+    
+                        const observer = new IntersectionObserver((entries) => {
+                            entries.forEach(entry => {
+                                if (entry.isIntersecting) {
+                                    entry.target.classList.add('visible');
+                                }
+                            });
+                        }, observerOptions);
+    
+                        document.querySelectorAll('.fade-in').forEach(el => {
+                            observer.observe(el);
+                        });
+                    }
+    
+                    animateCounters() {
+                        const stat1 = document.getElementById('stat1');
+                        const stat2 = document.getElementById('stat2');
+                        const stat3 = document.getElementById('stat3');
+    
+                        const target1 = 25; // % زيادة كفاءة الطاقة
+                        const target2 = 500; // مليارات الدولارات تم توفيرها
+                        const target3 = 15000; // توليد الطاقة المتجددة (ميجاوات)
+    
+                        this.animateNumber(stat1, target1, 2000);
+                        this.animateNumber(stat2, target2, 2000);
+                        this.animateNumber(stat3, target3, 2000);
+                    }
+    
+                    animateNumber(element, target, duration) {
+                        let start = 0;
+                        const increment = target / (duration / 50); // Update every 50ms
+                        const timer = setInterval(() => {
+                            start += increment;
+                            if (start >= target) {
+                                start = target;
+                                clearInterval(timer);
+                            }
+                            element.textContent = Math.floor(start).toLocaleString('ar-SA');
+                        }, 50);
+                    }
+    
+                    createCharts() {
+                        // Energy Efficiency Chart
+                        const ctx1 = document.getElementById('energyChart').getContext('2d');
+                        new Chart(ctx1, {
+                            type: 'bar',
+                            data: {
+                                labels: ['2018', '2019', '2020', '2021', '2022', '2023', '2024'],
+                                datasets: [{
+                                    label: 'كفاءة الطاقة (%)',
+                                    data: [20, 22, 24, 25, 23, 24, 25],
+                                    backgroundColor: '#27ae60',
+                                    borderWidth: 0
+                                }]
+                            },
+                            options: {
+                                responsive: true,
+                                plugins: {
+                                    legend: {
+                                        display: false
+                                    },
+                                    tooltip: {
+                                        callbacks: {
+                                            label: function(context) {
+                                                return context.parsed.y + '٪';
+                                            }
+                                        }
+                                    }
+                                },
+                                scales: {
+                                    y: {
+                                        beginAtZero: true,
+                                        max: 30,
+                                        title: {
+                                            display: true,
+                                            text: 'كفاءة الطاقة (%)'
+                                        }
+                                    },
+                                    x: {
+                                        title: {
+                                            display: true,
+                                            text: 'السنة'
+                                        }
+                                    }
+                                }
+                            }
+                        });
+    
+                        // Cost Savings Chart
+                        const ctx2 = document.getElementById('costChart').getContext('2d');
+                        new Chart(ctx2, {
+                            type: 'line',
+                            data: {
+                                labels: ['2018', '2019', '2020', '2021', '2022', '2023', '2024'],
+                                datasets: [{
+                                    label: 'توفير التكاليف (مليارات دولار)',
+                                    data: [400, 420, 450, 470, 500, 520, 550],
+                                    borderColor: '#3498db',
+                                    backgroundColor: 'rgba(52, 152, 219, 0.2)',
+                                    fill: true,
+                                    tension: 0.4
+                                }]
+                            },
+                            options: {
+                                responsive: true,
+                                plugins: {
+                                    legend: {
+                                        display: true,
+                                        labels: {
+                                            font: { family: 'Cairo', size: 12 },
+                                            color: '#4a5568'
+                                        }
+                                    },
+                                    tooltip: {
+                                        callbacks: {
+                                            label: function(context) {
+                                                return context.parsed.y + ' مليار دولار';
+                                            }
+                                        }
+                                    }
+                                },
+                                scales: {
+                                    y: {
+                                        beginAtZero: true,
+                                        max: 600,
+                                        title: {
+                                            display: true,
+                                            text: 'توفير التكاليف (مليارد دولار)'
+                                        }
+                                    },
+                                    x: {
+                                        title: {
+                                            display: true,
+                                            text: 'السنة'
+                                        }
+                                    }
+                                }
+                            }
+                        });
+    
+                        // Renewable Energy Generation Chart
+                        const ctx3 = document.getElementById('renewableChart').getContext('2d');
+                        new Chart(ctx3, {
+                            type: 'pie',
+                            data: {
+                                labels: ['الشمسية', 'الرياح', 'المائية', 'الطاقة الحرارية الأرضية'],
+                                datasets: [{
+                                    data: [40, 35, 20, 5],
+                                    backgroundColor: ['#f1c40f', '#3498db', '#2ecc71', '#9b59b6'],
+                                    borderWidth: 0
+                                }]
+                            },
+                            options: {
+                                responsive: true,
+                                plugins: {
+                                    legend: {
+                                        position: 'bottom',
+                                        labels: {
+                                            font: { family: 'Cairo', size: 12 },
+                                            color: '#4a5568'
+                                        }
+                                    },
+                                    tooltip: {
+                                        callbacks: {
+                                            label: function(context) {
+                                                return context.label + ': ' + context.parsed + '%';
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        });
+                    }
+    
+                    setupPrintFunction() {
+                        const printBtn = document.getElementById('printBtn');
+                        printBtn.addEventListener('click', () => {
+                            const hideElements = document.querySelectorAll('.navbar, footer, .back-to-top, .scroll-indicator, .page-loader');
+                            hideElements.forEach(el => el.style.display = 'none');
+                            
+                            window.print();
+                            
+                            setTimeout(() => {
+                                hideElements.forEach(el => el.style.display = '');
+                            }, 1000);
+                        });
+                    }
+    
+                    setupShareFunction() {
+                        const shareBtn = document.getElementById('shareBtn');
+                        shareBtn.addEventListener('click', async () => {
+                            if (navigator.share) {
+                                try {
+                                    await navigator.share({
+                                        title: 'فوائد التكنولوجيا البيئية',
+                                        text: 'استكشف الفوائد المذهلة للتكنولوجيا البيئية والذكية في حماية البيئة وتحسين جودة الحياة.',
+                                        url: window.location.href
+                                    });
+                                } catch (err) {
+                                    console.log('Error sharing:', err);
+                                }
+                            } else {
+                                navigator.clipboard.writeText(window.location.href);
+                                alert('تم نسخ رابط الصفحة!');
+                            }
+                        });
+                    }
+                }
+    
+                // Initialize the page manager
+                document.addEventListener('DOMContentLoaded', () => {
+                    new TechBenefitsPageManager();
+                });
+            </script>
+        </body>
+    </html>

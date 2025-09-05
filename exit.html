@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنهاء البرنامج</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Styles specific to Exit Page */
+        .exit-page {
+            margin-top: 70px; /* لتجنب تغطية شريط التنقل الثابت */
+            padding: 40px 0;
+            background-color: #F6FAF9;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .exit-message-card {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 800px;
+            margin-bottom: 40px;
+        }
+
+        .exit-message-card h1 {
+            color: #1E7D5A;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .exit-message-card p {
+            color: #666;
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        .cta-button {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1rem;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background 0.3s ease, transform 0.3s ease;
+            text-decoration: none;
+            color: white;
+        }
+
+        .cta-button.back-button {
+            background-color: #1E7D5A;
+        }
+
+        .cta-button.back-button:hover {
+            background-color: #0B6FA4;
+            transform: translateY(-2px);
+        }
+
+        .cta-button.close-button {
+            background-color: #0B6FA4;
+        }
+
+        .cta-button.close-button:hover {
+            background-color: #1E7D5A;
+            transform: translateY(-2px);
+        }
+
+        /* Fast Links Section (Optional) */
+        .fast-links-section {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        .fast-link-card {
+            background: white;
+            padding: 20px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            text-align: center;
+            flex: 1 1 200px;
+            min-width: 200px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .fast-link-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .fast-link-card a {
+            text-decoration: none;
+            color: #0B6FA4;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            .exit-message-card h1 {
+                font-size: 2rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .fast-link-card {
+                flex: 1 1 100%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .exit-message-card h1 {
+                font-size: 1.8rem;
+            }
+
+            .cta-button {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+        .cta-buttons {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+@media (max-width: 768px) {
+    .cta-buttons {
+        flex-direction: column;
+    }
+
+    .fast-link-card {
+        flex: 1 1 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .cta-button {
+        width: 100%;
+        justify-content: center;
+    }
+}
+img {
+    width: 100%;
+    height: auto;
+}
+
+.cta-button {
+    font-size: 1rem;
+    padding: 12px 25px;
+}
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="navbar">
+        <nav class="nav-container">
+            <div class="nav-brand">
+                <h3>مستقبل أخضر</h3>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                <li><a href="learn.html" class="nav-link">تعرّف</a></li>
+                <li><a href="tech.html" class="nav-link">التكنولوجيا</a></li>
+                <li><a href="interact.html" class="nav-link">تفاعل</a></li>
+                <li><a href="gallery.html" class="nav-link">المعرض</a></li>
+                <li><a href="references.html" class="nav-link">المراجع</a></li>
+                <li><a href="about.html" class="nav-link">عنّا</a></li>
+                <li><a href="help.html" class="nav-link">دليل الاستخدام</a></li>
+                <li><a href="exit.html" class="nav-link active">إنهاء</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main class="exit-page">
+        <div class="container">
+            <!-- رسالة وداع -->
+            <div class="exit-message-card fade-in">
+                <h1>شكرًا لاستخدامك موقعنا</h1>
+                <p>
+                    لقد أنهيت جولتك في موقع التغيرات المناخية والتكنولوجيا. نأمل أن تكون قد استفدت من المعلومات والأنشطة التفاعلية التي نقدمها لتعزيز وعيك البيئي والمساهمة في حماية كوكبنا.
+                </p>
+            </div>
+
+            <!-- أزرار CTA -->
+            <div class="cta-buttons fade-in">
+                <a href="index.html" class="cta-button back-button">🏠 العودة للرئيسية</a>
+                <button class="cta-button close-button" onclick="closeTab()">❌ إغلاق التبويب</button>
+            </div>
+
+            <!-- روابط سريعة (اختياري) -->
+            <div class="fast-links-section fade-in">
+                <div class="fast-link-card">
+                    <a href="tech.html">🔗 التكنولوجيا</a>
+                </div>
+                <div class="fast-link-card">
+                    <a href="interact.html">🎮 الأنشطة التفاعلية</a>
+                </div>
+                <div class="fast-link-card">
+                    <a href="gallery.html">📸 المعرض</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>© مدرسة … – مشروع التغير المناخي والتكنولوجيا</p>
+                <div class="footer-links">
+                    <a href="index.html" class="back-button">العودة للرئيسية</a>
+                    <a href="docs/user-manual.pdf" class="pdf-link" download>تحميل دليل المستخدم (PDF)</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        // دالة لإغلاق التبويب مع تأكيد المستخدم
+        function closeTab() {
+            const confirmation = confirm("هل تريد حقًا إغلاق الموقع؟");
+            if (confirmation) {
+                window.close();
+            }
+        }
+    </script>
+</body>
+</html>

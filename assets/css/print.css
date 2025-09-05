@@ -1,0 +1,135 @@
+/* print.css */
+
+/* تحديد الخط العربي المناسب */
+@font-face {
+    font-family: 'Cairo';
+    src: url('assets/fonts/Cairo-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Cairo';
+    src: url('assets/fonts/Cairo-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+/* إعدادات الطباعة الأساسية */
+body {
+    font-family: 'Cairo', sans-serif;
+    color: #000;
+    background: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* إزالة العناصر غير الضرورية */
+.navbar,
+.footer,
+.nav-toggle,
+button,
+a.button,
+a.cta-button,
+img.large-image,
+.animations,
+.shadow-effects {
+    display: none !important;
+}
+
+/* إزالة الخلفيات والألوان */
+* {
+    background: none !important;
+    color: #000 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+
+/* تحويل الألوان إلى درجات الرمادي */
+body, h1, h2, h3, h4, h5, h6, p, ul, ol, li, table, th, td {
+    color: #000;
+    background: none;
+}
+
+/* جعل العناوين غامقة */
+h1, h2, h3 {
+    font-weight: bold;
+}
+
+/* تحسين تباعد الفقرات والأسطر */
+p {
+    margin-bottom: 1em;
+    line-height: 1.6;
+}
+
+/* تنسيق القوائم */
+ul, ol {
+    margin-left: 1.5em;
+    margin-bottom: 1.5em;
+}
+
+li {
+    margin-bottom: 0.5em;
+}
+
+/* عرض روابط URLs بجانب النصوص */
+a[href]:after {
+    content: " (" attr(href) ")";
+    font-size: 0.9em;
+    color: #000;
+}
+
+/* تهيئة الجداول */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1.5em;
+}
+
+th, td {
+    border: 1px solid #000;
+    padding: 8px;
+    text-align: left;
+}
+
+/* تحسين الصور */
+img {
+    max-width: 100px;
+    height: auto;
+    display: block;
+    margin: 0.5em 0;
+}
+
+/* منع تقسيم العناصر المهمة بين الصفحات */
+h1, h2, h3, p, ul, ol, table {
+    page-break-inside: avoid;
+}
+
+/* إعداد حجم الورق واتجاهه */
+@page {
+    size: A4 portrait;
+    margin: 20mm;
+}
+
+/* تحسين تجربة الطباعة على الشاشات الصغيرة */
+@media (max-width: 768px) {
+    body {
+        font-size: 12pt;
+    }
+
+    h1 {
+        font-size: 18pt;
+    }
+
+    h2 {
+        font-size: 16pt;
+    }
+
+    h3 {
+        font-size: 14pt;
+    }
+
+    p, li, th, td {
+        font-size: 12pt;
+    }
+}

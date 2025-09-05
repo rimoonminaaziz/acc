@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التكنولوجيا… طريقنا لمستقبل أخضر</title>
+    <link rel="icon" type="image/x-icon" href="yupp-generated-image-477500.png">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+:root {
+  --diameter: 900px;
+  --radius: calc(var(--diameter) / 2);
+  --img-size: 160px;
+  --img-speed: 70s;
+  --ring-speed: 50s;   /* دوران السحاب حول الأرض */
+}
+
+.orbit {
+  width: var(--diameter);
+  height: var(--diameter);
+  position: relative;
+}
+
+.ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  animation: spin var(--ring-speed) linear infinite;
+}
+
+/* النص المنحني حوالين الصور */
+.circle-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 300px;
+  height: 300px;
+  transform: translate(-50%, -50%);
+  z-index: 3;
+  pointer-events: none;
+}
+
+/* مكان الأرض 3D */
+.earth {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 1000px;
+  height: 1000px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  overflow: hidden;
+  z-index: 10;
+  box-shadow: 0 0 35px rgba(0, 0, 0, 0.5),
+              0 0 60px rgba(70, 130, 240, 0.4);
+}
+
+
+/* العناصر الدائرية (الأيقونات حوالين الأرض) */
+.item {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--img-size);
+  height: var(--img-size);
+  margin: calc(var(--img-size) / -2);
+}
+
+.item img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  animation: spin2 var(--ring-speed) linear infinite;
+  position: relative;
+  z-index: 2;
+}
+    /* الحاوية الأساسية */
+    .earth {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 500px;
+      height: 500px;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      overflow: hidden;
+      z-index: 10;
+      box-shadow: 0 0 35px rgba(0, 0, 0, 0.5),
+                  0 0 60px rgba(70, 130, 240, 0.4);
+    }
+/* إضافة عمق 3D للكونتينر */
+a {
+  perspective: 1000px;
+}
+
+.item img {
+  transition: transform 0.6s ease, box-shadow 0.6s ease;
+  transform-style: preserve-3d;
+}
+
+.item img:hover,
+.item img:active {
+  transform:  scale(1.05); /* تتحرك لقدام وتكبر شوية */
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3); /* ظل أوضح */
+}
+
+
+
+.orbit:hover .item img{
+  animation-play-state: paused;
+  
+
+}
+.orbit:hover .ring  {
+  
+  animation-play-state: paused;
+
+}
+
+.hero2{
+  margin-top: 300px;
+}
+
+
+/* الحركات */
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes spin2 { to { transform: rotate(-720deg); } }
+
+  </style>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="navbar">
+        <nav class="nav-container">
+            <div class="nav-brand">
+                <h3>مستقبل أخضر</h3>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">الرئيسية</a></li>
+                <li><a href="learn.html" class="nav-link">تعرّف</a></li>
+                <li><a href="tech.html" class="nav-link">التكنولوجيا</a></li>
+                <li><a href="interact.html" class="nav-link">تفاعل</a></li>
+                <li><a href="gallery.html" class="nav-link">المعرض</a></li>
+                <li><a href="references.html" class="nav-link">المراجع</a></li>
+                <li><a href="about.html" class="nav-link">عنّا</a></li>
+                <li><a href="help.html" class="nav-link">مساعدة</a></li>
+                <li><a href="exit.html" class="nav-link">إنهاء</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="slide-in-left"><h1 class="hero-title" >التغيرات المناخية <br> و <br> دور التكنولوجيا في مواجهتها</h1></div>
+                <div class="slide-in-right">
+                    <p class="hero-subtitle" >التكنولوجيا… طريقنا لمستقبل أخضر</p>
+                </div>
+                <div class="zoom-in-up"><div class="roll-in-bottom"><a href="learn.html" class="cta-button">ابدأ التعلم</a></div></div>
+            </div>
+        </section>
+
+        <!-- Introduction Cards -->
+        <section class="hero2">
+              <div class="orbit">
+                    <div id="earth-3d" class="earth"></div>
+<!-- <div class="earth"><img src="assets/img/sky/earth.png" alt="Earth"></div> -->
+
+    <!-- مدار السحاب -->
+    <div class="ring">
+<div class="orbit">
+  <div class="ring">
+    
+    <!-- عنصر 1 -->
+    <a href="pages/climate-concept.html">
+      <div class="item" style="transform: rotate(0deg) translateX(var(--radius));">
+        <img src="assets/img/sky/1.jpg" alt="">
+        <svg viewBox="0 0 200 200" class="circle-text">
+          <defs>
+            <path id="circle1" d="M 100,100 m -80,0 a 80,80 0 1,1 160,0 a 80,80 0 1,1 -160,0"/>
+          </defs>
+          <text fill="yellow" font-size="25">
+            <textPath href="#circle1" startOffset="50%">مفهوم التغير المناخي</textPath>
+          </text>
+        </svg>
+      </div>
+    </a>
+
+    <!-- عنصر 2 -->
+    <a href="pages/economy-climate.html">
+      <div class="item" style="transform: rotate(40deg) translateX(var(--radius));">
+        <img src="assets/img/sky/2.png" alt="">
+        <svg viewBox="0 0 200 200" class="circle-text">
+          <defs>
+            <path id="circle2" d="M 100,100 m -80,0 a 80,80 0 1,1 160,0 a 80,80 0 1,1 -160,0"/>
+          </defs>
+          <text fill="yellow" font-size="25">
+            <textPath href="#circle2" startOffset="50%">الاقتصاد و التغير المناخي</textPath>
+          </text>
+        </svg>
+      </div>
+    </a>
+
+    <!-- عنصر 3 -->
+    <a href="pages/government-efforts.html">
+      <div class="item" style="transform: rotate(80deg) translateX(var(--radius));">
+        <img src="assets/img/sky/3.png" alt="">
+        <svg viewBox="0 0 200 200" class="circle-text">
+          <defs>
+            <path id="circle3" d="M 100,100 m -80,0 a 80,80 0 1,1 160,0 a 80,80 0 1,1 -160,0"/>
+          </defs>
+          <text fill="yellow" font-size="25">
+            <textPath href="#circle3" startOffset="50%">جهود الدولة</textPath>
+          </text>
+        </svg>
+      </div>
+    </a>
+
+    <!-- عنصر 4 -->
+    <a href="pages/international-efforts.html">
+      <div class="item" style="transform: rotate(120deg) translateX(var(--radius));">
+        <img src="assets/img/sky/4.png" alt="">
+        <svg viewBox="0 0 200 200" class="circle-text">
+          <defs>
+            <path id="circle4" d="M 100,100 m -80,0 a 80,80 0 1,1 160,0 a 80,80 0 1,1 -160,0"/>
+          </defs>
+          <text fill="yellow" font-size="25">
+            <textPath href="#circle4" startOffset="50%">الجهود الدولية</textPath>
+          </text>
+        </svg>
+      </div>
+    </a>
+
+    <!-- عنصر 5 -->
+    <a href="pages/climate-effects.html">
+      <div class="item" style="transform: rotate(160deg) translateX(var(--radius));">
+        <img src="assets/img/sky/5.jpg" alt="">
+        <svg viewBox="0 0 200 200" class="circle-text">
+          <defs>
+            <path id="circle5" d="M 100,100 m -80,0 a 80,80 0 1,1 160,0 a 80,80 0 1,1 -160,0"/>
+          </defs>
+          <text fill="yellow" font-size="25">
+            <textPath href="#circle5" startOffset="50%">آثار التغير المناخي</textPath>
+          </text>
+        </svg>
+      </div>
+    </a>
+
+    <!-- عنصر 6 -->
+    <a href="pages/climate-causes.html">
+      <div class="item" style="transform: rotate(200deg) translateX(var(--radius));">
+        <img src="assets/img/sky/6.png" alt="">
+        <svg viewBox="0 0 200 200" class="circle-text">
+          <defs>
+            <path id="circle6" d="M 100,100 m -80,0 a 80,80 0 1,1 160,0 a 80,80 0 1,1 -160,0"/>
+          </defs>
+          <text fill="yellow" font-size="25">
+            <textPath href="#circle6" startOffset="50%">أسباب التغير المناخي</textPath>
+          </text>
+        </svg>
+      </div>
+    </a>
+
+    <!-- عنصر 7 -->
+    <a href="pages/tech-negatives.html">
+      <div class="item" style="transform: rotate(240deg) translateX(var(--radius));">
+        <img src="assets/img/sky/7.png" alt="">
+        <svg viewBox="0 0 200 200" class="circle-text">
+          <defs>
+            <path id="circle7" d="M 100,100 m -80,0 a 80,80 0 1,1 160,0 a 80,80 0 1,1 -160,0"/>
+          </defs>
+          <text fill="yellow" font-size="25">
+            <textPath href="#circle7" startOffset="50%">سلبيات التكنولوجيا</textPath>
+          </text>
+        </svg>
+      </div>
+    </a>
+
+    <!-- عنصر 8 -->
+    <a href="pages/tech-positives.html">
+      <div class="item" style="transform: rotate(280deg) translateX(var(--radius));">
+        <img src="assets/img/sky/8.png" alt="">
+        <svg viewBox="0 0 200 200" class="circle-text">
+          <defs>
+            <path id="circle8" d="M 100,100 m -80,0 a 80,80 0 1,1 160,0 a 80,80 0 1,1 -160,0"/>
+          </defs>
+          <text fill="yellow" font-size="25">
+            <textPath href="#circle8" startOffset="50%">إيجابيات التكنولوجيا</textPath>
+          </text>
+        </svg>
+      </div>
+    </a>
+
+    <!-- عنصر 9 -->
+    <a href="pages/tech-benefits.html">
+      <div class="item" style="transform: rotate(320deg) translateX(var(--radius));">
+        <img src="assets/img/sky/9.png" alt="">
+        <svg viewBox="0 0 200 200" class="circle-text">
+          <defs>
+            <path id="circle9" d="M 100,100 m -80,0 a 80,80 0 1,1 160,0 a 80,80 0 1,1 -160,0"/>
+          </defs>
+          <text fill="yellow" font-size="25">
+            <textPath href="#circle9" startOffset="50%">فوائد التكنولوجيا</textPath>
+          </text>
+        </svg>
+      </div>
+    </a>
+
+</div>
+</div>
+
+
+
+        </section>
+
+        
+        <section class="tip-section">
+            <div class="container">
+                <div class="tip-card">
+                    <div class="flash">
+                        <h3>💡 نصيحة بيئية يومية</h3>
+                    </div>
+                    <div class="ert">
+                        <p id="daily-tip" class="scale-bounce-in">جارٍ تحميل النصيحة...</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="tip-card">
+                    <div class="flash">
+                        <h3>🧾اخبار بيئية عاجلة </h3>
+                    </div>
+                    <div class="ert">
+                        <p id="daily-news" class="scale-bounce-in">جارٍ تحميل النصيحة...</p>
+                    </div>
+                </div>
+            </div>
+                        <div class="container">
+                <div class="tip-card">
+                    <div class="flash">
+                        <h3>💡 طقس اليوم</h3>
+                    </div>
+                    <div class="ert">
+                        <p id="daily-weather" class="scale-bounce-in">جارٍ تحميل النصيحة...</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+
+<button id="printBtn" disabled class="pdf-link">🖨️ اطبع الصفحة</button>
+
+                <a href="docs/user-manual.pdf" class="pdf-link" download>تحميل دليل المستخدم (PDF)</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <!-- Three.js -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.150.1/build/three.min.js"></script>
+  <script>
+const container = document.getElementById("earth-3d");
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(55, 1, 0.01, 1500);
+camera.position.z = 3;
+
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+renderer.setSize(container.clientWidth, container.clientHeight);
+container.appendChild(renderer.domElement);
+
+const light = new THREE.DirectionalLight(0xffffff, 1);
+light.position.set(5, 3, 5);
+scene.add(light);
+scene.add(new THREE.AmbientLight(0x333333));
+
+const loader = new THREE.TextureLoader();
+loader.load("https://threejs.org/examples/textures/land_ocean_ice_cloud_2048.jpg", (texture) => {
+  const geometry = new THREE.SphereGeometry(1.5, 64, 64); // تكبير نصف القطر
+  const material = new THREE.MeshPhongMaterial({ map: texture });
+  const earth = new THREE.Mesh(geometry, material);
+  scene.add(earth);
+
+  function animate() {
+    requestAnimationFrame(animate);
+    earth.rotation.y += 0.02;
+    renderer.render(scene, camera);
+  }
+  animate();
+});
+
+function resizeRenderer() {
+  const size = container.clientWidth;
+  renderer.setSize(size, size);
+  camera.aspect = 1;
+  camera.updateProjectionMatrix();
+}
+resizeRenderer();
+window.addEventListener("resize", resizeRenderer);
+
+  </script>
+
+</body>
+</html>
+

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل الاستخدام</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Styles specific to Help Page */
+        .help-page {
+            margin-top: 70px; /* لتجنب تغطية شريط التنقل الثابت */
+            padding: 40px 0;
+            background-color: #F6FAF9;
+        }
+
+        .help-page h1 {
+            text-align: center;
+            color: #1E7D5A;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .help-page .intro-text {
+            max-width: 800px;
+            margin: 0 auto 40px;
+            text-align: center;
+            color: #666;
+            line-height: 1.7;
+            font-size: 1.1rem;
+        }
+
+        .help-section {
+            margin-bottom: 50px;
+        }
+
+        .help-section h2 {
+            color: #1E7D5A;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .help-section h2::before {
+            content: attr(data-icon);
+            font-size: 1.5rem;
+        }
+
+        .help-section ul {
+            list-style: decimal inside;
+            padding: 0;
+            margin: 0;
+            color: #333;
+            line-height: 1.8;
+            font-size: 1rem;
+        }
+
+        .help-section ul li {
+            margin-bottom: 15px;
+        }
+
+        .help-section ul li::marker {
+            color: #1E7D5A;
+            font-weight: bold;
+        }
+
+        /* Icons for sections */
+        .section-icon {
+            margin-left: 10px;
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 768px) {
+            .help-page h1 {
+                font-size: 2rem;
+            }
+
+            .help-page .intro-text {
+                font-size: 1rem;
+                padding: 0 20px;
+            }
+
+            .help-section h2 {
+                font-size: 1.6rem;
+            }
+
+            .help-section ul {
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="navbar">
+        <nav class="nav-container">
+            <div class="nav-brand">
+                <h3>مستقبل أخضر</h3>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                <li><a href="learn.html" class="nav-link">تعرّف</a></li>
+                <li><a href="tech.html" class="nav-link">التكنولوجيا</a></li>
+                <li><a href="interact.html" class="nav-link">تفاعل</a></li>
+                <li><a href="gallery.html" class="nav-link">المعرض</a></li>
+                <li><a href="references.html" class="nav-link">المراجع</a></li>
+                <li><a href="about.html" class="nav-link">عنّا</a></li>
+                <li><a href="help.html" class="nav-link active">دليل الاستخدام</a></li>
+                <li><a href="exit.html" class="nav-link">إنهاء</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main class="help-page">
+        <div class="container">
+            <h1>كيفية استخدام الموقع</h1>
+            <p class="intro-text">
+                هذا الدليل يساعدك على التنقل في الموقع وفهم المزايا المختلفة المتاحة. ستجد هنا إرشادات واضحة حول كيفية استخدام كل جزء من الموقع للاستفادة القصوى من المحتوى التعليمي والتفاعلي.
+            </p>
+
+            <!-- فتح الموقع Section -->
+            <section class="help-section">
+                <h2 data-icon="🔓">فتح وتشغيل الموقع</h2>
+                <p>
+                    لفتح الموقع، قم بفتح ملف <code>index.html</code> في أي متصفح حديث مثل <strong>Google Chrome</strong> أو <strong>Microsoft Edge</strong>. لا يتطلب الموقع أي اتصال بالإنترنت.
+                </p>
+            </section>
+
+            <!-- التنقل بين الصفحات Section -->
+            <section class="help-section">
+                <h2 data-icon="🔗">التنقل بين الصفحات</h2>
+                <ol>
+                    <li><strong>index.html</strong> → الصفحة الرئيسية (الترحيب + روابط).</li>
+                    <li><strong>learn.html</strong> → شرح أسباب وآثار التغير المناخي.</li>
+                    <li><strong>tech.html</strong> → دور التكنولوجيا في الحل.</li>
+                    <li><strong>interact.html</strong> → الكويز، اللعبة، الحاسبة.</li>
+                    <li><strong>gallery.html</strong> → الصور والفيديو.</li>
+                    <li><strong>references.html</strong> → المراجع.</li>
+                    <li><strong>about.html</strong> → عن الفريق.</li>
+                    <li><strong>exit.html</strong> → إنهاء البرنامج.</li>
+                </ol>
+            </section>
+
+            <!-- الأنشطة التفاعلية Section -->
+            <section class="help-section">
+                <h2 data-icon="🎮">الأنشطة التفاعلية</h2>
+                <ul>
+                    <li><strong>الكويز:</strong> اختر الإجابة الصحيحة من 4 اختيارات ثم شاهد النتيجة.</li>
+                    <li><strong>اللعبة:</strong> اسحب المشكلة وضعها بجانب الحل المناسب.</li>
+                    <li><strong>الحاسبة:</strong> أدخل بياناتك (كهرباء/مياه/مواصلات) واضغط احسب.</li>
+                </ul>
+            </section>
+
+            <!-- الخروج Section -->
+            <section class="help-section">
+                <h2 data-icon="⏹">إنهاء البرنامج</h2>
+                <p>
+                    لإنهاء البرنامج، اضغط على [إنهاء] في شريط التنقل أو انتقل لصفحة <strong>exit.html</strong> حيث يوجد زر لإغلاق التبويب.
+                </p>
+            </section>
+
+            <!-- الدعم Section -->
+            <section class="help-section">
+                <h2 data-icon="🛠️">الدعم والمساعدة</h2>
+                <p>
+                    إذا واجهتك مشكلة في الاستخدام، قم بإعادة تحميل الصفحة أو افتح الموقع باستخدام متصفح آخر. لضمان أفضل تجربة، تأكد من تحديث متصفحك إلى أحدث إصدار.
+                </p>
+            </section>
+        </div>
+    </main>
+    <!-- نصيحة بيئية Section -->
+<section class="help-tips-section">
+    <div class="container">
+        <div class="tip-box">
+            <div class="tip-icon">💡</div>
+            <div class="tip-content">
+                <h3>نصيحة بيئية</h3>
+                <p id="environmental-tip">جارٍ تحميل النصيحة...</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>© مدرسة … – مشروع التغير المناخي والتكنولوجيا</p>
+                <div class="footer-links">
+                    <a href="index.html" class="back-button">العودة للرئيسية</a>
+                    <a href="docs/user-manual.pdf" class="pdf-link" download>تحميل نسخة PDF من الدليل</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
